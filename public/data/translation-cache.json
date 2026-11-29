@@ -1095,9 +1095,9 @@
     "at": "2026-10-30T13:49:17.238303+08:00"
   },
   "ollama/ollama": {
-    "hash": "e9fd9cefeae26b121200cfb1c3f924a3be1f985ab2a22399901cb01a11b79aca",
-    "summary": "开始使用Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma和其他型号。",
-    "at": "2026-10-30T13:49:17.238303+08:00"
+    "hash": "8d6e462a1dec910c81414095d02a0cae1e0fadb4c66dc4b255fd42c69d9e16ab",
+    "summary": "使用 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型快速上手。",
+    "at": "2026-11-29T15:42:59.617297+08:00"
   },
   "longbridge/gpui-kit": {
     "hash": "a9955b534096a8b9ace7f58d66cd39a05da4e2238be9c1645fb9710e4732a3d2",
@@ -8498,5 +8498,75 @@
     "hash": "4b145534b460d6ee89ae1078ec7ca1f08f8c7edbdd75c7c8a88a8330a3c417fb",
     "summary": "一款功能丰富的 Shizuku 分支，具有改进的设置、可靠性、用户界面和额外的启动方法。",
     "at": "2026-11-27T16:48:54.505219+08:00"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "hash": "7b5a3467e1c8841348fa46e3c7df95344cf69531db5e6875e4179c662539a1de",
+    "summary": "f*ck_data_brokers.py 是一款免费的开源 Python 脚本，可代你向数据经纪商发送退出和删除请求。",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "Loris-593/notebook-fan-control-windows": {
+    "hash": "b0aa16d37a12455b18ee1c3b1836aeeb5d820866471857a2a7382282abadd4ad",
+    "summary": "免费的开源 Windows 笔记本电脑风扇控制软件，具备自定义散热模式和笔记本电脑温度管理功能。",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "Riven-639/windows-dwm-blur-glass-customizer": {
+    "hash": "37117f32ab0ea14bced1a7508ebe2299284dfd1145581f0280a6e58fef2863c0",
+    "summary": "免费的 Windows 10 和 11 DWM 自定义工具，用于实现 Aero、Acrylic、Mica、模糊和透明标题栏效果。",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "sol1560/Captae": {
+    "hash": "dacee07dc01b8f1ce6d8d61c544f5be1b4697672133c1a27b76d8a105d6d5581",
+    "summary": "适用于 macOS、Windows 和 Linux 的本地媒体下载器和媒体库，配备浏览器扩展和用于 AI 助手的 MCP 服务器",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "alarabymohamed007-png/lichii-switch-2-emulator": {
+    "hash": "96815c787545c0b9277493e08600025a2b5349ee577a513c60d9c0730146a99f",
+    "summary": "Lichii Switch 2 Emulator：与 Windows 兼容的控制台仿真",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "stefanchumba-netizen/mister-release-manager": {
+    "hash": "43a94a7f6cd2614fd5856dbf780073ee3c3214188b7d46f903f3bac6cb5a945e",
+    "summary": "Mister Release Manager：高速 HTTP 和种子引擎，支持 86 种语言",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "chakrabortypratham5-cmyk/options-commander": {
+    "hash": "1a197a058c8fc36aa3df1cd75e43636774b108029fea5e3effe2a40ff1c9fc0b",
+    "summary": "通过 Microsoft Agent Fra 使用 CLI 下单，并设置追踪止损、提醒和每日记录",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "ColdP/AuraPlayer": {
+    "hash": "6d6b0b584defb35d81fe2e2243f17b8ed33c3f4c324ad92dfd9a9b7ab100b362",
+    "summary": "使用 Kotlin、MIUIX 和 Backdrop 构建的现代 Android 音乐播放器。将本地音乐和网易云音乐相结合，提供丰富的歌词、播放列表、下载功能以及流畅、自适应的播放体验。",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "howznguyen/nookdeck": {
+    "hash": "09accad1191b7c2e94a4e1a87323496a75580e8b4b295df584df2dc48cf7e462",
+    "summary": "Nookdeck（前身为 PhoneDesk）：将旧手机变成 Stream Deck 风格的控制面板和仪表板，用于你的 Mac 或 Windows PC。无需应用，无需账号，无需云端。",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "dissolve-ui/dissolve": {
+    "hash": "e6c9ca7e3531f8c07a70719dc5e64812902a9c6c6b57da94375d38b6f3f58ec2",
+    "summary": "适用于 React Native 和 React 的动画组件。将它们复制到你的项目中，或让你的智能体使用它们进行构建。npx dissolve-ui add",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "CYFARE/Mariana-Studio": {
+    "hash": "13ef76537601fa2085a11806b1a2f4366b9ef57932a8eeaeb12c3f21365945e5",
+    "summary": "深入 AI 的汪洋大海",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "riyaniii/Chelsea": {
+    "hash": "7e28984da9b8056d0d0a2c8dd6f0e75d88118e4afda51fee735709bbd90e10b5",
+    "summary": "适用于 GNOME 的 Stremio 客户端。",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "degenview/degenview": {
+    "hash": "05d20c7e8ff019e78ab967ca91685a74e13f11eff29cf85927f82e250228fb7b",
+    "summary": "支持 Pine 脚本的开源 TradingView 替代品",
+    "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "beautifulrem/forge-neo-remi": {
+    "hash": "8f1181274ee464db588029cfa0c521bc9c0e4a3aad537d4351adfa793291eca7",
+    "summary": "基于 Forge Neo 构建的更快、不使用 Gradio 的 AI 图像工作台，支持更多模型。",
+    "at": "2026-11-29T15:42:59.617297+08:00"
   }
 }
