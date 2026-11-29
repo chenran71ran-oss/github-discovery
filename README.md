@@ -18,8 +18,8 @@
 
 <a href="https://radar.chenran71ran.cc/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/desktop-dark.jpg">
-    <img src="docs/screenshots/desktop-light.jpg" alt="GIT Bot 桌面端：左侧是今日榜单，右侧是项目的中文简介、标签与流量数据" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/hero-dark.jpg">
+    <img src="docs/screenshots/hero-light.jpg" alt="GIT Bot：桌面端左侧是今日榜单、右侧是项目的中文简介与流量数据；手机端是生活领域的榜单" width="100%">
   </picture>
 </a>
 
@@ -43,10 +43,6 @@ GitHub Trending 每天只有二十来个项目，大半是 AI，全是英文，�
 | 收藏 | 只能 Star | 收藏跟着账号走，显示每个项目收藏以来涨了多少 Star |
 
 ## ✨ 功能
-
-<table>
-<tr>
-<td width="62%" valign="top">
 
 ### 🔭 发现得更广
 
@@ -75,17 +71,6 @@ GitHub Trending 每天只有二十来个项目，大半是 AI，全是英文，�
 ### ⭐ 收藏跟着账号走
 
 收藏保存在账号里，手机、电脑都在。收藏页显示每个项目「收藏以来」涨了多少 Star，项目掉出榜单也不会丢。
-
-</td>
-<td width="38%" valign="top">
-
-<img src="docs/screenshots/phone-list.jpg" alt="手机端：生活领域的今日榜单" width="100%">
-
-<img src="docs/screenshots/phone-detail.jpg" alt="手机端：项目详情，含中文简介、标签、流量数据和 14 天趋势" width="100%">
-
-</td>
-</tr>
-</table>
 
 ### ⌨️ 顺手的细节
 
