@@ -6450,9 +6450,9 @@
     "at": "2026-11-14T14:44:28.284518+08:00"
   },
   "Goblinmine/homelab-diagram": {
-    "hash": "a705b674ba31b8bf3e2bce7222e544139e57cef8e37265548f357c124c96a8e9",
-    "summary": "根据 YAML 清单生成 r/homelab 风格的网络拓扑图（Python → SVG/PNG）。使用 Claude 编写。",
-    "at": "2026-11-14T14:44:28.284518+08:00"
+    "hash": "3561b378a7abad607ec06e224f9da19d8df546d01df93368aa43dba80c11a041",
+    "summary": "用于家庭实验室网络图的浏览器编辑器，可识别交换机端口、VLAN、服务器和虚拟机。描述你的实验室，或让 AI 来完成，然后通过拖放进行微调。C#/Blazor。",
+    "at": "2026-11-30T16:44:06.342624+08:00"
   },
   "kolbicz/WQFiles": {
     "hash": "87441b4bb9ac0b5539cf52ab8c8f60ba2502ed05cdce6a83540d79d3882671cb",
@@ -8568,5 +8568,25 @@
     "hash": "8f1181274ee464db588029cfa0c521bc9c0e4a3aad537d4351adfa793291eca7",
     "summary": "基于 Forge Neo 构建的更快、不使用 Gradio 的 AI 图像工作台，支持更多模型。",
     "at": "2026-11-29T15:42:59.617297+08:00"
+  },
+  "nexu-io/opengame": {
+    "hash": "42f1402f230b56437cea53e04afe0b716972a3206ab7469d47a1d37575542c4c",
+    "summary": "The Super Game Agent——借助 AI 发布你的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多种编程智能体（Claude Code、Codex、DeepSeek），并有 100 多款爆款游戏可供混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
+    "at": "2026-11-30T16:44:06.342624+08:00"
+  },
+  "Reukix/Reloc": {
+    "hash": "c355539dde93d410e707db59a990cbc5fe232d0cc257a35f51dc004ff27037b9",
+    "summary": "iOS 配件级位置模拟器 (iAP2/MFi-v3/NMEA)",
+    "at": "2026-11-30T16:44:06.342624+08:00"
+  },
+  "Ash793318/windows-hardware-monitor": {
+    "hash": "50dcb87b54671500f397b5586a743328ae097be827e279c474f2c1ca68bf0c1e",
+    "summary": "免费的开源 Windows 硬件监控应用，用于监控 CPU、GPU、RAM、SSD 温度、风扇转速和系统性能。",
+    "at": "2026-11-30T16:44:06.342624+08:00"
+  },
+  "leaf7684/windows-modern-media-player": {
+    "hash": "a61693357ac07702fa801ede6b5900180663e0627c973ff02f6d8caffe92b930",
+    "summary": "免费的开源 Windows 媒体播放器，具备 VLC 播放、视频流、字幕和画中画功能。",
+    "at": "2026-11-30T16:44:06.342624+08:00"
   }
 }
