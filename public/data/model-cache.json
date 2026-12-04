@@ -707,11 +707,11 @@
     "at": "2026-11-27T16:48:54.505219+08:00"
   },
   "meshy-dev/ThreeRT": {
-    "hash": "536ef6fb2f4c094583e6dc44630e1aafe62c1245df9a5f6307f7a179b463ff3b",
-    "summary": "基于 Rust 和 wgpu 引擎构建的硬件光线追踪实时路径追踪器，提供类似于 three.js 的 API 与场景包。",
+    "hash": "f3ddc3b30f2b9cc307ce499fd383a85a2196f5e4282bf0ac839fae3dc813d8e8",
+    "summary": "这是一个三维图形引擎的原生运行时，体积轻量且性能强劲，支持光线追踪渲染。",
     "category": "游戏与图形",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-11-27T16:48:54.505219+08:00"
+    "at": "2026-12-04T09:14:17.683387+08:00"
   },
   "Nebula4207/av1-video-encoder-gui": {
     "hash": "a8577e04dabdd5fa1b6b30eec460ed453e3e6a75872248340e8e295394c72ac7",
@@ -952,11 +952,11 @@
     "at": "2026-11-28T16:05:44.243153+08:00"
   },
   "ChazY11/medradar": {
-    "hash": "daf541eefb20dc997beaad2fda94b8563489893fb86b5ca08a5d978ba59b5fab",
-    "summary": "一个基于证据的研究平台，用于观察和研究医疗技术发展中的早期信号。",
+    "hash": "b7f4fd06fd7705309bed2e77296b828caa87de7ff7e0523f062d192400c36964",
+    "summary": "这是一个基于证据的医疗设备情报平台，聚合了数百万条医疗器械记录、专利和临床试验数据，让每项数据都有源可查。",
     "category": "科研与论文",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-11-28T16:05:44.243153+08:00"
+    "at": "2026-12-04T09:14:17.683387+08:00"
   },
   "erkamyaman/rea-games": {
     "hash": "4d96b7b878bcb3170134b492e66910f424c59ee9ab68423d9de8193ef52cf48a",
@@ -1379,11 +1379,11 @@
     "at": "2026-11-28T16:05:44.243153+08:00"
   },
   "m89wppy/BlueOS": {
-    "hash": "0cbeff14e741516991bb03c86aecb234ebd1e9a0113d00c73e60bd171b51b8cd",
-    "summary": "受 Blue Archive 启发的 Android 17 自定义 ROM，基于 LineageOS 24.0 开发并适配多款主流机型。",
+    "hash": "46be04e64b922457a2ff045b3c214f9f6755d04f76d8fdbc812118abb2512138",
+    "summary": "这是一个受《蔚蓝档案》启发的 Android 17 自定义 ROM，基于 LineageOS 24.0 开发，适配 Google Pixel 6a 设备。",
     "category": "移动与桌面",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-11-28T16:05:44.243153+08:00"
+    "at": "2026-12-04T09:14:17.683387+08:00"
   },
   "Lucifix/newsnest": {
     "hash": "cdf774f8d377f019de82c1306b93302f4a9e117ca0827ce311c357878e9c4850",
@@ -1659,11 +1659,11 @@
     "at": "2026-12-02T00:17:13.141772+08:00"
   },
   "hieunc229/mailflare": {
-    "hash": "6ecdcdc4c54b3487f3643133c2d74f20c6414a27cda9eb966298ae80a536e7e8",
-    "summary": "为专业人士和团队打造的电子邮件客户端，满足高效沟通需求。",
-    "category": "效率与办公",
+    "hash": "cb91332cd838fe719d358f39d3d540230c42239dd63651201375b5be37b602e2",
+    "summary": "这是一个面向专业人士和团队的开源电子邮箱与工作空间解决方案，方便你管理日常邮件和办公协作。",
+    "category": "自托管",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-11-29T15:42:59.617297+08:00"
+    "at": "2026-12-04T09:14:17.683387+08:00"
   },
   "crmne/zapfast": {
     "hash": "7dd0cf06a162f7bb95e6ef300ab95d2bba0a23e79c158dae6c63785ddf989615",
@@ -1925,11 +1925,11 @@
     "at": "2026-11-29T15:42:59.617297+08:00"
   },
   "erkamyaman/rust-anything": {
-    "hash": "281aa68b240556a9b618688067639f36f2f148b75a2cc7fd44df253f599f47ac",
-    "summary": "Rust anything 帮你将各类应用逐步重构为 Rust，并在每一步与原应用进行校验，支持多种主流编程语言。",
+    "hash": "991e3a7fe33c8bd775d5928ac4cfacdbe3cd834dc76d6fc27fc24c5f757b247d",
+    "summary": "这是一个用 Rust 逐步重写各种语言应用的工具，支持在每一步与原程序进行校验，确保重写过程的安全与准确。",
     "category": "开发工具",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-11-29T15:42:59.617297+08:00"
+    "at": "2026-12-04T09:14:17.683387+08:00"
   },
   "l0ng-ai/openidea": {
     "hash": "e8079041058eec4ff21063ec16e1e77705fa330ed6b493555d6611b0821f13ae",
@@ -1988,11 +1988,11 @@
     "at": "2026-11-29T15:42:59.617297+08:00"
   },
   "XinaTian/MROffice": {
-    "hash": "f1c7b960df7e09ab3522f50148397bd0e3c64e159cbf8832d5a8180b25bf2a8a",
-    "summary": "这是一个开源的 AI 办公套件，支持在浏览器中编辑 Word、Excel、PPT 等真实文件，并提供 MCP 服务方便 AI 工具调用。",
+    "hash": "67908be1624382ab426f7b0328f1568a6b4f895fc51bc7c317d6c22b94568c0a",
+    "summary": "这是一个开源的 AI 工作空间与文档编辑器，支持无缝编辑真实的 Word、Excel 和 PowerPoint 文件。",
     "category": "效率与办公",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-11-29T15:42:59.617297+08:00"
+    "at": "2026-12-04T09:14:17.683387+08:00"
   },
   "deepseek-ai/chat-demo": {
     "hash": "66f707055e2863cd4fa96b5cb604ada30ac78faeb7486bcd6b21a4901a41c1f6",
@@ -3318,11 +3318,11 @@
     "at": "2026-12-02T00:17:13.141772+08:00"
   },
   "jub0t/Concat": {
-    "hash": "40771aae67f9709a96dd0044de441d24ed4bc51384e4e16eca70428cc3806189",
-    "summary": "这是一个开源的视频编辑器，作为 CapCut 等剪辑软件的替代品，支持离线优先和非线性编辑。",
+    "hash": "d22b21fab5b46e8966e288ef7a8cc38b8960f6881159a376312d23bb77c17db4",
+    "summary": "这是一个开源的 CapCut 替代品，基于 Rust 开发，提供离线优先的非线性视频编辑功能。",
     "category": "音视频与图像",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-12-02T00:17:13.141772+08:00"
+    "at": "2026-12-04T09:14:17.683387+08:00"
   },
   "Droid-Deck/DroidDeck": {
     "hash": "88d7ada0537d9a0fe1ef689a0728907b4d8e6582ad709b012e748947bd98df97",
@@ -3430,11 +3430,11 @@
     "at": "2026-12-02T00:17:13.141772+08:00"
   },
   "AhmadHassan-BTed/Jantt": {
-    "hash": "2c79feffc077c55cf99cc380f6242e74548555f6c172c1be36da5310b000d28e",
-    "summary": "这是一个零代码、免费且开源的工具，支持通过 AI 创建交互式甘特图并内置 AI 助手。",
+    "hash": "7f4d1e10b4e8479ee47c705ed8f34b4110b67a9a7385db998f1c5d8174bd631e",
+    "summary": "这是一个免费开源的甘特图和路线图工具，内置 AI 功能，支持时间线规划、看板、依赖管理和预算控制。",
     "category": "效率与办公",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-12-02T00:17:13.141772+08:00"
+    "at": "2026-12-04T09:14:17.683387+08:00"
   },
   "totec448-spec/chat-on-steroids": {
     "hash": "36a12c0880afbecb4a753a4b5a2a9400bc6c09cbaed1d90bec8e17c11b6ba247",
@@ -3738,11 +3738,11 @@
     "at": "2026-12-03T05:44:27.327741+08:00"
   },
   "HSgod/ps5-fpsunlocker-gta6": {
-    "hash": "d593211aa6f81daa32dc07bcef1d904044b62af31f8056fd08017b06bb30236f",
-    "summary": "这是一个为越狱版 PS5 打造的工具，用于在 Vice City 中解锁帧率、启用帧生成并修复天气效果。",
-    "category": "游戏与图形",
+    "hash": "d2c7301f1478fe2038746209687573aaaa63d66ed4c670f84e73e67aa2d910f6",
+    "summary": "这是一个用于越狱 PS5 主机的工具，能为你解锁帧率并改善特定游戏的运行表现。",
+    "category": "游戏",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-12-03T05:44:27.327741+08:00"
+    "at": "2026-12-04T09:14:17.683387+08:00"
   },
   "staryone/motlab": {
     "hash": "632d1b862bb622b370f881820ac1a1e84f5aff04bb1b1e8f1d5d688096893230",
@@ -4086,5 +4086,257 @@
     "category": "游戏与图形",
     "model": "gemini-flash-lite-latest",
     "at": "2026-12-03T05:44:27.327741+08:00"
+  },
+  "obra/superpowers": {
+    "hash": "92f209e7344165c360d1025c9525accffea5726558abcc94d051ad7e8e55ac49",
+    "summary": "这是一个智能体技能框架和软件开发方法论，旨在帮助你提升 AI 辅助开发的效率。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "openvinotoolkit/openvino": {
+    "hash": "9617226aa653db4a7f205015ef1416f68edf1cfde1b69840d900b8d66ce7aee4",
+    "summary": "这是一个开源的 AI 推理优化与部署工具包，能帮你高效运行各类深度学习模型。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "mvanhorn/last30days-skill": {
+    "hash": "2bc8c4b134da27f480405940752e28011f67794f658084a4259977d6e1ab0780",
+    "summary": "这是一个顶级的智能体社交搜索引擎，能跨多个主流平台为你研究和检索任意主题。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "google-labs-code/stitch-skills": {
+    "hash": "5d0d6f9824bcbef0efd50a19c39f2f6996220fcf20459fb011cd13e1b7264f37",
+    "summary": "这是一个为 Stitch MCP 服务设计的智能体技能库，兼容多种主流编码智能体。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "wrong-nebula/forma": {
+    "hash": "5de1ba88c1191818342a09f04adcae8401cb1e4543110828e2080bcf6315f284",
+    "summary": "这是一个用 Rust 重写的无头 Blender 建模引擎，专为 AI 智能体打造，支持 CAD 和 MCP 服务。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "finiteloop/truss": {
+    "hash": "99288f8b6fc03ac54b3d068303e2a008f0cc0a277023b8a46c8089be29ea0778",
+    "summary": "这是一个专为智能体编写软件而设计的编程语言，能够更好地适配 AI 自动编码的需求。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "mocasus/unprompted": {
+    "hash": "e796187c85ca58a428d8bc54a21e9688c501f8d66b19df12744e9ee96f9416be",
+    "summary": "这是一个专为 AI 编码智能体设计的网页设计引擎和反平庸过滤器，能导出符合规范的现代 UI 代码。",
+    "category": "前端与界面",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "luka0x12/Lyra": {
+    "hash": "c339143def649389a2fd3d426f887ce4519c444c310bab780ca28f560e66e2f4",
+    "summary": "这是一个拥有 3.26 亿参数的解码器大模型，包含完整的预训练、微调和推理流水线。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "firecrawl/yoji": {
+    "hash": "32c7527eae9fd0ab93afeb81daa47815bde1043f52b0c0499d88fd86f3b99200",
+    "summary": "yoji 是一个极简的 AI 智能体工作区，能将你所需的一切集中整理在一个地方，让你专注于重要的事情。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "NebuSec/ArtexPot": {
+    "hash": "c52e2c27fbd770237ec74c4fafc1b315a09a9b393d5eb81300ded2076edbdaf9",
+    "summary": "ArtexPot 是一款能够反向攻击黑客智能体的蜜罐系统，用于增强安全防御能力。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "DEEIX-AI/cpui": {
+    "hash": "91c73bc702a9a61a856aad5e9b590930e85089a9af7968d672268680f8461ca7",
+    "summary": "cpui 是一个用 Rust 编写、在 CPU 上渲染的本地桌面应用框架。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "nullmoth/daisy": {
+    "hash": "223b32816af27392b721a45246ec580d5f1aa90bc5d0f53693911a218c8121eb",
+    "summary": "daisy 可以将 Windows 程序、旧版 32 位 Mac 应用和 VST 插件重写为 64 位 Mac 应用，提供完整源码。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "tshadofr/Leila": {
+    "hash": "dbd61920440695261249ad774896b076f483b2b34c99675e65dea0bf66c2e0bd",
+    "summary": "Leila 是一个集成了各项公开移植成果的启动器，让你在 PC 上一键体验 GTA 6。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "Lilpez/LPZ-Framegen": {
+    "hash": "2f2178eee8b2931f8174eecc52ebcfcaa651bc27fc525a1e9f3c2320ba4a2777",
+    "summary": "LPZ-Framegen 专为越狱的 PS5 提供帧生成功能，通过神经网络将游戏帧率从 30 FPS 提升至 60 FPS。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "Swordpdf/ps5-mvfg": {
+    "hash": "74b8bf135ddfb1a464434dafbe4a08af1e8f2c1c050b220c153079e486b67179",
+    "summary": "ps5-mvfg 是一款用于在越狱的 PS5 Pro 上向游戏注入帧生成的私有研究工具。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "JamesDimachkie/make-the-film": {
+    "hash": "b3885320b229dd2a7f944106536342cacd69f1b486ef7d1bd8acca47c902d08a",
+    "summary": "make-the-film 是一个面向编码智能体的技能扩展，能根据开放简报制作带有音画同步的短片和动态图形。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "hubscripttrue7044/newfangled-equivocate": {
+    "hash": "3f2f825cd6e686615460e5ff0a3d54538f633f20751394ed593a6d4ba8bef5ed",
+    "summary": "Newfangled Equivocate 是一款 Windows 桌面应用，可根据简短提示生成幽默委婉的答复，方便你在尴尬对话时复制使用。",
+    "category": "效率与办公",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "skypro87/transmit-5": {
+    "hash": "0e3a0b51e4a807aef0491c00e5451ef2ae450619cda7e7fee219e1d3eb15e527",
+    "summary": "Transmit 5 是一款面向 Windows 的双栏文件传输客户端，支持 SFTP、S3 连接、同步浏览及批量队列传输等功能。",
+    "category": "效率与办公",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "Shukla537/tabby-terminal": {
+    "hash": "f3d598aec69982b9e62fb9b577cce429cf6bd9ccfec7ac72b617111c1a44f3ab",
+    "summary": "Tabby Terminal 是一个跨平台的终端模拟器，支持分屏、SSH、串口连接及插件扩展，适合系统管理员和开发者使用。",
+    "category": "命令行与系统",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "seeARMS/keystone": {
+    "hash": "9b959da3702f5f20b7bca26d441adc37a65fdac2ec280fe20a6493095aa5961f",
+    "summary": "Keystone 是一个面向 UniFi Protect 的开源虚拟 AI 密钥与端口，支持使用本地模型进行自然语言搜索和事件描述。",
+    "category": "智能家居与硬件",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "sikoGD/playDB-CNT": {
+    "hash": "7bd99deb407e1387cbe2123ce7d31374107d316909eb950de70ff2f3a396e87c",
+    "summary": "PlayDB-CNT 是一个专门的启动器，带有用于网络检查的本地回环服务器，方便游玩网络测试相关内容。",
+    "category": "游戏",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "designs-here/designs.here": {
+    "hash": "6238e5a20424bbf3e75ea0ec956773353fff0d334201312cc102143ed6be24da",
+    "summary": "Designs.here 提供可直接使用的优质界面设计，包含适用于 React、HTML 和 Figma 的 UI 组件与模板。",
+    "category": "前端与界面",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "Lysmoonlink/rpocket-OptionsCommander": {
+    "hash": "b48a37d6e6470886d6864df96ead53214bed5a2ca52bff5d0ca56ce1299c0a0f",
+    "summary": "rpocket-OptionsCommander 是一个基于多智能体的 Alpaca 模拟交易平台，支持 CLI 下单、策略回测及自动化风控。",
+    "category": "理财与金融",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "contrastdata/lakeserve": {
+    "hash": "28c829b2797e6c325e1491eb00eef3623864c08be82174ea8fa91f6528d0bb6c",
+    "summary": "Lakeserve 是一个基于 Apache Iceberg 构建的超快实时数据库，并且兼容 Spark Connect。",
+    "category": "数据与基础设施",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "Monsterwerewolftail/repdix-rpocket-team": {
+    "hash": "67ad9fb81fa0d3b779748b0cfa2a68371985e389a0a3bda7e0cdbc7924063f46",
+    "summary": "这是一个通用的 Telegram 机器人编排器，允许你使用自然语言与 MySQL、PostgreSQL 和 SQLite 数据库进行交互。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "riyaniii/Chelsea": {
+    "hash": "18fa36ebdf66bca784ebe61b3b261dc4b5edd2c6dde550dbd054b5aa4ebdab00",
+    "summary": "Chelsea 是一个专为你的影视节目打造的聚合管理中心，采用 GTK 和 Libadwaita 构建。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "GladiusTyrfing/HJT_Shaders": {
+    "hash": "d28e876fef1bc1dd986998a8e23b27a8ed8356975561d8efdca56bf73ba3a256",
+    "summary": "HJT_Shaders 是一个为 Blender 开发的还原游戏风格的卡通着色器插件。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "krisgfx9/Wireless-Device-Battery-Monitor": {
+    "hash": "d3323ed04a06e065a0a89f01b04afcca3f1c915e1e915e87c5e41db4e58406df",
+    "summary": "这是一个适用于 Windows 10/11 的任务栏托盘应用，无需官方厂商软件即可实时显示各类无线鼠标、耳机、键盘和手柄的电量。",
+    "category": "效率与办公",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "Koimsurai/Arke": {
+    "hash": "9d817076feb5f62dc7743a3b95827a51de86dda90c0d85b85f9a090116db2c0a",
+    "summary": "这是一个为 Windows 打造的快速且美观的文件管理器，采用 Rust 和 GPUI 构建，带来流畅的文件浏览体验。",
+    "category": "效率与办公",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "mornyeapp/Mornye-Desktop": {
+    "hash": "3f994d12d63080c096a85e9d01556a1a6525b69fd54489b40eb72affeebeaf41",
+    "summary": "这是一个跨平台的桌面音乐播放器，专为你的本地音乐库打造，开源且无广告、无订阅。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "justjake/fujimod": {
+    "hash": "edd4075d5d5de8ad157bf30a306954f0abd5a19c1356919047e541fc1dbf3346",
+    "summary": "这是一个富士相机修改工具，用于相关的固件与硬件调试操作。",
+    "category": "其他",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "ymusic-io/YMusicV4": {
+    "hash": "199919bb2d801ec63c8d5e3123aeef732b621047c0901d7e173188b9d1217c4e",
+    "summary": "这是一个多平台的音乐播放器，支持 Android 等系统，带给你便捷的音乐播放体验。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "Mayzmei/anime-series-maker": {
+    "hash": "16b325ba3a8e7ab61687f4e22b1a8be13c4109e856b8d26f2365c876cf3b76c6",
+    "summary": "这是一个可以通过两个角色设定和一行故事自动生成 AI 动画剧集的工具，支持在 Claude Code 或 Codex 中作为智能体技能使用。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "Jakeschincariol/replica-skill": {
+    "hash": "7cf2d9d23a2f6c8dbb3383beccd1a8b3d865dff20ee5d37072abdc8f3754686f",
+    "summary": "提供 11 个免费的 Claude 技能，用于逆向工程、重建、测试并修复任意应用中的漏洞和用户痛点。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "devswha/ovis": {
+    "hash": "013ce81d98169a0a300aea6c42a62b68aa193bb927ebb05ea270a525bc47d165",
+    "summary": "这是一个免费开源的 herdr 浏览器与手机客户端，提供 Claude Code 和各类编码智能体的聊天与实时终端功能。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "linuxkid473/maclator": {
+    "hash": "f770ee03734be0ef157d324912ceafdb04863c893f7052b8529a277234415a72",
+    "summary": "这是一个反向 Rosetta 模拟器，让你能够在 Intel Mac 上运行 arm64 架构的 macOS 应用。",
+    "category": "命令行与系统",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-04T09:14:17.683387+08:00"
   }
 }
