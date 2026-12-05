@@ -8370,9 +8370,9 @@
     "at": "2026-11-26T16:37:36.525215+08:00"
   },
   "alesha-pro/llm.asm": {
-    "hash": "d55dc3b712bbafa0006a3e6eaf8efeaa36d2ffb7fe961e6cc97c9fef45669f31",
-    "summary": "Qwen3-0.6B 推理（12 KB）、裸机可引导操作系统（22 KB）以及从零开始的 Mini-GPT 训练器，带实时盲文 TUI（32 KB），100% 纯 x86-64 NASM 汇编。零 C、零 libc、零依赖。",
-    "at": "2026-11-26T16:37:36.525215+08:00"
+    "hash": "ad041aa7c47dcc6f125981ade557721a077c2a6c49113056ef9866bb02f6a967",
+    "summary": "超越 Linux、CUDA 和操作系统：裸机 UEFI Ring-0 自进化 AI 操作系统，在单块 RTX 3090 上运行 Qwen4-35B-A3B，采用纯 x86-64 NASM 和 SM86 SASS（150 个 token/ 秒，22 GB VRAM 中 64K 上下文，Tiny C + 热重载）。",
+    "at": "2026-12-05T16:03:43.029705+08:00"
   },
   "erkamyaman/rea-games": {
     "hash": "4d96b7b878bcb3170134b492e66910f424c59ee9ab68423d9de8193ef52cf48a",
@@ -8593,5 +8593,10 @@
     "hash": "f1d1933551923b52e81a9977694bc845e434963210c1900c771e41a9eb054c7f",
     "summary": "在你的 PC 上运行 Apple 芯片版 macOS：台式机和笔记本电脑。NVIDIA 显卡，AMD 和英特尔实验性支持，通过以太网或 Wi-Fi 安装。Stambha 0.6.2 已发布：一次下载，适用于所有 GPU。",
     "at": "2026-12-04T09:14:17.683387+08:00"
+  },
+  "ktorio/ktor": {
+    "hash": "85064b863331f50d753757108d1354a21a61cb5aea8801b1109973248259ed36",
+    "summary": "使用 Kotlin 快速创建互联应用的框架，只需投入极少的精力",
+    "at": "2026-12-05T16:03:43.029705+08:00"
   }
 }
