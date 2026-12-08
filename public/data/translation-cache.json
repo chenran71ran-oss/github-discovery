@@ -4320,9 +4320,9 @@
     "at": "2026-11-06T15:00:22.164862+08:00"
   },
   "EchoMusicApp/Echo-Music": {
-    "hash": "3b497c7c5350142e0c333e493c9d9abfccf2d83a21515688e9e50d9508d4fd12",
-    "summary": "YouTube音乐客户端",
-    "at": "2026-11-06T15:00:22.164862+08:00"
+    "hash": "9964bf4018888885a88bbe7194a4490027278ef587a197dead6621f9b2ae2675",
+    "summary": "一款适用于 Android 的免费开源 YouTube Music 客户端。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
   },
   "ashishps1/awesome-system-design-resources": {
     "hash": "c65ffbe952392b061630c500439d45c71e783478632dc56002c910f78bb5319e",
@@ -4425,9 +4425,9 @@
     "at": "2026-11-06T15:00:22.164862+08:00"
   },
   "andrew-babo/muse4ai": {
-    "hash": "10796e31711e27903fa246a80fcb5696deecef88b92e905ec67b42b7bf0e57fb",
-    "summary": "Muse4AI —让您的AI代理制作图片和视频。通过REST、MCP和OAuth为Muse提供本地Windows网桥。",
-    "at": "2026-11-06T15:00:22.164862+08:00"
+    "hash": "928bf14ce2270f1832aecc745a24ed8be73325feb26c0c2dfe7761c2d6ab82f3",
+    "summary": "Muse4AI——开源桌面应用，为你的 Muse 账户提供持久的 AI 员工（身份、记忆、技能），并让 Claude、ChatGPT、Cursor 和其他智能体通过 MCP、REST 或 CLI 向他们提供简报。本地优先。Windows + 实验性 Linux。与 Meta 无关。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
   },
   "brightsongwrath/personal-data-deletor-osint": {
     "hash": "3bf6b15d09d5ed0a9ead986828b0354ef92800cadebcb2d3c875fc664b84b311",
@@ -4920,9 +4920,9 @@
     "at": "2026-11-07T14:14:16.576366+08:00"
   },
   "osaurus-ai/osaurus": {
-    "hash": "66cc89f07b5aeacf40e4114dd704beb2e51fb8b78a1d6aecd66e9f32ea30d13f",
-    "summary": "拥有您的人工智能。原生macOS利用人工智能代理--任何模型、持久内存、自主执行、加密身份。内置Swift。完全离线。开源。",
-    "at": "2026-11-07T14:14:16.576366+08:00"
+    "hash": "3b75a9a9c89509ac2cd426bebb148c1e3b8511849cf149f5230df7c814e6ce0e",
+    "summary": "掌控你的 AI。适用于 macOS 的开源智能体框架。运行具备持久性内存、技能、工具和自主执行能力的本地或云端模型。使用 Swift 构建。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
   },
   "StarRocks/starrocks": {
     "hash": "1e50c65e3db73d2378f252a962366337b98ebcfd61978c82e83e2b8ae382e699",
@@ -8603,5 +8603,135 @@
     "hash": "771c5e13aa40e00e4b8857f5896d5da076a195dc681f8b28b735765552ebe629",
     "summary": "你的桌面图标会站起来，跟着你的音乐打篮球。适用于 Mac 和 Windows。非商业用途可免费使用。",
     "at": "2026-12-07T16:36:34.257157+08:00"
+  },
+  "helm/helm": {
+    "hash": "c64f70c83a4b53ae86ad8bc2d08ff985c093e68e0b56de01b4b92207d087eabc",
+    "summary": "Kubernetes 包管理器",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "prettier/prettier": {
+    "hash": "7b556c37f0b6a5060bae76bd4167509b2bbb9b5ec07a4ed5cbf597fb44adab13",
+    "summary": "Prettier 是一款具有鲜明风格的 formatter。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "fluxcd/flux2": {
+    "hash": "47596f43e8cbc9b4d556ab64fbc5728ad61e67eeb87f310dd7080eacacb78308",
+    "summary": "适用于 Kubernetes 的开放且可扩展的持续交付解决方案。由 GitOps Toolkit 提供支持。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "rancher/rancher": {
+    "hash": "e043e0d148194c91e7d1dc2c1639ba40810fccec07ef70cdeccc7c83965e7d7f",
+    "summary": "完整的集装箱管理平台",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "goharbor/harbor": {
+    "hash": "d5b5ae9f0a070ecc2cecdb1f9b1f14e6f2e9b0927a31a20a26d3c0ad2b494082",
+    "summary": "Harbor 是一个经云原生计算基金会（CNCF）认证的开源容器镜像仓库，通过策略、基于角色的访问控制、漏洞扫描和签名功能，安全地管理容器镜像和其他 OCI 工件。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "grafana/loki": {
+    "hash": "3cba11ce93ada8a500f85258211a71fa6023d1be2e6f37075d0c32b5f6876a1a",
+    "summary": "就像普罗米修斯，但针对的是日志。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "jackwener/OpenCLI": {
+    "hash": "dc766f2d871ab0d945d161d9a3532b77887a06b974ebeb2d3fa689ad3f4f142f",
+    "summary": "将任何网站变成你的 CLI，并为 AI 智能体（Claude Code、Cursor、MCP）自动化你的已登录 Chrome。170 多个内置网站适配器 + 通用浏览器基元。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "flectar/mail": {
+    "hash": "a55ae6b037d41a6c5460776dfb7117ae66a94f984bd7059e0ef053c79cedc49f",
+    "summary": "从零开始，专为速度而打造。Flectar Mail 提供原生性能、即时启动，并在空闲时占用约 20 MB 的专用内存。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "avelino/awesome-go": {
+    "hash": "c657520a3c48137796d4f82c88d7900ecf7453ea46db9e417a5d90bfad3c1871",
+    "summary": "精选的优秀 Go 框架、库和软件列表",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "duixcom/Duix-Avatar": {
+    "hash": "76c2343fc0cd94573c2cddecbfb3e6009a016d7ec8db73054ddf8a037e4f05b4",
+    "summary": "🚀 真正开源的 AI 头像（数字人）工具包，用于离线视频生成和数字人克隆。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "cactus-compute/cactus": {
+    "hash": "5bbca808faae40399803478547b79a28708b081cd987b1bb4e01cde2bc5d5fbf",
+    "summary": "适用于消费类设备的 Sub-50mb 智能体、语音和视觉智能。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "yamadashy/repomix": {
+    "hash": "2b95d7c1f524f70fe4f5bdfa3684c0adc94a7ab08a6b61a33ffec84ab8878f9c",
+    "summary": "📦 Repomix 是一款功能强大的工具，可将你的整个代码仓库打包成一个对 AI 友好的文件。当你需要将代码库输入大型语言模型（LLM）或其他 AI 工具（如 Claude、ChatGPT、DeepSeek、Perplexity、Gemini、Gemma、Llama、Grok 等）时，这是你的完美选择。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "rxhanson/Rectangle": {
+    "hash": "b0ad4a96f8e1ae901e60a67f62a68d301bcb3a0e4a57c2ea617a77bf08a67e8e",
+    "summary": "使用键盘快捷键和对齐区域在 macOS 上移动窗口并调整其大小",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "jqlang/jq": {
+    "hash": "25a8e5362ab2514097c9a5517b1e0bb143f9c7c82237063d1c9ae831e3289ce4",
+    "summary": "命令行 JSON 处理程序",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "vivizzz007/vivi-music": {
+    "hash": "2aa5888dd5d38fd0d0174d5e8b8bf0a651b73ede393cd2408cb318e87d3800ef",
+    "summary": "Vivi-Music 是一款基于 Material 3 的 YouTube Music 客户端，适用于 Android。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "ronitsingh10/FineTune": {
+    "hash": "6954121b82ad3d6f2094d5efa15ae23730e436679f6c819cc5386f5e0edb030e",
+    "summary": "FineTune 是一款 macOS 菜单栏应用，用于实现按应用控制音量、多设备输出、音频路由和 10 段均衡器。SoundSource 的免费开源替代品。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "AbrahamPaulJ/nightmare-mobile": {
+    "hash": "b5e2e6278593c2d933917fdd2310d7b7c0f06fe236552a8a15b2987014d285ef",
+    "summary": "在 Android 设备上运行的 ComfyUI 风格节点图，用于图像 / 视频扩散。在 Qualcomm Hexagon NPU 上运行 MiniMax H3 和 WAN 2.2 14B。SD1.5、SDXL、Flux、Z-Image、Anima、Qwen Image 2.1、Krea 2 和 MOSS Image。内补、外补、ControlNet、LoRA、IP-Adapter 和 LivePortrait。完全离线，无需服务器，无需账号。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "hashicorp/vault": {
+    "hash": "3e43c421b5c74aa770accf4e8423dc9e283720a05485fa286809f6717220ec95",
+    "summary": "用于密钥管理、加密即服务和特权访问管理的工具",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "croffasia/itsaplan": {
+    "hash": "d8c9f3d45ddabdf256f6388f474e0d61d39749293d7203ce44570a80f6c02a8b",
+    "summary": "⭐️⭐️⭐️ Linear 和 Plane 的开源、自托管替代方案。项目管理和问题跟踪，团队和 AI 智能体并肩合作，共同规划和交付产品。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "GeorgeXie2333/usque-app": {
+    "hash": "22985f175d8438384b837edd25e3e3b545063cbd8ee3c3b48a5ae0e6102b20ce",
+    "summary": "适用于 Windows、macOS、Linux 和 Android 的非官方 Cloudflare WARP MASQUE 客户端：基于 MASQUE 的系统 VPN、SOCKS5 和 HTTP 代理，支持链式代理和路由规则。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "SethRobinson/Patchy": {
+    "hash": "c7f1332c290fb43721e2538b67074d436fba7adbe5dda5d8f11fd616bee24747",
+    "summary": "开源图像编辑器，专注于 PSD 兼容性和 Adobe Photoshop 用户熟悉的工作流程。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "open-quantum-safe/liboqs": {
+    "hash": "49b4376ffe211ffc1eab6645798c414cd7e5861b97d891f8ca7260956e10a427",
+    "summary": "用于原型设计和量子抗性加密技术试验的 C 语言库",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "libgdx/libgdx": {
+    "hash": "c891633d6e225d7acde45031bf05c9a47cde25ead81a4d3b6ab9330fd3f7a0d4",
+    "summary": "桌面 /Android/HTML5/iOS Java 游戏开发框架",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "apache/cassandra": {
+    "hash": "a31933de1af5be5e07f630ec2fa4f0ff28ab4247ed2bdcf55a7dd999831c2735",
+    "summary": "开源事务型分布式数据库。在商用硬件或云基础设施上实现线性可扩展性和经过验证的容错能力，且不影响性能。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "open-web-security/open-suite": {
+    "hash": "1eb4aee4d01f9392ac29648a4c0650500dd823895e21a6a71966cf55d18f278d",
+    "summary": "免费的开源 Web 安全测试套件：拦截代理、Repeater、Intruder、Collaborator 和内置的 ZAP 扫描器。Linux、macOS 和 Windows。AGPL-3.0。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "Jakeschincariol/founder-skill": {
+    "hash": "688c60d6d4343cd42b225b91db7e923fa480bd782cd4c9d16b2ad6e04c905fc8",
+    "summary": "11 项免费的 Claude 技能，可在你创办企业之前对其进行测试：一个接受过 Hormozi、Thiel 和 Jobs 培训的董事会、一名营销总监、一名首席财务官以及一个由 100 名买方智能体组成的消费者小组。免费，麻省理工学院。",
+    "at": "2026-12-08T19:01:56.827269+08:00"
   }
 }
