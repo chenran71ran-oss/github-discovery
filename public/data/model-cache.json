@@ -6508,5 +6508,75 @@
     "category": "开发工具",
     "model": "gemini-flash-lite-latest",
     "at": "2026-12-09T19:42:51.290890+08:00"
+  },
+  "forcedotcom/sf-skills": {
+    "hash": "b3b05ee1f04344e3ff83aacbc27f30fd834b05514ce520ec0758468e289211d2",
+    "summary": "Salesforce 精选的智能体技能集合，用于构建应用，针对 Agentforce 进行了优化并兼容各类 AI 工具。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "NousResearch/hermes-agent": {
+    "hash": "ad2e9ffbd873d0bec5a9d7ca5911a8c3620ec346c9d0a51a483e3ab23eb81f45",
+    "summary": "一个能够随你一起成长和进化的智能体项目。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "zed-industries/gpui": {
+    "hash": "06c4f95f6cdf39255ba806f85ed70b8544391066f7fafc5d5e5491f3cbfa5428",
+    "summary": "一个为 Rust 开发的 GPU 加速开源 UI 框架，结合了即时模式与保留模式的特点。",
+    "category": "前端与界面",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "MiniMax-AI/minimax-code": {
+    "hash": "7af81a8262044bf4286520b66e04384e11f000333ef2aff717ecb3505adf549a",
+    "summary": "MiniMax Code 在成本与注意力约束下提供智能化支持，帮助你更高效地进行编码。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "THU-MAIC/OpenMAIC": {
+    "hash": "61b25367dcf4c44199abac43ee80320882d622585d2db5877ae97169a3184614",
+    "summary": "开源多智能体互动课堂，让你一键体验沉浸式的多智能体学习过程。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "jamiepine/voicebox": {
+    "hash": "7a2992ffec1eb44f696e3fe41cd8d3cc203a21bdee6969d920f8691cddec9ea0",
+    "summary": "开源的 AI 语音工作室，支持声音克隆、语音听写和音频创作。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "genspark-ai/genoffice": {
+    "hash": "582b6611c35dcd794174300e455eb4654e126293044b3445e911b7830b4cd72f",
+    "summary": "免费开源的 AI 办公套件，内置 AI 智能体并提供 CLI 工具，支持本地创建和编辑各类文档文件。",
+    "category": "效率与办公",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "anthropics/claude-code": {
+    "hash": "244bd76896025a448c03f598aaa476c254f718bc5c2bdf5a87947f06351840df",
+    "summary": "运行在终端中的智能体编程工具，能理解你的代码库，通过自然语言帮你快速完成编码和 Git 工作流。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "vorssaint/vorssaint-utils": {
+    "hash": "8661b23da7834bca13d6bc1dc4b358505d37747986fb2fcbeeefccbdae1ebc5e",
+    "summary": "免费且开源的 macOS 菜单栏工具集。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "man-group/ArcticDB": {
+    "hash": "0343598e367197845c29e8193bfac560996cdb752ecf74c74932d92427b9dbac",
+    "summary": "为 Python 数据科学生态构建的高性能、无服务器的 DataFrame 数据库。",
+    "category": "数据与基础设施",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   }
 }

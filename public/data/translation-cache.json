@@ -595,9 +595,9 @@
     "at": "2026-10-30T13:49:17.238303+08:00"
   },
   "multica-ai/multica": {
-    "hash": "72bc2d616d5b8bdd5f520a097130f3a2d76e84d35c668b91922dfd6f1811c049",
-    "summary": "让人类和人工智能代理作为一个团队工作—开源和自托管。",
-    "at": "2026-10-30T13:49:17.238303+08:00"
+    "hash": "19faa7425af808833c99ed04b9db648f7b848a01fee0900a505222c85061af26",
+    "summary": "面向编程智能体的团队工作空间。将 Antigravity、Claude Code、Codex 等工具连接到一个共享看板。可自托管。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "strelov1/freehire": {
     "hash": "d0fe768de4852cf226120359bab90fc9ec561486fb029cf0bce2d6b62736008c",
@@ -1285,9 +1285,9 @@
     "at": "2026-10-30T13:49:17.238303+08:00"
   },
   "KnifeLemon/Filee": {
-    "hash": "e916572055c5c5ab7d474e3be90b4fe1fc0c8dd3d6187ccd659d75466d5f0b57",
-    "summary": "免费开源文件转换器。通过拖放离线转换263种格式—图像、PDF、Word、Excel、PowerPoint、HWP/HWPX、视频、音频、电子书和存档。无需上传，无需Office。",
-    "at": "2026-10-30T13:49:17.238303+08:00"
+    "hash": "b03e8c21bfd5278fe6fb5e868112ecd495e9af2d4342d6fa750d655b48864b41",
+    "summary": "免费的开源文件转换器。通过拖放离线转换 300 多种格式——图像、PDF、Word、Excel、PowerPoint、HWP/HWPX、视频、音频、电子书和压缩包。无需上传，无需 Office……",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "Droid-Deck/DroidDeck": {
     "hash": "88d7ada0537d9a0fe1ef689a0728907b4d8e6582ad709b012e748947bd98df97",
@@ -1305,9 +1305,9 @@
     "at": "2026-10-30T13:49:17.238303+08:00"
   },
   "jub0t/Concat": {
-    "hash": "d22b21fab5b46e8966e288ef7a8cc38b8960f6881159a376312d23bb77c17db4",
-    "summary": "开源的 CapCut 替代品。",
-    "at": "2026-11-25T16:51:20.382616+08:00"
+    "hash": "784bf201100971b749eb80b7861df43c77f011cc80a7069afb0fcbfd4d967697",
+    "summary": "开源的 CapCut 替代品（带 MCP）。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "deeplethe/utopia": {
     "hash": "3f4994f0f81c4fd39a337ecd480e98aa7f695ee585d473846a58f43e40b57c02",
@@ -2915,9 +2915,9 @@
     "at": "2026-11-02T15:58:39.387747+08:00"
   },
   "danestves/outlayr": {
-    "hash": "104cc7707e97826716a985be8f084bcd57418e7ec6ef064af65d37e2418374f5",
-    "summary": "适用于iPhone和Android的开源费用跟踪器、预算应用和订阅跟踪器。本地优先，使用Expo和Convex建造。",
-    "at": "2026-11-02T15:58:39.387747+08:00"
+    "hash": "30571e0d1c4dbf51a831e315ad8d5574c67aa5c40d96d473f081c0ce6e9434f7",
+    "summary": "Outlayr：适用于 iPhone、Android 和 Web 的开源支出跟踪和预算应用。跟踪支出、预算、订阅和债务。本地优先，使用 Expo、TanStack Start 和 Convex 构建。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "futureweb/garmin-intervals-bridge": {
     "hash": "e4d55602e65d3c94e41a0e3f657e04a247324bd7b4616dbe1775e7604845455e",
@@ -5150,9 +5150,9 @@
     "at": "2026-11-08T14:19:36.523794+08:00"
   },
   "DEEIX-AI/Winc": {
-    "hash": "1186e430abc2fadea1ad1d7bf78a24b8021ecae011d107b9a931b2f0e602ae0a",
-    "summary": "Winc使用Rust和自己的渲染引擎构建：它在0.1秒内启动，仅使用52 MB内存， 100,000行打开。多个光标、查找和替换以及并排差异都在那里，每个按键和滚动都会立即响应。",
-    "at": "2026-11-08T14:19:36.523794+08:00"
+    "hash": "935c40807e7954e5ec46056b51b94a78650c233a907746164ea58d0756081df7",
+    "summary": "winc 是一款桌面编辑器，使用 Rust 和我们自己的 UI 工具包 CPUI 构建而成。它大约在十分之一秒内启动，即使打开大文件也能保持轻快，并对每次按键和滚动操作立即做出响应。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "spiderveer1-byte/play-reactive-slick": {
     "hash": "a8304b44941e08245baa44c7e9825aa6365e12168bdd17f2de06d40f54c0e252",
@@ -5545,9 +5545,9 @@
     "at": "2026-11-10T15:30:16.144330+08:00"
   },
   "JakeATX/llamAmpere": {
-    "hash": "32b4936c0f6ddf1dc1a6cc3ba9eb07d4ad32ec2ff89dbdb24c4f4c4839998ccb",
-    "summary": "llama.cpp分叉，用于显着提高Ampere世代Nvidia卡（特别是RTX 3090/3090 Ti ）的性能：例如： qwen3.8在温度为1的100K代币世代上110 + tok/s ，支持完整的262K ctx。支持200k + ctx. 120 + TPS的低内存（ 12gb ）配置， QFN 3.8的3300 +预填充。",
-    "at": "2026-11-10T15:30:16.144330+08:00"
+    "hash": "4342f79f897d0c3878ad94b23453ef7edea4ca909cf72dfb4ee340317522b270",
+    "summary": "llama.cpp 分支，在安培架构显卡上显著提升性能：3090 示例（temp=1）：在 qwen4 35a3b 上，10 万深度时为 340TPS（5.9K 预填充）；在 qwen 27b 上，10 万深度时为 120+ tok/s；支持低内存（12GB）配置，可处理 20 万 + ctx。QFN 3.8 的 TPS 超过 120，预填充超过 3300。Inkling-2-mini：185+ TPS，深度为 10 万",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "tradesdontlie/tradingview-mcp": {
     "hash": "0f20b665730ab490745cabb5e183c8d68d72378f6b0d07ecf7ac991cc790a838",
@@ -7950,14 +7950,14 @@
     "at": "2026-11-22T15:07:06.539537+08:00"
   },
   "EL4CTEO/fast-anything": {
-    "hash": "84eb0efab39006a5d8bb518bc97fb556dce5cd29aa7da741348b704869fb06c6",
-    "summary": "不要用Rust重写。重写那 5% 的慢代码：分析 Python、Node 或 Ruby 应用，使用您的编码代理移植热点函数，并证明它们的行为相同。",
-    "at": "2026-11-23T15:53:36.482679+08:00"
+    "hash": "faf1a6b6b555e1ae1a7f6bc6a54b23998f4f883c7282f9482c6491af04ea1088",
+    "summary": "不要用 Rust 重写。重写那 5% 的慢代码：分析你的应用，使用你的编程智能体移植热点函数，并证明它们的行为相同。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "pierridotite/mobile-agent-testers": {
-    "hash": "11eb658da109b4ace97344787e121650c7c0196b85c28ed93ad79923bc58f2ac",
-    "summary": "20 名 AI 测试人员使用 20 款不同的手机，在 GitHub 的免费 Runner 上并行运行：iOS 模拟器和 Android 模拟器上的 Claude Code 代理，用于查找中断的流程、翻译、布局和无障碍性方面的漏洞",
-    "at": "2026-11-23T15:53:36.482679+08:00"
+    "hash": "5918ed562401e716d9f8d3488449788f761465fb478538162654b2891cbda6b3",
+    "summary": "像真实用户一样使用你的移动应用的 AI 测试员。20 个 Claude Code 智能体在 20 部 iOS 和安卓手机上并行运行，基于 GitHub Actions。它们会报告流程中断、翻译、布局和无障碍性方面的漏洞。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "leanprover-community/riemann-hypothesis": {
     "hash": "448da749c6ca46cf85b15ac05b52b6d9301cb3ddc6a3cb78f097348a6f55a488",
@@ -7995,9 +7995,9 @@
     "at": "2026-11-23T15:53:36.482679+08:00"
   },
   "w01fb0ss/PiBot": {
-    "hash": "1568bf2407819c406fa7a6f85a587ac08d36f78b8d8cf7ba1fe4f6c17979111a",
-    "summary": "面向您的桌面端开源、本地优先的 AI 代理团队：多代理群聊、电脑使用、浏览器、MCP、例程和审批。macOS、Windows、Linux + Android。基于 pi 构建。",
-    "at": "2026-11-23T15:53:36.482679+08:00"
+    "hash": "47d1de4923149207c4130b82367acf05b2e2c4ccf21910d13f0a7395d1022311",
+    "summary": "告诉 Pi 你需要什么：一个本地优先的 AI 智能体团队在你的电脑（macOS、Windows、Linux）上运行，在执行任何有风险的操作之前都会征求你的意见，即使是在你的手机上也是如此。群聊、Claude Code 和 Codex 作为机器人、计算机使用、浏览器、MCP。开源，无遥测。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "alexeytarasov8/jetbrains-pycharm-professional-win": {
     "hash": "c08d7c9bbe97e1c60d2dbd210d9c0783eef17a1fb4746209a77eee1ca38a21fb",
@@ -8733,5 +8733,205 @@
     "hash": "688c60d6d4343cd42b225b91db7e923fa480bd782cd4c9d16b2ad6e04c905fc8",
     "summary": "11 项免费的 Claude 技能，可在你创办企业之前对其进行测试：一个接受过 Hormozi、Thiel 和 Jobs 培训的董事会、一名营销总监、一名首席财务官以及一个由 100 名买方智能体组成的消费者小组。免费，麻省理工学院。",
     "at": "2026-12-08T19:01:56.827269+08:00"
+  },
+  "bex-co/bex": {
+    "hash": "03d266df7d21210ea68d20e1cd589e7ce73f4013143ed62f0da58f163cd2154c",
+    "summary": "开源的 Render 替代方案——原生支持 AI。Git 推送 → 构建 → 在你自己的基础设施上部署；智能体是第一类用户。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "Bubka/2FAuth": {
+    "hash": "a74cf547313f15c62f636c9c33826ed18dcd5f12b8929dfd2031744810de4383",
+    "summary": "一款用于管理你的双重身份验证 (2FA) 账户并生成其安全码的网页应用",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "phforner0/Xendroid-Plus": {
+    "hash": "612e78ad970638ea3c88c975581099919ac6f54bcd3f79772fcbbff66ab6b096",
+    "summary": "Xendroid+ 是 Xendroid 的增强版分支，旨在推进 Android 上的 Xbox 360 模拟。它在原项目的基础上进行了扩展，重点关注更好的性能、更广泛的游戏兼容性、更出色的图形和音频以及更完善的用户体验。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "opnsense/core": {
+    "hash": "092c2b003108337d710521a7c3494c82df4601b5f872a3f95500ca744e262625",
+    "summary": "OPNsense GUI、API 和系统后端",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "ArduPilot/ardupilot": {
+    "hash": "baeca22076632ce8342fffef1954e951eca07dbbee3d759e85e356e81f785872",
+    "summary": "ArduPlane、ArduCopter、ArduRover、ArduSub 源代码",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "Bennettxai/FounderOS": {
+    "hash": "fe019a717053992e116f4164a12d4463cbce91a3121f9df1cb3bd371e4ba2f0e",
+    "summary": "一个开源的单人运营业务指挥中心：通过一个实时仪表板，以 AI 辅助部门（沟通、漏斗、社交、财务、智能体和知识图谱）的形式运营一家由单人运营的公司。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "open-metadata/OpenMetadata": {
+    "hash": "e75737c74b1a602525c5d4a7256cff2ee047bddf487ae25b8b45e521d822c118",
+    "summary": "OpenMetadata 是用于为人类、AI 助手和智能体构建可信数据上下文和业务语义的开放平台，是面向数据和 AI 的开放上下文层。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "Ylianst/MeshCentral": {
+    "hash": "0b937d081040720aeddcb3213c682c87e024fa6922d2d5eb8720c989974d4b3e",
+    "summary": "一个完整的基于 Web 的远程监控和管理网站。设置完成后，你可以安装智能体，并对本地网络或互联网上的设备执行远程桌面会话。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "firebase/firebase-ios-sdk": {
+    "hash": "f7c43c85d79a96938dd8e7644d8feb5710ae415c635857ddbe35a55f0bb6a9bc",
+    "summary": "适用于 Apple 应用开发的 Firebase SDK",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "Azure/azure-sdk-for-net": {
+    "hash": "bb33d51c89eca68bfcdb17b514cf2b6750b8a3c385be17bf896476e0822548ea",
+    "summary": "此代码仓库用于 Azure SDK for .NET 的活跃开发。对于 SDK 的使用者，我们建议访问我们的公开开发者文档 https://learn.microsoft.com/dotnet/azure/ 或我们的版本化开发者文档 https://azure.github.io/azure-sdk-for-net。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "microsoft/FreeHand": {
+    "hash": "6d664530be4d114247c4be2c04b3a59bca5dcfd74bc2657201d4d7872996ed6e",
+    "summary": "苦涩的教训，适用于智能体工具：预设工作流程有助于较弱的模型，但会阻碍前沿模型的发展。Freehand 只保留一个 bash 工具、一个约 200 字的提示、一个由模型自行管理的上下文，以及一个用于衡量上下文、成本和时间的仪表，其余部分则交给模型处理。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "tiann/iDroid": {
+    "hash": "0e6641e08a4a67c4e9791dc4dd7122098e9461b7fd2e221ac0cbe57da4b243b7",
+    "summary": "打开一个应用。你正在使用 iOS 系统。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "51bodila/quant-trading-math": {
+    "hash": "80c55a4907103de1d31ded32d9223074558a942e0ec9c1a529d9560b19b662b4",
+    "summary": "量化交易机器人的背后数学：10 个级别、50 个公式、148 个经过测试的 Python 函数，适用于任何交易系统。包含面试问题。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "Misakago/langcore-live2d-studio": {
+    "hash": "b1c52864fef41c609b63d1f50d6d8fe4e5010151a821080d72e7dba65c722d47",
+    "summary": "适用于 LangCore 的零 SDK WebGL2 Live2D Studio（47 个部件的 Nano Banana 3 骨架、Physics3、本地 ARKit 52 隐私面部跟踪、5 种语言的桌面和移动端 UI + Agent Skill）",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "facebookresearch/universal-brain": {
+    "hash": "d94a5dea2ec6a5cd5c0bc19947520a3462c590ce7f86d168d31e0ccfb2ca211f",
+    "summary": "Universal Brain Model：适用于 EEG、MEG、iEEG、fMRI 和 fNIRS 的单一基础模型",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "NVlabs/nanolize": {
+    "hash": "8c7b6519a0c6ff1da3e0bfb64501a16f7d347ca217a96f3f6d79b9135b863995",
+    "summary": "将任何代码库纳米化为纳米代码库。代码减半，同时保留所有（选定）行为。Discord：https://discord.com/invite/dfVuTAB4GD",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "skuza-oss/vodka": {
+    "hash": "33029b40f701644f537025e12446c936766915d595dde4e814ddda42fc5c343b",
+    "summary": "VODKA——由 skuza 打造的高性能 Windows D3D12 Xbox 系列兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "githubnext/projections": {
+    "hash": "8cc560ab2c8c6e9fc43da04d95527710c60688fcaea5fcbf294c5410fb05cbba",
+    "summary": "审核代码变更（不审核代码）",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "goccy/go-linux": {
+    "hash": "c84fff7e333f5e24b363d5fb5c00f4dd76c8971b34735b84d9e180e54313ba7d",
+    "summary": "Go 进程中的 Linux 机器：一个转换为 Go 的真正 Linux 内核，可运行 Linux 程序和 OCI 容器镜像，无需守护进程、root、虚拟机管理程序或 cgo",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "Tracktercharge/RustyFiles-X": {
+    "hash": "1338d12261d45d4368bafefe5a94afcb7c680c82059628fb7b17d866bb80bd49",
+    "summary": "RustyFiles 的社区分支——一款适用于 Windows 和 macOS 的快速文件管理器，永不卡顿：选项卡、双窗格、将存档作为文件夹以及 Quick Look 风格的预览，并提供插件系统和便携式版本。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "ObsidianPacker/Stirling-PDF": {
+    "hash": "5b49fa4d0876fc5466bb11d04881eeccce99f7064632b302af3ff5f276a8dfa1",
+    "summary": "以隐私为先的 PDF 工具箱，包含 50 多种工具：合并、拆分、压缩、OCR、转换、签名和密文处理。在 Windows 上 100% 本地运行。无需上传，无需账号，无水印。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "pengx17/live2d-forge": {
+    "hash": "cddda09534deac4fdd2333a6de6795f418cb5e84318aa25a143ac042a0b149c6",
+    "summary": "单图像到 Live2D 管道、纯 WebGPU 交互阶段和 27 门自动化质检。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "arpitakatagal007/davinci-resolve-cedaven-color-studio": {
+    "hash": "5e393a026e5cb162438faf5712cdc82318a3d54bca77af2b59c3c30bb007ddfd",
+    "summary": "适用于 DaVinci Resolve 的 Cedaven 调色工具——经过工作室调校，专为精确调色工作流程而打造。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "minaboshra933-stack/capcut-pro-lebelin-video-editor": {
+    "hash": "0af2fcaa3ae4c3c7011509cacdc08a20c6b6b2b31c77205e4f37145667cf05c9",
+    "summary": "CapCut Pro Lebelin 为结构化视频项目提供了一个简化的编辑工作空间。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "Chromezushow/youtube-downloader": {
+    "hash": "cb19f0e311af29693a7f153c0a309e93cedddcd82de175cb842316a60a49a348",
+    "summary": "适用于 Windows 的简单 YouTube 下载器。一键保存最高 4K 分辨率的视频和音频。同样适用于 Vimeo、TikTok 和 1000 多个网站。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "adramelech/MyXterm": {
+    "hash": "b76b8d48b9e1516f21528244ec73773f232988057ac2eabbf96d4ca33bd971c5",
+    "summary": "适用于 macOS、Windows 和 Linux 的免费开源 SSH 客户端和连接管理器：选项卡式 SSH、Telnet 和串行、SFTP 面板和指挥器、隧道、X11、内置 RDP 选项卡、通过你的查看器使用 VNC。Rust + GPUI。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "krystianokris/aura-domu": {
+    "hash": "9914c108228916d9014463d3be53e372e27d7d7ab5c61f082bae1479bf4a2516",
+    "summary": "Aura domu——全屏 Home Assistant 仪表板卡片：房间、气候、暖气、天气、能源、安保、垃圾桶、F1 和足球。无需 YAML，支持 10 种语言。☕ 支持：buymeacoffee.com/krystianokris",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "koorchik/swarmy": {
+    "hash": "437a52911923fac696e5caf1616f0533339787f129881bb495f0dd03e92eba4c",
+    "summary": "终端中用于编程智能体的实时分析仪表板：Claude Code、OpenAI Codex 和 Google Antigravity 汇聚一堂。每个智能体和子智能体的实时信息、历史记录、API 等效支出、每个项目的每周限额、工作树、登录保管库。仅限本地、只读、一个静态二进制文件。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "ankitjha67/JARVIS": {
+    "hash": "e1ce8c7f309b495defc15ce6c48e2a92df67c764336e1d1ba28b1e33bdf72722",
+    "summary": "适用于 Windows 和 macOS 的个人 AI 桌面助手（测试版）。316 款经过审核的工具、一款语音驱动的 HUD、每日桌面、详细的天气和空气质量信息、唤醒词以及每项服务的多家提供商（印度优先）。Python + React + Kotlin。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "Hazrat-Ali9/Database-Engineering-Security": {
+    "hash": "82614770f884d01b1fea19484b3d18503acd641d1cb1e499f159c5c0a27710b1",
+    "summary": "🚟数据库🚠是🚃几乎🚋所有🚞数字✈应用🛩的基础🛬。🪂从🚙金融☂平台、⛱医疗🛼系统🚅到🚤企业🚌应用、🚍AI🛺驱动🚧的服务、⛴分布式🏦云🏘基础设施，🏘可靠💒的数据🏛管理🏖是💈至关重要的⛩。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "OjasMor/haven-health": {
+    "hash": "7a44e7007e9f6aa0a0242588e2ab66517873be602d789ab997a2a52fa6e91218",
+    "summary": "Haven：一款在你的 Mac 上运行的私密型设备端健康伴侣，适合全家人使用。免费且开源。没有任何信息会离开你的电脑。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "PIPNIK-uhhhh/Melancholy-Weathers": {
+    "hash": "3025528d201506ea5f54f36b1642c7bcbde8546a4d4b2ea1b19cb410b1d9e430",
+    "summary": "这是《潜行者：异常》的一款替代天气插件，具有独特但自然的外观——这是我尝试重现经典《潜行者》模组（主要是《Misery》）氛围的成果。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "laravel/rust": {
+    "hash": "8bcc5531b083bd2d8498d809f9ad7d59731525714b3beec435f1c26bf0cc46b4",
+    "summary": "Laravel Rust 是一个用于开发雄心勃勃的应用的全栈 Web 框架。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "laravel/rust-framework": {
+    "hash": "9cb61aa41989fa5a0b5f387afdd77c1e7f76ae6364063dce2b16bf1477be12ce",
+    "summary": "Laravel 是一个用于构建雄心勃勃的应用的 Web 应用框架。这是该框架在 Rust 中的实现。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "honojs/hono": {
+    "hash": "e3d79127bdd2d5e7f2296bfc949efb0e0a126cf9c86a84ae9f17866385ddc3bb",
+    "summary": "基于 Web 标准的 Web 框架",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "google/comprehensive-rust": {
+    "hash": "ba8d8e65e9d6720259272401b90705493e4ff931bce6687dce0b6d0fecc20160",
+    "summary": "这是 Google Android 团队使用的 Rust 课程。它为你提供了快速教授 Rust 的材料。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "kestra-io/kestra": {
+    "hash": "5449d3ae5b7a75031a279de7a8920042adad9c98637fd867ea34f24b6be49962",
+    "summary": "随时随地编排一切。适用于跨数据、基础设施、业务流程和 AI 智能体的工作流的开源控制面。声明式 YAML、事件驱动、任何语言、Git 版本控制，可扩展至数百万次执行。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "istio/istio": {
+    "hash": "581e13b36c0fe65b64878168f7a042cd346b413ff68bece8f4d8fa8100011b8b",
+    "summary": "连接、保护、控制和观察服务。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "biolend83/tubehaus": {
+    "hash": "75cda5d8df0f287112344f5150d75b5d1e29c2c74ca9256b00894360a549acd7",
+    "summary": "一款私有 YouTube 客户端：自托管 Web 版本（一个 Docker Compose）以及适用于 Android、Windows、macOS、Linux 和 iPad/iPhone 的原生应用。无需 Google 账号，无跟踪。与 YouTube 或 Google 无关。",
+    "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "HighIndustrial/kinetic-coach-console": {
+    "hash": "6201175b887eeab0f0ec30adac1236fe71d1c2b22187314480d6d5087e6c6854",
+    "summary": "KINETIC Coach AI：面向健身教练的智能健身自动化和客户洞察（2026 年）",
+    "at": "2026-12-10T22:36:55.847989+08:00"
   }
 }
