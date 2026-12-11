@@ -8933,5 +8933,25 @@
     "hash": "6201175b887eeab0f0ec30adac1236fe71d1c2b22187314480d6d5087e6c6854",
     "summary": "KINETIC Coach AI：面向健身教练的智能健身自动化和客户洞察（2026 年）",
     "at": "2026-12-10T22:36:55.847989+08:00"
+  },
+  "mxhm11cr/WSM": {
+    "hash": "0014ad9e5a6e8cd5680799acfc7aa40526275c4bed6dcdb397e5bbd02320d1cb",
+    "summary": "在 Windows 上在其各自的窗口中运行 macOS 应用。WSM 管理运行时，提供 Xcode、iOS 模拟器、USB 设备转发和桌面集成。对 macOS 27 的支持尚处于试验阶段。",
+    "at": "2026-12-11T23:25:15.982341+08:00"
+  },
+  "google/anneal": {
+    "hash": "3529f8edd9a807c077336acca278c3426d4df4d6ec99a4667f1cdce59cf31079",
+    "summary": "使用 Lean 4 对 Rust 程序进行形式化验证",
+    "at": "2026-12-11T23:25:15.982341+08:00"
+  },
+  "tryoutlayr/outlayr": {
+    "hash": "30571e0d1c4dbf51a831e315ad8d5574c67aa5c40d96d473f081c0ce6e9434f7",
+    "summary": "Outlayr：适用于 iPhone、Android 和 Web 的开源记账和预算应用。跟踪支出、预算、订阅和债务。本地优先，使用 Expo、TanStack Start 和 Convex 构建。",
+    "at": "2026-12-11T23:25:15.982341+08:00"
+  },
+  "HighIndustrial/Steam-Idle-Card-Farmer-Tool": {
+    "hash": "ae84c0c4d54bae7464e476b1f16f01077bd93e31de5ce7bf827fc0d429261035",
+    "summary": "自动后台运行 Steam 游戏，用于刷交易卡和游戏时长",
+    "at": "2026-12-11T23:25:15.982341+08:00"
   }
 }
