@@ -8953,5 +8953,35 @@
     "hash": "ae84c0c4d54bae7464e476b1f16f01077bd93e31de5ce7bf827fc0d429261035",
     "summary": "自动后台运行 Steam 游戏，用于刷交易卡和游戏时长",
     "at": "2026-12-11T23:25:15.982341+08:00"
+  },
+  "AlexsJones/llmfit": {
+    "hash": "20ce0ff3b37fe07c84922659f17691e7847ef4f36fc3c5d81ac84c70eb6fd740",
+    "summary": "数百种模型和提供商。一个命令即可找到在你的硬件上运行的内容。",
+    "at": "2026-12-13T21:37:33.721947+08:00"
+  },
+  "antoniaci/blackbird": {
+    "hash": "ef5f83c533b7b42dcac1271f3c3800a5d89315c880b7555f0c26a4f5b44f0729",
+    "summary": "一款 OSINT 工具，用于在社交网络中按用户名和电子邮件搜索账户。",
+    "at": "2026-12-13T21:37:33.721947+08:00"
+  },
+  "abhinavxd/libredesk": {
+    "hash": "06a995720ad1d9b0e6f6bd8a3e192d46696edacf63456b0615da17d73b0a8ed1",
+    "summary": "开源、自托管的客户支持服务台，采用单个二进制文件。Intercom、Zendesk、Chatwoot 的轻量级替代方案。",
+    "at": "2026-12-13T21:37:33.721947+08:00"
+  },
+  "spin311/epic-free-games-claim": {
+    "hash": "85ae07489ec89d835be79804d34ebbdfd53aab139ae216ad199339835afa2283",
+    "summary": "一款浏览器扩展程序，可自动从 Epic Games Store、Steam、GOG、IndieGala 和 Prime Gaming 领取免费游戏。Chrome 和 Firefox。免费且开源 (GPL-3.0)。",
+    "at": "2026-12-13T21:37:33.721947+08:00"
+  },
+  "charmbracelet/crush": {
+    "hash": "c5e56b29ea02acef7790c0b2fd82cc8fe4715d19bd6ad2cfd2718708aedb5d72",
+    "summary": "适合所有人的迷人智能体编码💘",
+    "at": "2026-12-13T21:37:33.721947+08:00"
+  },
+  "google-research/timesfm": {
+    "hash": "0198cc3ef9228c3d178cb1f377f51a4a34d184451f78751fc6cdd5ef0df4c7f6",
+    "summary": "TimesFM（时间序列基础模型）是 Google Research 开发的预训练时间序列基础模型，用于时间序列预测。",
+    "at": "2026-12-13T21:37:33.721947+08:00"
   }
 }
