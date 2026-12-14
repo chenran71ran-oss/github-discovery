@@ -8983,5 +8983,10 @@
     "hash": "0198cc3ef9228c3d178cb1f377f51a4a34d184451f78751fc6cdd5ef0df4c7f6",
     "summary": "TimesFM（时间序列基础模型）是 Google Research 开发的预训练时间序列基础模型，用于时间序列预测。",
     "at": "2026-12-13T21:37:33.721947+08:00"
+  },
+  "iDroid-Project/openiBoot": {
+    "hash": "a0ae42e71e8de8ec4e087db4cd47680466bc37d3d8c813ee690d0c76749a3529",
+    "summary": "为 iDroid 项目协作开发 openiBoot",
+    "at": "2026-12-14T22:32:42.008686+08:00"
   }
 }
