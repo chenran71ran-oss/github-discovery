@@ -870,9 +870,9 @@
     "at": "2026-10-30T13:49:17.238303+08:00"
   },
   "mw00/project-maya": {
-    "hash": "2e1bf45cc1427c750723caa28ea1388152929ff4be2cef77ab66a13cba5454ab",
-    "summary": "在你自己的 GPU 上运行 GLM-5.3 (744B)、DeepSeek-V4.1-Flash (748B)、MiniMax-M3.1-Flash (428B)、GLM-5.3-Flash (321B)、Hy4-Flash (220B)、Ling-3.2-air (128B) 和 Inkling 2 Mini (26B)——从 8 GB 的 VRAM、NVIDIA 和 AMD 开始，一个仪表板，与 OpenAI 和 Anthropic 兼容的 API。",
-    "at": "2026-11-27T16:48:54.505219+08:00"
+    "hash": "ab424d9d8f0b3f4b9d61134b8726127c7dc61c91fbab61952e4041d028584d3e",
+    "summary": "在你自己的 GPU 上运行 GLM-5.3 (744B)、DeepSeek-V4.1-Flash-1214 (748B)、Inkling 2 Small (594B)、MiniMax-M3.1-Flash (428B)、GLM-5.3-Flash (321B)、Hy4-Flash (220B)、Ling-3.2-air (128B)、Qwen4-35B-A3B (35B) 和 Inkling 2 Mini (26B)——从 8 GB 的 VRAM、NVIDIA、AMD 和 Intel Arc 开始，一个仪表板，兼容 OpenAI 和 Anthropic 的 API。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "shaongitbd/doory": {
     "hash": "820970a5549ad70e59aa212093b80f9bef3967b6274f820324b181be72ef8c6a",
@@ -1885,9 +1885,9 @@
     "at": "2026-11-01T14:25:35.010873+08:00"
   },
   "openai/codex": {
-    "hash": "3671ab8f3e67d8937a46c32d7088d071632ab3b1ba3f1b45cca5e5a6ae79ac31",
-    "summary": "在您的终端中运行的轻量级编码代理",
-    "at": "2026-11-01T14:25:35.010873+08:00"
+    "hash": "9407707311ae5baef58fd2acd2d77243059c67d8a048ada39f081030992a56c8",
+    "summary": "在你的终端中运行的编程智能体",
+    "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "cjpais/Handy": {
     "hash": "46a25822780ed0f507d0c0f61c194c081eef5a75bb6d3f80a77b9b1828b0fba1",
@@ -6580,9 +6580,9 @@
     "at": "2026-11-16T14:49:14.015725+08:00"
   },
   "nota-daw/nota": {
-    "hash": "02adc8db6ea1bd787e93cac64ab601e19a223f1ced73278cccb6449b35b73401",
-    "summary": "Nota — 适用于 macOS、Windows 和 Linux 的免费 DAW。无需订阅，无需账号——只需打开即可创作音乐。",
-    "at": "2026-11-14T14:44:28.284518+08:00"
+    "hash": "1f6bb80019b41ac205ef82000642dd3a68168196fe22da2a8415d89b132fbefb",
+    "summary": "一款适用于 macOS、Windows 和 Linux 的免费开源数字音频工作站。录制乐队、制作节拍、现场表演并混音你的曲目。无需订阅，无需账号，功能无限制。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "ggml-org/ggml": {
     "hash": "f008e18e8ba71090452788282391f3fe86f357706afcdd622d7ef43900f6f547",
@@ -6855,9 +6855,9 @@
     "at": "2026-11-16T14:49:14.015725+08:00"
   },
   "skudra-go/ant": {
-    "hash": "b2951642732474e5b6c1cbec1d7c1581bc46ed77dbc7791f42e31a76ddfadf81",
-    "summary": "🐜 ant 是一款 Golang ORM，它利用现代泛型实现严格的类型和出色的开发者体验。灵感源自 ASP.NET 的 Entity Framework 和 Laravel",
-    "at": "2026-11-16T14:49:14.015725+08:00"
+    "hash": "b2377032f745b0e04dfc01fc33713633f02124c803cf9781133070bc1cb77413",
+    "summary": "🐜 类型化 Go ORM：普通结构体、编译器检查的查询、变更跟踪和迁移，无需代码生成。PostgreSQL、MySQL、MariaDB、SQLite、SQL Server。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "Huy-8bit/locklens": {
     "hash": "89edb00f78e4bf60c8a69edb5c8ac8817f05747b371ac5a93fbd2f3ab1a6601f",
@@ -7815,9 +7815,9 @@
     "at": "2026-11-21T15:26:25.528249+08:00"
   },
   "jackson-cmd/claude-multi-desktop": {
-    "hash": "db663a5f487b9a6c8a6ba085c00357da02c61336fc551d01f1177f41fa317a2c",
-    "summary": "在 Mac 上同时运行多个 Claude Desktop 账户：独立登录、自定义图标、一个共享的 Claude Code 设置，以及跨账户相互发送消息的会话。brew install jackson-cmd/tap/claude-multi-desktop",
-    "at": "2026-11-21T15:26:25.528249+08:00"
+    "hash": "eb5d7f1fc44abd6445243693830b8ee9577a4188479dab1f76e9fc705e9bda85",
+    "summary": "在 Mac 上同时运行多个 Claude Desktop 账户：独立登录、共享一个 Claude Code 设置、跨账户发送消息的会话，以及一个免费的菜单栏项目，可显示每个账户的实时使用情况、账户切换和一键式 Claude 更新。brew install jackson-cmd/tap/claude-multi-desktop",
+    "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "vkindustries49-star/minectaft-on-rust-easy-launch": {
     "hash": "136a69e32b3fc57df15a746386c5f34a55f7eaa5ff3b05ac2dc2587ea08aed89",
@@ -8065,9 +8065,9 @@
     "at": "2026-11-23T15:53:36.482679+08:00"
   },
   "NathanP278/openCalory": {
-    "hash": "fb1c312a09dbf00acc1634e15f6571a76e05bdbbd0b6a73997ad6a022087a6d0",
-    "summary": "免费、可自托管、离线优先的热量和宏量营养素跟踪PWA，具备自适应TDEE、SQLite/Turso同步和BYOK AI膳食扫描功能。",
-    "at": "2026-11-23T15:53:36.482679+08:00"
+    "hash": "0e9d818a95bfed699ed957c631b4a306e939102ea05a0c620006eacc6bdf3776",
+    "summary": "免费的离线优先卡路里和宏量营养素 PWA，拥有 13 万多条食品目录、自适应 TDEE、BYOK AI 扫描和可自托管同步。openSuite 的一部分（与 openLyft 为同系产品）。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "tsaklidis/MyEksoda": {
     "hash": "b4e20fbc3e734ab994c86003256135d49665fd367cd224861c1866c224ee4da3",
@@ -8860,9 +8860,9 @@
     "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "adramelech/MyXterm": {
-    "hash": "b76b8d48b9e1516f21528244ec73773f232988057ac2eabbf96d4ca33bd971c5",
-    "summary": "适用于 macOS、Windows 和 Linux 的免费开源 SSH 客户端和连接管理器：选项卡式 SSH、Telnet 和串行、SFTP 面板和指挥器、隧道、X11、内置 RDP 选项卡、通过你的查看器使用 VNC。Rust + GPUI。",
-    "at": "2026-12-10T22:36:55.847989+08:00"
+    "hash": "f0bb08864d5130e89bd3e87a18372af0f37ab09d732e4da2650c41226383a3a7",
+    "summary": "适用于 macOS、Windows 和 Linux 的免费开源 SSH 客户端和连接管理器：选项卡式 SSH、Telnet 和串行、SFTP 面板和管理器、隧道、X11、RDP 和 VNC，均在一个选项卡中。Rust + GPUI。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "krystianokris/aura-domu": {
     "hash": "9914c108228916d9014463d3be53e372e27d7d7ab5c61f082bae1479bf4a2516",
@@ -8935,9 +8935,9 @@
     "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "mxhm11cr/WSM": {
-    "hash": "0014ad9e5a6e8cd5680799acfc7aa40526275c4bed6dcdb397e5bbd02320d1cb",
-    "summary": "在 Windows 上在其各自的窗口中运行 macOS 应用。WSM 管理运行时，提供 Xcode、iOS 模拟器、USB 设备转发和桌面集成。对 macOS 27 的支持尚处于试验阶段。",
-    "at": "2026-12-11T23:25:15.982341+08:00"
+    "hash": "30f03c1d1c9aeee69c9047861db8b53eb53988d3fd5c465d1eb312c6884ff2e6",
+    "summary": "在 Windows 上以独立窗口运行 Mac 应用，并支持 Xcode、iOS 模拟器和桌面集成。对 macOS 27 的支持尚处于试验阶段。仅从官方代码仓库下载：https://github.com/mxhm11cr/WSM/releases",
+    "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "google/anneal": {
     "hash": "3529f8edd9a807c077336acca278c3426d4df4d6ec99a4667f1cdce59cf31079",
@@ -8988,5 +8988,240 @@
     "hash": "a0ae42e71e8de8ec4e087db4cd47680466bc37d3d8c813ee690d0c76749a3529",
     "summary": "为 iDroid 项目协作开发 openiBoot",
     "at": "2026-12-14T22:32:42.008686+08:00"
+  },
+  "danieldaeschle/rusty-teams": {
+    "hash": "9d890b5400e3d5388384877d2cda0c14dfb88f4d41a93d2b2867b9b0497df457",
+    "summary": "一款快速的本地 Microsoft Teams 聊天客户端。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "airbnb/lottie-web": {
+    "hash": "218ae89c735b90b87543a88b8de798c0e25284cf3dbe635cd147c5487e984ce3",
+    "summary": "在 Web、Android 和 iOS 以及 React Native 上原生渲染 After Effects 动画。http://airbnb.io/lottie/",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "HaD0Yun/CozyClay": {
+    "hash": "69dfe0f437b79603db6069e8dad86a325c85d2119f1a00cf0457382d8aa7350f",
+    "summary": "浏览器中的开源预演软件：搭建场景、摆放角色、创作摄像机移动和剪辑，然后将相同的镜头导入 AI 视频模型。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "pmndrs/react-three-fiber": {
+    "hash": "ee4cb7267537857562f49b3c8f93448a0010c1e740730d57a96c2fc3676eccaa",
+    "summary": "🇨🇭 用于 Three.js 的 React 渲染器",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "gofiber/fiber": {
+    "hash": "0a9833e88198019a981f589aa46e4eca446e062a7290fc4baaa8fe7738885354",
+    "summary": "⚡️ 以 Express 为灵感的 Web 框架，使用 Go 编写",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "vpinball/vpinball": {
+    "hash": "846a1249a429176ff316d7ee64eda9c6d0b7d86db83845f1bb25153fcc31475a",
+    "summary": "Visual Pinball——一款开源的弹球台编辑器和模拟器。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "terrakube-io/terrakube": {
+    "hash": "00195ae4df25eb8aa30c64a24633a59de2ca70aff52ba65a3259c38e9bf78a67",
+    "summary": "开源 IaC 自动化和协作软件。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "mobile-dev-inc/Maestro": {
+    "hash": "efbd5f230abc563a231e67196b2c6f401b3fa497642679e7bfc0dd80bd804177",
+    "summary": "适用于移动端和网页的轻松 E2E 自动化",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "CluvexStudio/ZedSecure": {
+    "hash": "c2a24705324e68e3f0d5853bd7fac791852c7374f1c5d48b7669ee07f272ed79",
+    "summary": "适用于 Android 和桌面设备的多核心 VPN 客户端：Xray、sing-box、Psiphon、Tor、DNS 隧道、WireGuard/AmneziaWG、OpenConnect、IKEv2",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "andreknieriem/open-headunit": {
+    "hash": "3dcc110e4ef0ebea7c7c9170fc025d5599d039f851bf05ec84508b74c59686ab",
+    "summary": "用于显示 Android Auto 和 Apple CarPlay 的车载主机应用",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "duplicati/duplicati": {
+    "hash": "c5c3f558b44a1ad4b420bfb3f5bf365845a8a69ba283ddd0b31904e6bc2d74ce",
+    "summary": "将安全加密的备份存储在云端！",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "fayazara/Screendrop": {
+    "hash": "10286dc71dce5cd16cd7de4b6f5ca6c097e49c83214e130e9453f232dd539d94",
+    "summary": "一款出色的截图 + 屏幕录制 + Loom 替代工具——均为原生应用，可自托管且完全免费。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "VlcekM/MeitouClient": {
+    "hash": "f727878b0d8f165457eaf7559b6cfdbfdc17954c12a98f9d8ac6c8a471d1429b",
+    "summary": "使用自定义 Vulkan 渲染器，以 C# / .NET 10 重新实现 Kenshi 引擎的开源项目。需要你自己的 Kenshi 副本。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "project-chip/connectedhomeip": {
+    "hash": "76aeb88f095db1954fb575ce26efdf533c08a57fbd76956f3242479fe2ef0733",
+    "summary": "Matter（前身为 Project CHIP）在更多对象之间建立更多连接，在 Connectivity Standards Alliance 的指导下，为制造商简化开发工作，并为消费者提高兼容性。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "camunda/camunda": {
+    "hash": "e1a3b647967345143cb503e5a18128fb8fedfeee0ab5ead92336070daf28d3a0",
+    "summary": "智能体协调平台",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "PHPOffice/PhpSpreadsheet": {
+    "hash": "ca2d7532d0861e19aed486311ea9ebf2db230b459949f1fc70e754cb0bc3322c",
+    "summary": "用于读取和写入电子表格文件的纯 PHP 库",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "doctrine/dbal": {
+    "hash": "b0783aca575ffbd0b23042d5e6fe399e8950c9c6cc74fda3c86089f320099b85",
+    "summary": "Doctrine 数据库抽象层",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "LewisOrton/tailremote": {
+    "hash": "470970248bb70d97e0af1296c6426540d73038de2395ca5a9f5c1a1c29898843",
+    "summary": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Omarchy），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "walidboulanouar/freefall": {
+    "hash": "0970d2af95190d59881521df959967d28d5c1d9f400813ca621125fe93d3ab62",
+    "summary": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕智能体，可与任何模型配合使用。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "maobao-ai/banana3-25d-parallax": {
+    "hash": "3e1146ecc3c08ecca03b9b265b20be109d6e2baee8de228fa4da01249bea39e8",
+    "summary": "使用 Nano Banana 3 原生 RGBA 图层、原始像素嫁接（经 SSIM 验证）、6.3 倍多进程渲染器和 5 个摄像机预设，将一张平面图像转换为 60fps 的 2.5D 视差短片。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "future-agi/omega": {
+    "hash": "a6ccb82d0571bf70ef45d75870f1359c2d5677bb5f4fad5c9136d122445fc001",
+    "summary": "新一代开源框架，适用于长期运行、自我改进的自主 AI 智能体和智能体团队（Apache-2.0）",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "sherwinvishesh/Intelligent-Model-Router": {
+    "hash": "990cfe63c2ab019fbbf4ca0440720b7f7a5033048d2c252b529a137d52f6e006",
+    "summary": "别再为简单的提示语支付顶级模型的价格。一款免费的开源路由器会在你的机器上对每个提示进行评分，然后将其发送到能够完成任务的最便宜的模型。最多可节省 76%。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "seek0999v2/Polaris": {
+    "hash": "e3e046b1559fb425d4b6d113c6d976d3ab8479300fbce88a5e101f7212c760ab",
+    "summary": "适用于 Windows 的免费《堡垒之夜》伴侣应用：今天的物品商店、每个宝箱和 NPC 的地图、精灵、无限模式赔率以及从游戏文件中读取的补丁更新。无需登录。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "cayden970207/nb3-pixel-character-craft": {
+    "hash": "82e4db5b3e43a9cc6b555b5f23bc64bc9ad943668f2baa3ae83a80f4a3e816f0",
+    "summary": "开源 Nano Banana 3 Agent 技能，用于真像素 2D 游戏角色精灵：12 个工作室风格的入门模板 + 100% CC0 2 骨骼 IK 8 向等距和 4 向俯视人偶 + 无损网格提取器和自动镜像图集组装器。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "ankurmans/caldrin-search-oss": {
+    "hash": "ef2aee159ac7e0931924245f63afe21bd8bb50bc660676abdb5fc7d8118320a8",
+    "summary": "配备 MCP 服务器的 SEO 和 AI 可见性平台。使用你自己的提供商密钥在 Cloudflare 上自托管。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "O2eg/prompt-and-agent-engineering": {
+    "hash": "af10d2e8b099dbd700724b2fc06e9a57f8d439dff812fcab490f89eb2fb53cf7",
+    "summary": "这是一份实用的指南，内容涵盖提示工程和智能体软件开发，包括编写和评估提示，以及通过规范、项目说明和代码评审来指导编码智能体。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "saadkamal/opensky": {
+    "hash": "712f5f383d24956504dc59e3f586724b29eea2f737f8cbd7c305a5821f37c442",
+    "summary": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 实验性开源替代方案。通过语音或文本控制你的桌面。我使用 Codex 中的 GPT-6.3 Astra 构建了 Opensky。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "lovisdotio/cloud-lab": {
+    "hash": "d067f1547759bf22722bb79461ea8b1db62af8b2ffd1df14751c1f45a83ec13d",
+    "summary": "WebGL 2 中的体积云。种子云团、动画气流和实时光照管线。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "Exploit-Garbage/Plumb": {
+    "hash": "c11cbf53f32ab7b252193ddb8bbff1712e0168a4189ec6e072807e74c720d44c",
+    "summary": "用于闭源、自托管软件的自主多智能体 0-day 漏洞研究系统——真实部署、实时 RCE 验证和完整推理跟踪。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "xsser/agx": {
+    "hash": "da12033939d8bed7924272a475b30addf5c43f1a3bdfe24d5cb857cefb7775bf",
+    "summary": "将你的 Antigravity 和 Gemini 配额增加 1 倍——将 Gemini Web Agent（4 Carbon Deep Think）桥接到 Antigravity 子智能体、Tailscale HTTPS MCP、Vertex AI SDK 和 Terminal TUI。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "11charts/11charts-app": {
+    "hash": "119517366400f4baea733a4d09b0a0d08a4392d46bc2b49ff2c44194bab32c78",
+    "summary": "免费的加密货币订单流终端。足迹、delta 集群、CVD、TPO、DOM、行情回放。Windows 和 macOS。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "realchendahuang/tonenote": {
+    "hash": "6e6955ca7b14026d871834b3a1968547d778cb93af800a2fddb5d53018257c93",
+    "summary": "开源品牌之家设计系统（React 19、Tailwind CSS v4、Base UI）——90/9/1 Radix Sand × Flexoki、Apple G² 连续圆角、82 个原子基元、39 个交互规范、DTCG、原生桥接和远程 MCP。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "izumasenseibarbosadeavela12-tech/sidestore-deployment-pipeline": {
+    "hash": "323c26826305a512cfb1322839c8d1849cf407b0469d04b3bc23f80f489efc82",
+    "summary": "SideStore 部署管道通过引导式 PowerShell 命令安装旁加载的 Windows 应用。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "kakulisaree-alt/twinmotion-deployment-environment": {
+    "hash": "4c3e70789bad062dcac582c76903797dbcdce2103a8dbef1cda1ee46cf0536ad",
+    "summary": "调整太阳位置并编辑材质，以更新 Twinmotion 的阴影和反射。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "Santhitsar/tekla-structures-environment": {
+    "hash": "19e88344e0f37f02c16d54bb62fdcb785a40f0e75040834227c2216ac4d502f1",
+    "summary": "Tekla Structures 环境启动本地化目录，应用区域图纸标准。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "GoyDevv/Rustudio-Android": {
+    "hash": "8b98112a5bc18dbc64fd4fbb203d976b429063ecdd8461e68d8737aa4fa05bfc",
+    "summary": "用 Rust 从头开始打造的 Roblox Studio",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "acoyfellow/rexweb": {
+    "hash": "4f3f2c31a0f3044b732f84a93785d984791ce620a2122af1b43082891a23879f",
+    "summary": "适用于 Rex 的原生 WebKit 浏览器窗格",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "ojytebuwolakoru/audio-extractor": {
+    "hash": "9dae25c29028620a45e9a69f29ad5a649defd97f275f7f27d16f19e204fbcdd1",
+    "summary": "Chrome 浏览器音频提取工具。将本地视频中的声音保存为 MP3、WAV 或 M4A 格式，选择时间范围，并离线处理文件。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "thomson1973/reink-weather": {
+    "hash": "9ff70fab7b8c646550434e46eacbff218a03d14b50ce8c7cb1a9f58cc72a5e53",
+    "summary": "让闲置的电子阅读器（Kindle、Kobo 等）焕发新生，成为一个基于多源预报综合和置信度评分的、具备日程感知功能的天气仪表盘。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "unslothai/unsloth": {
+    "hash": "7e2a0c997baeb9e3c2a9ca83be9045ba4cd74924a9ee09ff3b8b40422caa5b50",
+    "summary": "本地 UI，用于快速运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "longbridge/nsh": {
+    "hash": "eae966ca71dfe44df2f412f64d94603acad1cf9583c6b0ac024a0a5137ba86b0",
+    "summary": "Native Shell 是一个原生 UI 框架，适用于 iOS、Android、macOS、Windows、Linux 和 Web，采用 Rust 编写。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "imputnet/helium": {
+    "hash": "4ff6392fa74369d5b5be4dea0176d6fba4e58c6c36c9ec56cd841189e361a9f4",
+    "summary": "私密、快速、诚信的网页浏览器",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "d2lang/d2": {
+    "hash": "c8e2dbb25cefc0b0c49d409f8ba9a72e51237ce95daeba19b2d487f7a219f81a",
+    "summary": "D2 是一种现代图表脚本语言，可将文本转换为图表。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "KettuAI/Kettu": {
+    "hash": "786affc604ed53a31da07fff749d98c540299ed3824d2537fbc14dc38707f46e",
+    "summary": "美即生产力。Claude Code、Codex、OpenCode、Pi 以及 40 多个其他编程智能体，在一个窗口中并排显示。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "reylosql/kyber": {
+    "hash": "302861edc7c56a31f192e9167961022601deae782abce5051dfeb80eda4685d4",
+    "summary": "用于 Postgres 中实时查询的数据库内反应性引擎和扩展",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "EL4CTEO/blender-skills": {
+    "hash": "79813279a733534c58ecbf7100836c4cdd619443220dfd33160bce033226ec28",
+    "summary": "作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的智能体技能的专业 Blender 5.3 工作流程：建模、UV、PBR、烘焙、骨架绑定、动画、导出和 QA。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "TrentIndeed/Joulvo-Open": {
+    "hash": "b4fb0640d5db2e7b3afa76af6ce7530953edf34318a7461f7aee480821ae22d6",
+    "summary": "Joulvo Open 是一款正在开发的开源智能健身房。浏览 V0 存档、文档和零件清单。新设计文件在原型测试后发布。",
+    "at": "2026-12-16T03:40:06.334423+08:00"
   }
 }
