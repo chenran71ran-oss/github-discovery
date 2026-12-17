@@ -7714,11 +7714,11 @@
     "at": "2026-12-14T22:32:42.008686+08:00"
   },
   "LewisOrton/tailremote": {
-    "hash": "c4facddaf7a34c5ffdd9431c1d060d6a3197be80de8fa94b32b3487392aa004d",
-    "summary": "基于 Tailscale 构建的极低延迟原生远程桌面工具，支持 macOS、Windows 和 Linux。",
+    "hash": "470970248bb70d97e0af1296c6426540d73038de2395ca5a9f5c1a1c29898843",
+    "summary": "tailremote 是一款极轻量的远程桌面工具，主程序仅约 0.5 MB，支持局域网和 Tailscale 网络下的超低延迟串流。",
     "category": "移动与桌面",
-    "model": "gemini-flash-lite-latest",
-    "at": "2026-12-14T22:32:42.008686+08:00"
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
   },
   "sunbird-tools/sunbird": {
     "hash": "244eb36caac40afbf92aa9570c9d4b927f76fe32e6a236e4f6961e0412fe03df",
@@ -7901,5 +7901,208 @@
     "category": "开发工具",
     "model": "gemini-flash-lite-latest",
     "at": "2026-12-14T22:32:42.008686+08:00"
+  },
+  "google-research/timesfm": {
+    "hash": "0198cc3ef9228c3d178cb1f377f51a4a34d184451f78751fc6cdd5ef0df4c7f6",
+    "summary": "Google Research 开源的预训练时间序列基础模型，专门用于处理各类时间序列预测任务。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "mattdesl/gifenc": {
+    "hash": "9809cf7123dfcc8cb35d4c58e30d70d0e35beccd8bc502692d39f5933ce45eea",
+    "summary": "一个轻量快速的 JavaScript GIF 编码库，用于在浏览器或 Node.js 中高效生成 GIF 动图。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "zalexdev/strykerapp": {
+    "hash": "ed9589b2b679a539c121b18d913ff1b535f3273c0777393ed368613675f388c6",
+    "summary": "专为 Android 设备打造的安全渗透测试工具，方便安全人员在手机上直接开展安全评估。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "EchoMusicApp/Echo-Music": {
+    "hash": "9964bf4018888885a88bbe7194a4490027278ef587a197dead6621f9b2ae2675",
+    "summary": "一款免费开源的 Android 端 YouTube Music 客户端，提供流畅的在线音乐收听体验。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "X-F1REBALL-X/HearBridge-PS5": {
+    "hash": "edb7c5d6a8db0e8211799fde17ce7d37156f7efb06e04362f9032427a980950d",
+    "summary": "适用于已越狱 PS5 的 Payload 工具，可将 PS5 游戏音频串流至任意蓝牙耳机播放。",
+    "category": "智能家居与硬件",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "spring-projects/spring-boot": {
+    "hash": "cd82c43582967a25faacee87c88029bc0b6819633595c18ee095b7615d53378f",
+    "summary": "广泛使用的 Java 框架，简化配置流程，帮助开发者快速构建生产级 Spring 应用与微服务。",
+    "category": "后端与 API",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "serde-rs/serde": {
+    "hash": "918d7a10a290574d1b564e14e118107765bd7802197ec7ef5a7197fdc7e1c94a",
+    "summary": "Rust 语言通用的序列化与反序列化框架，高效支持多种数据格式之间的高性能转换。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "Zylann/godot_voxel": {
+    "hash": "f082134834b13a4ca68769d1aa964ab812936a852bb8a8ef56a7c0cc32411d86",
+    "summary": "Godot 游戏引擎的体素模块，用于在 Godot 中高效创建、渲染和修改体素地形与世界。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "jitsi/jitsi-meet": {
+    "hash": "a0ecd0cf213a5042fb3e407f094a05fbcff7b6e0daba2aed9196885e8a76e6b7",
+    "summary": "安全易用的开源视频会议系统，既能独立部署使用，也支持嵌入到 Web 应用中。",
+    "category": "社交与通讯",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "react/react-native": {
+    "hash": "f1bfa95ea5e5c7f035d935342b457399737fd6c081f6299bdb788a40ad37eaa6",
+    "summary": "Meta 开源的跨平台移动开发框架，支持使用 React 和 JavaScript 构建原生移动应用。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "spring-projects/spring-framework": {
+    "hash": "6e08f7d0fd517f4df55a15a4ff76b91e0c7d7a7df19dd8c3836f480b272dbd94",
+    "summary": "Spring Framework 是广受欢迎的 Java 企业级应用开发框架，提供依赖注入、事务管理等核心基础能力。",
+    "category": "后端与 API",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "pointfreeco/swift-composable-architecture": {
+    "hash": "5b16cb4bbb6ec2e5fca747b20884a17ee323a8ae55501b61529ac80d2538de68",
+    "summary": "The Composable Architecture（TCA）是一个以模块组合、易于测试和人体工程学为核心的 Swift 应用开发架构库。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "PrestaShop/PrestaShop": {
+    "hash": "d79b2f6311ec6ad8bd8aea9dd7963485d8a3a4ea94077934275be70f3e72e5e8",
+    "summary": "PrestaShop 是一套通用的开源电子商务建站系统，帮助用户快速搭建和管理自托管在线商店。",
+    "category": "自托管",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "sirupsen/logrus": {
+    "hash": "2ffe851babb4b20caddd0e4a87513f0288682c5b3c1b8d137b28a80414fb3452",
+    "summary": "logrus 是一个为 Go 语言设计的结构化、可插拔日志库，完全兼容标准库的 logger 接口。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "joomla/joomla-cms": {
+    "hash": "9e86cd62ec7602a6f65228ca8e99f935ac01e8245bb14885a8bd4b9ca422eb45",
+    "summary": "Joomla! 是一套开源的内容管理系统（CMS），用于快速构建动态网站和发布各类在线数字内容。",
+    "category": "自托管",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "walidboulanouar/freefall": {
+    "hash": "0970d2af95190d59881521df959967d28d5c1d9f400813ca621125fe93d3ab62",
+    "summary": "freefall 是一款开源的 macOS 语音与屏幕控制智能体，支持接入各类大模型并通过语音指令操作桌面应用。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "clipy-recorder/clipy": {
+    "hash": "d147c28d9157046058141d5eff69a660634584fa65df80e9320c16eb7030d013",
+    "summary": "clipy 是一款 AI 原生录屏工具，能在录制屏幕与解说的同时提取转录文本、关键帧和截图，供 Claude Code 等 AI 智能体直接读取。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "saadkamal/opensky": {
+    "hash": "b142b58ed56a40d8633835e2373b7a21f22da02d437a2ed6a20ea79373b1cfe3",
+    "summary": "opensky 是一款跨平台的开源桌面控制智能体，支持通过语音或文本调用云端或本地大模型来自动化操作电脑桌面。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "future-agi/omega": {
+    "hash": "a6ccb82d0571bf70ef45d75870f1359c2d5677bb5f4fad5c9136d122445fc001",
+    "summary": "omega 是一个开源的自主 AI 智能体开发框架，专为构建长时间运行、自我进化的单智能体与多智能体协作团队而设计。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "lymvista/DeskDive": {
+    "hash": "486a534a8e219e08127d03de844272db08de4de9787f960b68284c8cbd2a2d34",
+    "summary": "基于 Rust 开发的跨平台轻量桌面级智能体工具，支持极速屏幕捕获与 stdio MCP，可接入 DeepSeek 等多种模型进行桌面操作。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "pibotspace/PiBot": {
+    "hash": "47d1de4923149207c4130b82367acf05b2e2c4ccf21910d13f0a7395d1022311",
+    "summary": "本地优先的开源 AI 智能体团队协作工具，支持电脑操作、浏览器自动化和 MCP，可在高危操作前向你确认，保护隐私。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "cayden970207/nb3-pixel-character-craft": {
+    "hash": "82e4db5b3e43a9cc6b555b5f23bc64bc9ad943668f2baa3ae83a80f4a3e816f0",
+    "summary": "专为 2D 游戏设计的像素角色生成技能工具，提供多种风格预设、骨骼人体模型及精灵图无损提取与拼装功能。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "azakhary/humanoit": {
+    "hash": "91154b80ede8eae1635ab30a51753812173d1e314168eb6ece562db81ebe484f",
+    "summary": "开源的 3D 角色编辑器，支持人体与面部雕刻、发丝级毛发梳理、服装设计以及角色动画制作。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "O2eg/prompt-and-agent-engineering": {
+    "hash": "af10d2e8b099dbd700724b2fc06e9a57f8d439dff812fcab490f89eb2fb53cf7",
+    "summary": "聚焦提示词工程与智能体软件开发的实用指南，涵盖提示词评估、规范编写及引导编码智能体等内容。",
+    "category": "教程与资源",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "seek0999v2/Polaris": {
+    "hash": "e3e046b1559fb425d4b6d113c6d976d3ab8479300fbce88a5e101f7212c760ab",
+    "summary": "免费的 Windows 端《堡垒之夜》辅助工具，无需登录即可查看今日道具商城、宝箱地图、NPC 位置及补丁改动。",
+    "category": "游戏",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "lovisdotio/cloud-lab": {
+    "hash": "d067f1547759bf22722bb79461ea8b1db62af8b2ffd1df14751c1f45a83ec13d",
+    "summary": "基于 WebGL 2 实现的体积云渲染项目，包含种子形态生成、气流动画模拟以及实时光照管线。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "ankurmans/caldrin-search-oss": {
+    "hash": "ef2aee159ac7e0931924245f63afe21bd8bb50bc660676abdb5fc7d8118320a8",
+    "summary": "支持自托管的 SEO 与 AI 可见性分析平台，内置 MCP 服务器，可一键部署至 Cloudflare Workers。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "11charts/11charts-app": {
+    "hash": "119517366400f4baea733a4d09b0a0d08a4392d46bc2b49ff2c44194bab32c78",
+    "summary": "面向加密货币市场的免费订单流分析终端，支持足迹图、CVD、TPO 等深度图表与 Tick 回放功能。",
+    "category": "理财与金融",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "sherwinvishesh/Intelligent-Model-Router": {
+    "hash": "990cfe63c2ab019fbbf4ca0440720b7f7a5033048d2c252b529a137d52f6e006",
+    "summary": "开源的本地模型智能路由工具，通过评估提示词复杂度自动分发至最便宜的可用模型，有效降低调用成本。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-17T14:09:12.192527+08:00"
   }
 }

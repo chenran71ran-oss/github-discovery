@@ -2210,9 +2210,9 @@
     "at": "2026-11-02T14:27:04.418172+08:00"
   },
   "beenuar/AiSOC": {
-    "hash": "d42a35bfe6835673a707dbbac31b8accc0c29e3b8370139889a7705d5d7669c7",
-    "summary": "开源AI安全运营中心：警报融合、LLM代理分流、MITRE ATT&CK调查，以及每个代理步骤的可重播决策分类账。自托管，无需API密钥运行，获得麻省理工学院许可。为Claude、Cursor和Continue提供MCP服务器。",
-    "at": "2026-11-02T14:27:04.418172+08:00"
+    "hash": "b540eae7919c650923a2d4a6623d495cd009edc0bbc32eff49d9daeba201c5f0",
+    "summary": "Open-source AI Security Operations Center：警报融合、LLM 智能体分流、MITRE ATT&CK 调查，以及针对每个智能体步骤的可回放决策账本。可自托管，无需 API 密钥即可运行，采用 AGPL-3.0 许可。随附适用于 Claude、Cursor 和 Continue 的 MCP 服务器。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
   },
   "togg53192-cmd/jailbreaks": {
     "hash": "7b7acff0a8fd18171661dc25e3b35707ac146553b0146de85d5bb57c1e7c886f",
@@ -4930,9 +4930,9 @@
     "at": "2026-11-07T14:14:16.576366+08:00"
   },
   "freescout-help-desk/freescout": {
-    "hash": "4ca4e82c852eb0fd1df0fd16761c3c41b2c040675ff57d1e1e51f8037f53bf60",
-    "summary": "FreeScout -免费自托管全渠道人工智能支持的服务台和共享邮箱",
-    "at": "2026-11-07T14:14:16.576366+08:00"
+    "hash": "7c92bb9a4e81e5feb1b630dad594f89125c185d82da9bb0a4ffc5482cb61d09d",
+    "summary": "FreeScout——免费的自托管帮助台和共享邮箱（Zendesk/Help Scout 的替代方案）",
+    "at": "2026-12-17T14:09:12.192527+08:00"
   },
   "storytold/craft-launcher": {
     "hash": "9d30d32972577c3fa3ee42f00ce33876eb37961daf45013929dd17cd54aa292a",
@@ -6590,9 +6590,9 @@
     "at": "2026-11-16T14:49:14.015725+08:00"
   },
   "elementalsouls/Claude-BugHunter": {
-    "hash": "4b88fb24849a6863fec33b934f4543b95ada510d5daf1722436751aafffe8484",
-    "summary": "用于漏洞挖掘和外部红队工作的 Claude Code 技能包——84 项技能、15 个斜杠命令、681 个披露报告模式（涵盖 24 个核心漏洞类别），以及企业身份 + 基础设施攻击矩阵。",
-    "at": "2026-11-25T16:51:20.382616+08:00"
+    "hash": "2cbe012844843282e69825b068f5f09cf467e6a3ee46c5cbaf2378470bc19709",
+    "summary": "用于漏洞挖掘和外部红队工作的 Claude Code 技能包——87 项技能、17 个斜杠命令、681 个披露报告模式（涵盖 24 个核心漏洞类别），以及企业身份 + 基础设施攻击矩阵。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
   },
   "NVIDIA/SkillEvaluator": {
     "hash": "166390b685511e5741469f9b61101752f8756c764a278ff9485e1220cd0982d1",
@@ -6675,9 +6675,9 @@
     "at": "2026-11-16T14:49:14.015725+08:00"
   },
   "RookieEnough/Orion-Store": {
-    "hash": "c406b44509a297ebe91851117dc15217545013f718a5cd08b14770eef9d7d955",
-    "summary": "开源和纯净应用的终极归宿。OrionStore 提供对 YouTube Morphe、YT Music Morphe 和必备开源工具的即时访问，界面简洁明了。没有服务器，没有跟踪，只有通往您喜爱的应用程序的美观、现代的门户。",
-    "at": "2026-11-16T14:49:14.015725+08:00"
+    "hash": "fa0dfbe727729baad16f059c9679d6200a0d27399e93cc28236b04f387e70ea9",
+    "summary": "开源和纯净应用的终极之家。OrionStore 提供对社区精心挑选的 FOSS 应用的即时访问，以及必不可少的开源工具，且界面简洁明了。没有服务器，没有跟踪，只有通往你喜爱的应用的美观、现代的门户。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
   },
   "drumih/turbo-fieldfare": {
     "hash": "4242465f5338bd6f59429a9d9b611247fb22eb3a282411890d92f38b0aa790f1",
@@ -9185,9 +9185,9 @@
     "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "unslothai/unsloth": {
-    "hash": "7e2a0c997baeb9e3c2a9ca83be9045ba4cd74924a9ee09ff3b8b40422caa5b50",
-    "summary": "本地 UI，用于快速运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
-    "at": "2026-12-16T03:40:06.334423+08:00"
+    "hash": "8a3c2cb5a38a62ba4a88afea78855a8039aa3e4cc2b400069d9c6b2edfa07124",
+    "summary": "在本地运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
   },
   "longbridge/nsh": {
     "hash": "eae966ca71dfe44df2f412f64d94603acad1cf9583c6b0ac024a0a5137ba86b0",
@@ -9223,5 +9223,225 @@
     "hash": "b4fb0640d5db2e7b3afa76af6ce7530953edf34318a7461f7aee480821ae22d6",
     "summary": "Joulvo Open 是一款正在开发的开源智能健身房。浏览 V0 存档、文档和零件清单。新设计文件在原型测试后发布。",
     "at": "2026-12-16T03:40:06.334423+08:00"
+  },
+  "hxreborn/morphe-patches": {
+    "hash": "6be320b6bf510016f4956198f01531f7bd60183e2eff7bf076e97faa555c1836",
+    "summary": "🧩 Viber、BeReal、MovieBox、Proton Mail、Proton VPN、TeraBox 等应用的 Android 补丁。使用 Morphe，享受 AMOLED 主题、广告移除和 200 多款应用的尊享解锁。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "PureDarwin/PureDarwin": {
+    "hash": "fe1120ee757717292fd2c5e6b5b68d2d2b3b26333be32368948711f22e1f3794",
+    "summary": "Darwin 是 macOS 的开源核心，而 PureDarwin 是一个将 Darwin 扩展为完整、可用的操作系统的社区项目。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "jonobr1/two.js": {
+    "hash": "806074b3a133da40b0625d0e8110553e173c29978427aa60b32a9ebb2674e279",
+    "summary": "适用于 Web 的渲染器无关二维绘图 API",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "microsoft/WSL": {
+    "hash": "95987ddc7e05c727f98df8e818b46ec8de62ad40182b33c108d417bdccb10f01",
+    "summary": "适用于 Linux 的 Windows 子系统",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "envoyproxy/envoy": {
+    "hash": "f514920ac682d4a23248e7bc2dbdfd49d3444dd6de9c6d81e932cd2a9b51ebc3",
+    "summary": "云原生高性能边缘 / 中间 / 服务代理",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "wagtail/wagtail": {
+    "hash": "415f9f85a84244d6945a6521ed0fb1d34da0404bed942cbd31845f3ff5e195c2",
+    "summary": "一款以灵活性和用户体验为重点的 Django 内容管理系统",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "ionic-team/ionic-framework": {
+    "hash": "738793a821fbf24fd29e8fe9c95006865e86080407f4dbb147258ef5cd254b4b",
+    "summary": "一款功能强大的跨平台 UI 工具包，可使用 HTML、CSS 和 JavaScript 构建原生品质的 iOS、Android 和渐进式 Web 应用。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "cockroachdb/cockroach": {
+    "hash": "a04acd5bcde19031ab8ce99e49a483b069db72da41e371b635a16d26cdd14431",
+    "summary": "CockroachDB——云原生分布式 SQL 数据库，专为高可用性、轻松扩展和对数据放置的控制而设计。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "signalapp/Signal-Android": {
+    "hash": "f09fc31c20ab026fc4e96e392d3cfb25ba05970eee7a74ec4e6efa48e7666b1e",
+    "summary": "一款适用于 Android 的私人消息应用。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "lmdk321321/AI-API-Gateway-Rankings": {
+    "hash": "e3879c2f22d3e0acf7985c3777ea6aa98e79bc5d754e48ed06f5cb64cb31fd93",
+    "summary": "AI API 网关排名 · OpenAI API 转售商 · Claude API 中继 · 最便宜的 OpenAI API 网关 · Claude API 折扣 · AI API 代理排名 · 全球 GPT API 网关 · Codex API 网关 · Claude Code API 中继 · AI API 网关比较 · 最佳 AI API 网关 · AI API 提供商排名 · 第三方 AI API 提供商 · LLM API 提供商比较",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "vanwayplus/open_solved_jepa": {
+    "hash": "067afe747e28acc330cc4d34b92a381c7885f92082633f611b29a5b10c0dbccb",
+    "summary": "打开“已解决的 JEPA”",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "ds-kimi/keytremor": {
+    "hash": "701d3fe7faa21abf17e598213ca7233f6b7757d4a577b1b83ce7af90f6363b10",
+    "summary": "你的 MacBook 可以感知你的打字：通过内置的运动传感器（加速度计 + 陀螺仪）读取击键。一款浏览器游戏，包含全面评估和防御措施。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "LuckyHead11/ViceLauncher": {
+    "hash": "72dd75aca0c21a777a3dbb018d41d80cfb2423c777c83f9cb4b1f6387d77ca73",
+    "summary": "用于 GTA VI PC 移植项目的启动器，在 buildwatch.online 上跟踪。使用内置的“模组”选项卡（PortWatch 目录、按移植版安装、带或不带模组启动）、预设、存档和运行报告，针对你自己的游戏副本安装、构建和运行这些项目。Windows (WPF) 和 Linux (GTK 4 + Proton)；不包含游戏文件。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "nicolekorber70-collab/xyplorer-desktop-utility": {
+    "hash": "69f4367b19ee8690f71e24e17b0ab53270a6f8e1e23e6b9e41a62cbd48e8fdda",
+    "summary": "在双窗格文件夹之间拖动文件，批量重命名所选文件 XYplorer。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "h4ltbackend/yuzu-deployment-pipeline": {
+    "hash": "17c6127199298439b108ddd48c8a5e0a200c020675b9e66217eb8906cf2dbccb",
+    "summary": "Yuzu 部署管道模拟 Switch 硬件，并以可配置的分辨率渲染游戏。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "felipemarifelipemari-sudo/xtream-codes-deployment-tool": {
+    "hash": "f89cbe2b383b01252822f53855acb0047fd259b0ffccb05d9287b5086401f7c1",
+    "summary": "Xtream Codes 部署工具管理 IPTV 订阅者、频道包和播放列表的负载均衡。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "ruby-gomes/waves-greg-wells-pianocentric": {
+    "hash": "56b90a183d74e08cf4458c896fb63c2338c8a47241ddd80cc811bc4e3da3e264",
+    "summary": "Waves Greg Wells Pianocentric 为 Windows 用户提供制作人以钢琴为中心的乐器合集，围绕着即刻混音的三角钢琴音色和简化的录音工作流程打造。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "Seadev6725/redgiant-magic-bullet-looks-5": {
+    "hash": "50e7ed2f9eb69a1b1200ccc8bfce94e50c572ed0cafad6aecf2501a105c96f0c",
+    "summary": "Redgiant Magic Bullet Looks 5；适用于 Windows 桌面的调色插件；胶片模拟、镜头和柔光效果、预设外观浏览器。面向剪辑师和调色师。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "anhwright/gitbutler": {
+    "hash": "0d6ada06eb1be9167636b3f0f1faa08c14c9cdee4232241d07288b8bd8019914",
+    "summary": "GitButler 是由 GitButler 团队开发的 Git 客户端，供开发人员用于堆叠分支工作流和内联提交编辑，可作为 Windows 和 Mac 的桌面应用使用。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "lawrencedev2001/waves-smack-attack": {
+    "hash": "9f2aa6931d3586e86ab534bd2ef7446d5724e8a9e33004ca3fc92b9b60a82353",
+    "summary": "对于担心恶意流量的 Windows 用户，Waves Smack Attack 会监控传入请求，并在可疑来源到达你的 Web 服务器之前将其拦截。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "taofedorov231/audio-imperia-decimator": {
+    "hash": "c59494f41d208ea4ad161ef1b0af69cbf3dd4c687ba4093f0310235a7f7d75fe",
+    "summary": "Audio Imperia Decimator；适用于原生 Windows 的比特破碎失真插件；采样率降低、比特深度控制和干 / 湿混音。声音设计师和电子音乐制作人。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "tanviteam7466/waves-api-560": {
+    "hash": "779051e4ca4f21845c33135d9c6db49a2421d838d6f5ed763abaa2fcfe9468d5",
+    "summary": "对于在 DAW 中进行混音的音频工程师来说，Waves Api 560 是一款 Windows 插件，可模拟经典的 560 图形均衡器，提供十个频段的 API 风格增益和衰减。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "forgeblack07/termius": {
+    "hash": "c3725889135af76d39a691da94807722be8edda19bbb7aabc9011c5c27ce0538",
+    "summary": "对于管理混合服务器群的系统管理员来说，Termius 是一款 Windows SSH 客户端，可将主机组织到保管库中，并在多台设备之间同步会话。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "Highdeeplab81/lazygit": {
+    "hash": "9c54ec93d33ad981dfe3be8cbec555076931273b9efb8de0bfe2ef33894a1e0d",
+    "summary": "对于基于终端的开发者来说，Lazygit 是一款 Go 应用，可使用键盘快捷键暂存提交、解决冲突和浏览分支。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "chukwudiwhite/platformio": {
+    "hash": "a71ccf875940b9487160161c1d59e54c7960e887cb9a45c01fd63aa85fccb3e0",
+    "summary": "PlatformIO；适用于 Windows 桌面的跨平台嵌入式开发环境；板卡和框架管理、库依赖项解析、单元测试和调试。固件和物联网开发者。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "DipperPol/quant-formulas-trading": {
+    "hash": "74c45930ac24b61cac94454ce905bc72060e59081a8bf9097348bb6881e2f2ae",
+    "summary": "用于交易的量化公式，可接入 Claude Code、Grok 和任何 AI：凯利公式、布莱克 - 舒尔斯模型、阿韦利亚内达 - 斯托伊科夫模型、阿尔姆格伦 - 克里斯模型、修正夏普比率、风险平价。49 个函数，42 个测试，一条命令即可安装。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "Future-Proof-DS/mlops-for-data-scientists": {
+    "hash": "bed14e9dba2f24bfd52223c935191964a718b57e332d6350c0e3d81b0fbd25c1",
+    "summary": "面向数据科学家的免费 MLOps 课程。一个由 5 个部分组成的动手实践迷你课程，内容涵盖从笔记本到生产的方方面面：uv、FastAPI、Docker、MLflow、GitHub Actions 和 Evidently。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "AskSqlAI/asksql_coding_assistant": {
+    "hash": "0eb1d871c3fec18d98c3a3e5fdc5d2a938c0dd6939599883c8f838177eddaf47",
+    "summary": "本地优先的 SQL 智能体，可将问题转换为可审查、可执行、可审计的 SQL。自动生成 OSI 语义层，在编写之前进行规划，提问而非猜测。CLI + Web UI · MySQL · 任何与 OpenAI 兼容的 LLM。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "GeeseLabs/goosedb": {
+    "hash": "e13819d1d1c2dd8cc56fd0e30026c3c66ee305018edcdaff51d942644dc308e4",
+    "summary": "使用 Rust 编写的分析型 SQL 引擎，支持原生.goose 列式格式和 Apache Iceberg",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "hentablihamza/practical-biopython-course": {
+    "hash": "066689be33098517a52e3349eba3480cb6d1b4b552d3b580244f8c434b40d72f",
+    "summary": "实操 Biopython 课程：12 个面向初学者至中级水平的 Jupyter/Colab 笔记本，内容涵盖从序列到 BLAST、序列比对、系统发育学以及蛋白质 - 配体结构，并以药物靶点 EGFR 为例，使用真实的公开数据进行讲解。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "fabioscarparo/cielo-weather-card": {
+    "hash": "b9c3ace5d04309786244fb7443353a819a35e4f47b8bdc73004038ced05560cb",
+    "summary": "适用于 Home Assistant 天气实体的动态 WebGL 天空，具备天文太阳和月亮跟踪、体积云和互动式天气预报功能。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "Hazrat-Ali9/Backend-Engineering-With-Python-FastAPI": {
+    "hash": "b55300bd33aca633d60cc467cf698274b7e5afee9af85419af1f04d02c7156bf",
+    "summary": "🍑 后端 🍎 工程 🍏 使用 🥬 Python 🍔 FastAPI 🥝 是一个🫒 🍉 知识 🍆 中心 🍟 致力于🍯 🥃 设计 🫖 开发 🧉 测试 🎂 保护 🌶 部署 🥯 和 🧄 扩展 🥨 现代 🥯 后端 🏢 应用 🏣，使用 🏯 Python 🏦 和 🏛 FastAPI 🏜",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "Mazowieckie-Technikum-Innowacji/git-i-github-lekcja": {
+    "hash": "139345b7352dbb2d8c7dfd770f0d42791ac62f634c99b22038d91ad55456dabf",
+    "summary": "Git i GitHub krok po kroku：polecenia，ćwiczenia，pytania kontrolne i plan zajęć（波兰语）",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "theNetworkChuck/git-guide": {
+    "hash": "da91471c431129da82101f267e0cdddf005c840edf6aaae8a8611f30d678e87a",
+    "summary": "NetworkChuck 视频的配套指南：通过实践学习 Git 和 GitHub，按顺序学习每个命令，从 git init 到 AI 智能体拉取请求和合并冲突。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "taza-ae/taza-ae": {
+    "hash": "db915da5e59777738b380b0d575f2e2aa58d2dc5348591ecc950492d8ba927d0",
+    "summary": "Taza：一张免费的迪拜房源地图，提供有关该城市的开放数据和工具。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "d4rken-org/sdmaid-se": {
+    "hash": "d5a853cbda6f5a22d4f31312df9766d90dc0720daa29c9738d5edecbdd506b29",
+    "summary": "SD Maid 2/SE 是 Android 上最彻底的清理工具。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "googlecolab/colab-mcp": {
+    "hash": "7ce567a5049ab7ef800f1e227689819783fa7fb3aa0bb3f6ce0c8789f5d50867",
+    "summary": "用于与 Google Colab 交互的 MCP 服务器",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "steelbrain/reims-vgpu": {
+    "hash": "e55bc5416385bb1535bebcdff52fb5ca4136cc89b7b47f002801b4e0fefd2ec5",
+    "summary": "reims-vgpu 是一款适用于 macOS 访客的实验性虚拟 GPU",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "siderolabs/talos": {
+    "hash": "60720c8538b337ab675d61e4103ddac6a84da51f8bb8fe9dbc001b104d90fd78",
+    "summary": "Talos Linux 是一款专为 Kubernetes 打造的现代化 Linux 发行版。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "Automattic/jetpack": {
+    "hash": "885cb8e76b84877edbade6f429512ddb4102a33353c5a48cbd2a4793a455e566",
+    "summary": "安全、性能、营销和设计工具——Jetpack 由 WordPress 专家打造，旨在让 WP 站点更加安全、快速，并帮助你提升流量。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "yungSNAT/reformed-agent": {
+    "hash": "f1a28a374c2a329010857700e95509af7adbc8c60497bc73c75f8570dc73432a",
+    "summary": "Hermes Agent 的最佳 Rust 移植版本，无需 Python 或 Node.js 即可运行。零遥测。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "redditapis/reddit-rss": {
+    "hash": "81c18f7494ed9a845c6e80ee2bbed80405ca1f1d8410a2fcaad4ebccce0d7070",
+    "summary": "Reddit RSS、Atom 和 JSON 订阅源，在 Reddit 取消 .rss 后仍可继续使用。通过 Reddit API，使用一条 Docker 命令即可实现自托管。",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "MengTo/Skills": {
+    "hash": "410d49d0061fefb93bbc35f73bc9992b349f7a7fce7f9f45b0ee8ef8fdd06559",
+    "summary": "面向使用 Codex、Claude、Cursor 和其他 AI 编程智能体的设计师和开发人员的智能体技能",
+    "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "herdrdev/herdr-core": {
+    "hash": "6c7c02437d08e4509dffaee28d8ed4bd480de81233be8424cfec0412e0ba6e17",
+    "summary": "herdr-core：编程智能体的终端",
+    "at": "2026-12-17T14:09:12.192527+08:00"
   }
 }
