@@ -9443,5 +9443,90 @@
     "hash": "6c7c02437d08e4509dffaee28d8ed4bd480de81233be8424cfec0412e0ba6e17",
     "summary": "herdr-core：编程智能体的终端",
     "at": "2026-12-17T14:09:12.192527+08:00"
+  },
+  "unitycatalog/unitycatalog": {
+    "hash": "600ed9567d5f37fa2ad300e6fbe32e9eaa1eafbcaa0cd4279e0fa02fee77ca26",
+    "summary": "面向数据和 AI 的开放式多模态目录",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "fastrepl/anarlog": {
+    "hash": "ee322d314a11f442475da4d0c8ff62a81373f03c13edd19c2eeb0cceadb75f95",
+    "summary": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "vllm-project/vllm-ascend": {
+    "hash": "d5f5230f566dcd935d19ac0c27d5a219d0693346a4ba0dc7e89b1a67e69f5f90",
+    "summary": "适用于华为昇腾的 vLLM 社区维护硬件插件",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "NVIDIA/physicsnemo": {
+    "hash": "0db398a5eb1381d2171f0180dccc5340660478f2953c76aa9304d1cfe2ec12d8",
+    "summary": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理 -AI 模型",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "0x4m4/hexstrike-ai": {
+    "hash": "216b7eb414efcb3c260a334558f5145f5c672dac29153ed6a356a18744ac08f9",
+    "summary": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多款网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。将大语言模型与现实世界的进攻性安全能力无缝衔接。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "antirez/ds4": {
+    "hash": "00deb608ed6ba65c40972bdf03a721ac3ed4e394fd177780658f7eabee166494",
+    "summary": "适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "BerriAI/litellm": {
+    "hash": "9fd714a526c2f1b0a603d80c31339e33d4d1a1b1e9841ed96cb332e661f5bb3d",
+    "summary": "最快、最轻便的 AI 网关。Rust 核心，搭配 Python SDK。以 OpenAI（或原生）格式调用 100 多个 LLM API，并提供成本跟踪、防护机制、负载均衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "HKUDS/Vibe-Trading": {
+    "hash": "93e3ef46eb195356da9c2136197de7f3973ecb17a348c9d53694e0b031d7c7a1",
+    "summary": "“Vibe-Trading：你的个人交易智能体”",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "skydive-project/skydive": {
+    "hash": "98980f6778668ec26a31883f41651df9467f749498b3d0d6e68ae263204798f6",
+    "summary": "一款开源的实时网络拓扑和协议分析器",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "naveenpeng/pyxel-edit": {
+    "hash": "94d7987b2761fade59cfa989089a8160ffa4445553e4d249c2d90421fdbc4c37",
+    "summary": "Pyxel Edit 是一款基于图块的像素艺术编辑器，让游戏美术师能够在工作时在实时地图预览中绘制和重新排列图块。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "mehmetdong/prodad-adorage-3": {
+    "hash": "e2fba80acdeba54172264c983c9b15062d157a60333876a1ee10786b4f9a4530",
+    "summary": "Prodad Adorage 3；适用于 Windows 桌面的视频特效和转场插件；4000 多种预设特效、转场库和多图层合成、时间轴关键帧。视频编辑人员和后期制作团队。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "k4renvu/houdini-apprentice-20": {
+    "hash": "7c9f476044cfd639f7bdbf02b6a3de81c31131b4324d4fb24d08d0337542ce41",
+    "summary": "SideFX 的 Houdini Apprentice 20 为学员和独立艺术家提供了一个适用于 Windows 的免费程序化工具包，其中包含基于节点的 VFX 工作流程和用于非商业项目的有限渲染许可证。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "OrangeOrcaDraws/gemini-chan-antigravity-pet": {
+    "hash": "72f9e2d5536a7927355505511bf9d7ea364dc30e4f4fa63b1432490147165241",
+    "summary": "适用于 Google Antigravity 的 Gemini-chan 和 Claude-chan。模型感知的侧边栏和桌面宠物、共享动画、实时配额和上下文环、API 估算和缓存节省。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "picogeeks/blip": {
+    "hash": "15d8eda13a9aa3eddc6116c93d61e02bee7c58efdfbd6be17ad05f13a4fcd00e",
+    "summary": "一款用 Rust 编写的轻量级网速测试工具（TUI 和命令行）。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "zeeekh35k/ai-trading-agent": {
+    "hash": "bd8eea1ecfcefb4617d2aacce09de36058a1ee41074a153b7f9e30396223170c",
+    "summary": "美国股市的 AI 交易智能体：将股票扫描器、选股器和预测引擎集于一体的 CLI。跨越 2,500 多个股票代码的因子筛选、风险感知仓位调整、时间点回测，以及适用于 Claude Code、Cursor 和 Codex 的 MCP 服务器。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "Vision-Decision/Glance-Engine": {
+    "hash": "e5a14973eada01c2505462272cbe7a0f56c73888676ddb406456bd8604e8edb1",
+    "summary": "Glance 推理引擎：在一个前向传递中对一张图像提出多个类型的问题，并对多个缓存的图像或片段进行一次问题扫描。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "GrabGeninTruss/nasa-power-weather-data-downloader": {
+    "hash": "e493b950330f2a41ff650969730b74e300e725dbe276f5f9060131f1e6873890",
+    "summary": "NASA POWER 天气数据下载器是一款数据检索工具，可根据坐标和日期范围从 NASA 的 POWER API 获取太阳辐照度、温度、风速和降水数据集。研究人员、农艺师和可再生能源工程师使用它导出天气记录，用于气候建模、作物规划和太阳能系统分析。",
+    "at": "2026-12-19T13:28:47.466806+08:00"
   }
 }
