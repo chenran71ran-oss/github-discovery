@@ -9145,9 +9145,9 @@
     "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "realchendahuang/tonenote": {
-    "hash": "6e6955ca7b14026d871834b3a1968547d778cb93af800a2fddb5d53018257c93",
-    "summary": "开源品牌之家设计系统（React 19、Tailwind CSS v4、Base UI）——90/9/1 Radix Sand × Flexoki、Apple G² 连续圆角、82 个原子基元、39 个交互规范、DTCG、原生桥接和远程 MCP。",
-    "at": "2026-12-16T03:40:06.334423+08:00"
+    "hash": "bbfcb981aed0477665e8c9958137bef6bd6c8853c0812b0c821a02709c60083e",
+    "summary": "面向人类和编程智能体的原生 AI 设计系统。",
+    "at": "2026-12-20T13:19:51.903083+08:00"
   },
   "izumasenseibarbosadeavela12-tech/sidestore-deployment-pipeline": {
     "hash": "323c26826305a512cfb1322839c8d1849cf407b0469d04b3bc23f80f489efc82",
@@ -9528,5 +9528,20 @@
     "hash": "e493b950330f2a41ff650969730b74e300e725dbe276f5f9060131f1e6873890",
     "summary": "NASA POWER 天气数据下载器是一款数据检索工具，可根据坐标和日期范围从 NASA 的 POWER API 获取太阳辐照度、温度、风速和降水数据集。研究人员、农艺师和可再生能源工程师使用它导出天气记录，用于气候建模、作物规划和太阳能系统分析。",
     "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "Yildiz-zhu/vmix-basic-hd": {
+    "hash": "366252b523f40f20c4d5604d0a70b04b6118e915b31b11d22e38a6d6d9f88a8e",
+    "summary": "对于直播视频制作人来说，vMix Basic HD 是一款 Windows 软件，可将摄像头、音频和图形混合到一个广播输出中。",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "rojasmonica/imagine-line-deckadance-2": {
+    "hash": "ba2628c3a970670c7ab61b523c797a77b3281eca26cee97f5faa923b0dd94e58",
+    "summary": "Image Line Deckadance 2 是一款适用于 Windows 的 DJ 混音和表演软件。支持四轨播放、VST 插件托管和 MIDI 控制器映射。",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "xuem1ller/topaz-video-enhance-ai-4": {
+    "hash": "f7104ba675a6156d6c6b9a3582821f34ed0fce1cb8c66d92bfe680322316a7dd",
+    "summary": "Topaz Video Enhance Ai 4；适用于 Windows 桌面的 AI 视频升频和修复；源感知型 4K 和 8K 尺寸调整、去隔行、降噪和锐化处理。后期制作和档案修复团队。",
+    "at": "2026-12-20T13:19:51.903083+08:00"
   }
 }

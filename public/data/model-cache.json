@@ -2065,11 +2065,11 @@
     "at": "2026-11-29T15:42:59.617297+08:00"
   },
   "mw00/project-maya": {
-    "hash": "2e1bf45cc1427c750723caa28ea1388152929ff4be2cef77ab66a13cba5454ab",
-    "summary": "这是一个统一的仪表盘和 API 服务，让你能在自己的 GPU 上运行多种大语言模型，并提供兼容 OpenAI 和 Anthropic 的接口。",
+    "hash": "2a8f3092488f425a1724c1d4465f05f5a38ef87d677933f6d8a44e2fc3718e98",
+    "summary": "支持在消费级 GPU（8GB 显存起）上运行超大参数模型的推理框架，提供统一部署面板及兼容主流格式的 API。",
     "category": "AI 与智能体",
-    "model": "gemini-flash-lite-latest",
-    "at": "2026-11-29T15:42:59.617297+08:00"
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
   },
   "alejandrobujan/tendedero": {
     "hash": "7d520a9708bd5f8e2eddcf555c8aedf810b0abda0797a2c1599873e8c973836c",
@@ -5194,11 +5194,11 @@
     "at": "2026-12-07T16:36:34.257157+08:00"
   },
   "CodebuffAI/freebuff": {
-    "hash": "3812f4eb4da7d5a57ab54de4e4e516da2108f4d581b3f120172f4a0981c391d7",
-    "summary": "这是一个免费的编码智能体，用于辅助你进行编程开发。",
+    "hash": "4d98ee1af653433c9636a885865429a4577fc10e412ed4283168a8c5e72b052c",
+    "summary": "支持桌面、CLI、浏览器和全栈部署的免费 AI 编程智能体，并附带个人 AI 助手 Buffy。",
     "category": "AI 与智能体",
-    "model": "gemini-flash-lite-latest",
-    "at": "2026-12-07T16:36:34.257157+08:00"
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
   },
   "Armur-Ai/Pentest-Swarm-AI": {
     "hash": "c32146a1dea566007d418ee8e10ff6b6d2e2feba98c3f30355eed7c6afee33cd",
@@ -7504,11 +7504,11 @@
     "at": "2026-12-14T22:32:42.008686+08:00"
   },
   "openai/codex": {
-    "hash": "3671ab8f3e67d8937a46c32d7088d071632ab3b1ba3f1b45cca5e5a6ae79ac31",
-    "summary": "这是一个运行在终端中的轻量级编程 AI 智能体，可协助你高效完成编码任务。",
+    "hash": "9407707311ae5baef58fd2acd2d77243059c67d8a048ada39f081030992a56c8",
+    "summary": "在终端中直接运行的编程 AI 智能体。",
     "category": "AI 与智能体",
-    "model": "gemini-flash-lite-latest",
-    "at": "2026-12-14T22:32:42.008686+08:00"
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
   },
   "k2-fsa/OmniVoice": {
     "hash": "5aeed8b7cf3a3dc73da8c206ace99cf759ea5abb43fa61f03c1c2adbd9e2f603",
@@ -8036,11 +8036,11 @@
     "at": "2026-12-17T14:09:12.192527+08:00"
   },
   "lymvista/DeskDive": {
-    "hash": "83f458fa96781f7cfe2370dcb367c41638d53378e1b4b21c45f3ecc5f3726db7",
-    "summary": "这是一个开源的桌面自动化工具，支持多种主流 AI 模型及标准输入输出的 MCP，具备极低的捕获延迟。",
+    "hash": "9b98e5b622f24d57daba9fe7fa2a0bc4cd587fbcc32601b6aaeb893e67650081",
+    "summary": "用 Rust 编写的轻量级桌面 AI 智能体工具，支持极速屏幕捕捉及对接各类大模型与 stdio MCP。",
     "category": "AI 与智能体",
-    "model": "gemini-flash-lite-latest",
-    "at": "2026-12-18T13:38:30.245507+08:00"
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
   },
   "pibotspace/PiBot": {
     "hash": "47d1de4923149207c4130b82367acf05b2e2c4ccf21910d13f0a7395d1022311",
@@ -8729,11 +8729,11 @@
     "at": "2026-12-18T13:38:30.245507+08:00"
   },
   "yungSNAT/reformed-agent": {
-    "hash": "c57d8cb6262677a3743a00b2576096847c9a3d27ab28899144320fba9d8fde00",
-    "summary": "Hermes Agent 的 Rust 独立移植版本，带有一个 CLI、TUI、MCP 和无头网关，核心二进制文件无需 Python 或 Node.js 运行时。",
+    "hash": "deb73d60c464ba0ab3da465b1726a1c38524dc1b66b14431e3dc683f6d6cbe53",
+    "summary": "Hermes Agent 的 Rust 移植版本，无需 Python 或 Node.js 运行时且无遥测，可构建自主 AI 智能体。",
     "category": "AI 与智能体",
-    "model": "gemini-flash-lite-latest",
-    "at": "2026-12-18T13:38:30.245507+08:00"
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
   },
   "reylosql/kyber": {
     "hash": "302861edc7c56a31f192e9167961022601deae782abce5051dfeb80eda4685d4",
@@ -9140,5 +9140,418 @@
     "category": "AI 与智能体",
     "model": "gemini-flash-latest",
     "at": "2026-12-19T13:28:47.466806+08:00"
+  },
+  "google/GNM": {
+    "hash": "647fef25397aa7d938dabbfcdface85056cd6b75962b7d0bece0a56ad1ede62e",
+    "summary": "Google 开源的参数化人体模型与感知系统生态，以高精度的头部模型 GNM Head 为起点。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "hash": "7a68b045be5f69bbd62d44f422c831a89bed03fd501e4e08ab24ba5f332e8e80",
+    "summary": "为 Claude Code、Cursor 等工具提供的可复用 AI 智能体技能库，支持本地目录检索与 MCP 集成。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "HiveForensics-AI/knolo-core": {
+    "hash": "a629e2bbf5783fa39316165cdfef1dffbfec51c8d9b76bc9a9e21e0da41eaca2",
+    "summary": "面向 AI 智能体的本地优先知识共享框架，可打包可验证的知识镜像并通过 MCP 挂载，无需向量数据库。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "NVIDIA/physicsnemo": {
+    "hash": "0db398a5eb1381d2171f0180dccc5340660478f2953c76aa9304d1cfe2ec12d8",
+    "summary": "NVIDIA 开源的物理 AI 框架，用于前沿物理 AI 模型的研究、构建、训练与部署。",
+    "category": "科研与论文",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "antirez/ds4": {
+    "hash": "00deb608ed6ba65c40972bdf03a721ac3ed4e394fd177780658f7eabee166494",
+    "summary": "支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 本地推理引擎，由 Redis 作者 antirez 编写。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "0x4m4/hexstrike-ai": {
+    "hash": "216b7eb414efcb3c260a334558f5145f5c672dac29153ed6a356a18744ac08f9",
+    "summary": "让主流大模型通过 MCP 协议自主调用 150 多个安全工具的高级服务，适用于自动化渗透测试与漏洞挖掘。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "immich-app/immich": {
+    "hash": "daf10ad637f07907706a3858f2c21ef622ead4edcc9d837798d36a33447cc37f",
+    "summary": "高性能的自托管照片与视频管理解决方案，提供流畅的媒体备份与浏览体验。",
+    "category": "自托管",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "HKUDS/Vibe-Trading": {
+    "hash": "93e3ef46eb195356da9c2136197de7f3973ecb17a348c9d53694e0b031d7c7a1",
+    "summary": "香港大学数据智能实验室开源的个人交易智能体项目，辅助进行自动化交易与策略分析。",
+    "category": "理财与金融",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "anomalyco/opencode": {
+    "hash": "99ed60689127fa648ce7ee509ab29ef4e4333c30f28151799868d3b8d998b048",
+    "summary": "采用 Rust 开发的开源编程智能体，用于辅助开发者完成自动化编码任务。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "westpoint-io/mimik": {
+    "hash": "7dc8fb282c196756804d9271b77208d154d5ae98b94fd90ee6d7e5e8d18c2788",
+    "summary": "一款浏览器插件与桌面应用，能将你的屏幕点击操作自动转化为带截图注释的分步操作指南。",
+    "category": "效率与办公",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "deepseek-ai/3FS": {
+    "hash": "c17a3d2566ca5b7252f2480ad6b36c954338987a320ee4c370693651f77c4a3e",
+    "summary": "专为应对 AI 训练与推理工作负载挑战而设计的高性能分布式文件系统。",
+    "category": "数据与基础设施",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "Anil-matcha/open-skydive": {
+    "hash": "c30f2c12e1abf5d4ad6e55863a6a84d7f3b6e47005cb3ebfee0d7f8d19ccb65b",
+    "summary": "开源的语音与屏幕控制智能体，让你只需用语音指令即可控制 Mac 完成操作。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "longbridge/nsh": {
+    "hash": "eae966ca71dfe44df2f412f64d94603acad1cf9583c6b0ac024a0a5137ba86b0",
+    "summary": "基于 Rust 构建的原生 UI 框架，支持 iOS、Android、macOS、Windows、Linux 以及 Web 等多平台。",
+    "category": "前端与界面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "betterleaks/betterleaks": {
+    "hash": "d32f4083535b043b0bedf17753f86986bee03d314e863ff6f624c788192d5df6",
+    "summary": "用于在各处扫描和发现泄露机密凭据的安全检测工具。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "Javis603/token-monitor": {
+    "hash": "2972ec7fa6192c261084e2d594a82b32be095e086e77866bd999bd3c92896571",
+    "summary": "本地优先的多设备同步桌面应用，可追踪 57 种以上 AI 编程工具的 Token 消耗、成本、限额及会话。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "openbq-org/OpenBB": {
+    "hash": "e6e0910621bc4f3ec61209e9247a40c42c7f64062ab0948761739e1575498065",
+    "summary": "面向分析师、量化交易员和 AI 智能体的开源金融数据平台。",
+    "category": "理财与金融",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "PureDarwin/PureDarwin": {
+    "hash": "fe1120ee757717292fd2c5e6b5b68d2d2b3b26333be32368948711f22e1f3794",
+    "summary": "基于 macOS 开源核心 Darwin 的社区项目，旨在将其扩展为一个完整可用的操作系统。",
+    "category": "命令行与系统",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "subhra74/xdm": {
+    "hash": "f1d4dfd513a60b8f8665ef21cc48c40911b520ff91a9c3637217d87d19a2a837",
+    "summary": "快速可靠的下载加速器与视频下载工具，具备长期稳定的下载管理能力。",
+    "category": "效率与办公",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "FlashML-org/FreeToken": {
+    "hash": "6a81f8b4e9dd508dd59686cd3fbaec5c64a1244897e10eb00683d7c76e5db71a",
+    "summary": "将数据中心级模型服务引入桌面的工具，让你能在本地快速、高效地运行超大规模模型。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "Zaneris/passenger": {
+    "hash": "a0ef7fde318900f1b40fe22cbc08aa6ea03f39050fca4747aa549ef83a16ecf9",
+    "summary": "跨平台开源 C# 与 .NET IDE，支持步退调试、热重载、性能分析、实时 XAML 预览及 AI 编码智能体工具。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "pascalorg/editor": {
+    "hash": "232a653b28d66ba5b9f577cf374cd8a989ac625bf0df3d0e78dd776b794a7293",
+    "summary": "面向 AECO 与扫描转 BIM 的开源浏览器端 3D 建筑设计软件，支持智能体协作、MCP 及 CLI 操作。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "nodejs/node": {
+    "hash": "d61ac7d0a0656b0ed97d94bfe312187ac16486e9a42e61b5aa6229dba9fcc6c9",
+    "summary": "基于 Chrome V8 引擎构建的开源跨平台 JavaScript 运行时环境，用于构建高性能服务端应用。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "onehumanbeing/esp32-iphone-agent": {
+    "hash": "1d408ceadb92a4c34bb6ab249334ee7cb47a914fe2a48220be83d5923b704e9f",
+    "summary": "通过廉价 ESP32 结合 AirPlay 画面与 USB HID 输入，让视觉大模型直接控制真实 iPhone 的智能体系统。",
+    "category": "智能家居与硬件",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "abue-ammar/tinycast": {
+    "hash": "d0a325c4c73d9fab7a26e0d6976d111a441cbb7d2eeb0781cac35e0949da25eb",
+    "summary": "轻量快速的 macOS 原生快捷启动器，专注于提升桌面操作效率与生产力。",
+    "category": "效率与办公",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "google-ai-edge/LiteRT": {
+    "hash": "219a47c997f2ebe5ce9550b92ef3854e9565fe9c9975b46e65b8996df490dae2",
+    "summary": "Google 推出的端侧机器学习部署框架（TensorFlow Lite 继任者），用于在边缘平台高效运行模型。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "Varun7009/Obsidian-Music": {
+    "hash": "27a97f47703b7ecff2a4b1fbef744f52ee165ce23fa929062a6032649a89a5a9",
+    "summary": "基于 Jetpack Compose 和 ExoPlayer 构建的 Android 本地音乐播放器，设计现代精美。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "Neet-Nestor/Telegram-Media-Downloader": {
+    "hash": "932b7eb625928fa6871a106aa33835c8484af3a90b49563f6a04ff178f520afd",
+    "summary": "用于 Telegram Web 的下载脚本，即使群组开启了限制下载也能保存其中的图片与视频媒体。",
+    "category": "浏览器与插件",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "modelcontextprotocol/swift-sdk": {
+    "hash": "6afc6b1eb41cf62e02b48255333f6a021e29a00974a0b622ae4636742f0c0bde",
+    "summary": "与 Apple 合作维护的 Model Context Protocol 官方 Swift SDK，用于构建 MCP 服务端与客户端。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "thejaustin/ShizukuPlus": {
+    "hash": "608191c9ba35a28cc30f5b66daa9c25f354409b2a547498869e707323f44bf0d",
+    "summary": "Android 权限管理增强工具，整合了 Root、ADB 和 Dhizuku，并支持 OneUI 与 Android 16+ 等特性。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "go-vikunja/vikunja": {
+    "hash": "8dd8e66ec88ae1267098b0aa7b0b03b1e2f80fef8357bf21af7a20d341cb951a",
+    "summary": "可完全自主掌控的开源任务管理工具，支持自托管以规划和组织你的日常待办事项。",
+    "category": "效率与办公",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "aleixrodriala/newtube": {
+    "hash": "def54e88a024fbd4731a1765337a9ec0d4931970cf308eabb349689277a42ba3",
+    "summary": "面向 Android 手机的非官方开源 YouTube 客户端，支持后台播放、画中画、SponsorBlock 和离线保存等功能。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "rafaelvcaetano/melonDS-android": {
+    "hash": "c96ee9a3664f6b64551e56b7ff5d7e4668865015ab7a252f9f1f4f2377f316ff",
+    "summary": "NDS 模拟器 melonDS 的 Android 移植版本，用于在移动设备上游玩相关游戏。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "systemd/systemd": {
+    "hash": "e5e49a337c0a1da4d33997fb2b4489e35504c9fb7b19313e4e5b4dc6d9ede1e2",
+    "summary": "Linux 操作系统的基础系统与服务管理器，负责系统初始化及进程守护与管理。",
+    "category": "命令行与系统",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "project-chip/connectedhomeip": {
+    "hash": "76aeb88f095db1954fb575ce26efdf533c08a57fbd76956f3242479fe2ef0733",
+    "summary": "Matter 智能家居开源实现，旨在简化设备开发并提升不同品牌智能设备间的兼容性。",
+    "category": "智能家居与硬件",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "DataDog/dd-trace-php": {
+    "hash": "f8d4ba4d89e61f0e6b7901fb2caa090595000c34213edceda5ce8031680ca559",
+    "summary": "Datadog 的 PHP 追踪客户端，用于对 PHP 应用进行分布式链路追踪与性能监控。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "doctrine/dbal": {
+    "hash": "b0783aca575ffbd0b23042d5e6fe399e8950c9c6cc74fda3c86089f320099b85",
+    "summary": "PHP 的数据库抽象层库，为多种关系型数据库提供统一的查询接口和底层连接抽象。",
+    "category": "后端与 API",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "the-shop/mitnc": {
+    "hash": "85027e99aaf0d2c857cd7a9d7947366e776ac797611eb1c9cbee20db3588ecea",
+    "summary": "基于 MIT 协议修改的开源许可协议，在保持宽松条款的同时明确禁止 Anthropic 使用。",
+    "category": "教程与资源",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "Bndrwe/bob": {
+    "hash": "87d40739ea02baa2daeaff6c567ecf25251d57ab73b532376a7b842d159e28ce",
+    "summary": "专为 AI 智能体打造的 3D 建模、布光与路径追踪工具，单文件无依赖，支持 MCP 协议。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "emberian/swarmholler": {
+    "hash": "92d1eddc15d806a62c95033da1717820cd1640f94927517507f9981a4c2442eb",
+    "summary": "可离线搜索 Anna's Archive 等图书论文目录的工具，支持通过 BitTorrent 或 DOI 获取文献。",
+    "category": "效率与办公",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "mingzi206-gh/GemBridge": {
+    "hash": "c1edead4acd58eeba982dbe89e037ff331e1d649a99652fe07f859e9fdb4f602",
+    "summary": "将网页端 Gemini、Claude 等云端 AI 连接到本地代码库的桥接工具，提供远程 MCP 与自动检查点功能。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "rustyardorg/rustyard": {
+    "hash": "cd8d8f7f742d11350b56554c277954489c96665e46cfe58737cafa443d7a81b9",
+    "summary": "面向 Rust 应用的开源应用商店与包管理器，提供 MCP 服务端、REST API 和开放注册表。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "A7s-AI/a7s-builder": {
+    "hash": "6a34812f87c349c32228c0ada79785ea9fc1ac18bd012e7d583b39882abd1a00",
+    "summary": "基于 Cloudflare 全家桶的全栈应用智能构建工具，集成 D1、R2、支付与数据分析，面向生产级开发。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "khanhduytran0/3uFPSync": {
+    "hash": "f1e6a8897f97d056287e3241eb6c94b5f586cc29500dba61a7df7a9d087fde9b",
+    "summary": "用于将 3uTools 的 FairPlay 凭证同步安装到设备的独立脚本，支持对已下架应用进行永久签名。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "jd-opensource/AnyDive": {
+    "hash": "d6ed0bd30d1642545d3fb59d6da1c7c91f22816f674a62337fbecb84479712a5",
+    "summary": "支持实时打断的通用语音交互智能体框架，可用于语音控制电脑、手机以及各类机器人设备。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "HyunSeob/droidpod": {
+    "hash": "1aa6867501da21e534a830255e236c0f8307fae8cb65574e50083ab9a89b1453",
+    "summary": "将闲置安卓手机变成远程 MCP 服务的工具，无需 Root 或连接电脑，方便 AI 智能体直接调用手机。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "sarika-app/audio-imperia-nucleus-lite": {
+    "hash": "90d402261e1d0757115be4083bad5c8aa8f8252549d726f1dd5e91935c020f62",
+    "summary": "面向 Windows 桌面的精简管弦乐采样库，包含弦乐、铜管、木管与打击乐，专为影视与游戏作曲打造。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "PramodChavez6/soundiron-emotional-piano": {
+    "hash": "bef32d8a30259d876ded3e6080f4ea502a4484242e0872aa971d171eecd65ae2",
+    "summary": "专为 Kontakt 采样的毛毡静音三角钢琴音色补丁工具，提供细腻丰富的可演奏钢琴乐器音色。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "yyexee/ai-stock-screener": {
+    "hash": "6bdba2f4f8ae0d2400ed783b6d6b7ed416bbf69288eecc0395af35923132ce51",
+    "summary": "一款针对美股的 AI 选股工具，支持 YAML 因子策略、MCP 服务器与智能体技能。",
+    "category": "理财与金融",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "vok-sh/vok": {
+    "hash": "1fe101fd2bdc4901d9ca64be38f0d4d736ab2adfc976e3c15475514c3ef6bc37",
+    "summary": "原生编译的 TypeScript 统一工具链，包含语言、编译器、运行时、标准库以及 GPU 与设备访问支持。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "GrabGeninTruss/nasa-power-weather-data-downloader": {
+    "hash": "e493b950330f2a41ff650969730b74e300e725dbe276f5f9060131f1e6873890",
+    "summary": "按坐标与日期范围从 NASA POWER API 下载太阳辐射、气温、风速和降水等气象数据的检索工具。",
+    "category": "科研与论文",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "hazcod/appleworm": {
+    "hash": "8cb0f4a861c33387047e1dd8e178b67f85afd5d1a76e4e8adeca34d0022e44b1",
+    "summary": "针对 Apple 系统的漏洞挖掘与安全研究系统。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "KeygraphHQ/shannon": {
+    "hash": "ea6d48dc107ece43d4c41f92872b6cc4e2f37e7ade9931cf1d80bd91ef075b74",
+    "summary": "面向 Web 应用与 API 的 AI 渗透测试工具，可分析源码并执行真实利用验证漏洞。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "netease-youdao/LobsterAI": {
+    "hash": "4d388e9340ff8361eed22911903833fc6fcc3bbaa4b91f8148fd24dfbdea9c2f",
+    "summary": "基于 DeepSeek Harness 的本地优先桌面 AI 智能体，支持办公编辑、电脑控制及多种即时通讯工具联动。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "steelbrain/reims-vgpu": {
+    "hash": "e55bc5416385bb1535bebcdff52fb5ca4136cc89b7b47f002801b4e0fefd2ec5",
+    "summary": "为 macOS 虚拟机来宾系统打造的实验性虚拟 GPU 项目。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "iranl/harmony-ng": {
+    "hash": "53268993bc09842b1da36220cf152d16bc25fb9a8e69b54ee5de528b18b5f81c",
+    "summary": "针对 Logitech Harmony Hub 及遥控设备的下一代开源固件与控制项目。",
+    "category": "智能家居与硬件",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "freescout-help-desk/freescout": {
+    "hash": "7c92bb9a4e81e5feb1b630dad594f89125c185d82da9bb0a4ffc5482cb61d09d",
+    "summary": "免费开源的自托管服务台与共享邮箱系统，可用作 Zendesk 和 Help Scout 的替代品。",
+    "category": "自托管",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "RookieEnough/Orion-Store": {
+    "hash": "fa0dfbe727729baad16f059c9679d6200a0d27399e93cc28236b04f387e70ea9",
+    "summary": "精选开源与纯净应用的移动应用商店，无服务端和追踪，为用户提供简洁现代的 FOSS 工具获取体验。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "LibreHardwareMonitor/LibreHardwareMonitor": {
+    "hash": "54c8881f4205975e526463ae0a77672b2a1665322887bc00b1658917d3daac0d",
+    "summary": "开源的计算机硬件监控软件，可实时监测电脑的温度传感器、风扇转速、电压、负载和时钟频率。",
+    "category": "命令行与系统",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "microsoft/semantic-kernel": {
+    "hash": "c7b9b13eb7b5c192217bf07118db3b7e9f2c9f7a4ef76902d0fda8790a3375bd",
+    "summary": "微软开源的软件开发工具包，助你快速轻松地将前沿大语言模型技术集成到现有的应用中。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-20T13:19:51.903083+08:00"
   }
 }
