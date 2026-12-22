@@ -9135,11 +9135,11 @@
     "at": "2026-12-19T13:28:47.466806+08:00"
   },
   "MengTo/Skills": {
-    "hash": "410d49d0061fefb93bbc35f73bc9992b349f7a7fce7f9f45b0ee8ef8fdd06559",
-    "summary": "面向设计师和开发者的智能体技能集合，适用于 Codex、Claude、Cursor 等各类 AI 编程智能体。",
-    "category": "AI 与智能体",
+    "hash": "6131e6f7214f940e4bcf94d6632987c7b3a2f27a4e0e6eda4d739a7126866ffb",
+    "summary": "专为设计师和创作者打造的智能体技能库，配合 Claude、Cursor 等 AI 编码智能体快速构建应用和游戏。",
+    "category": "开发工具",
     "model": "gemini-flash-latest",
-    "at": "2026-12-19T13:28:47.466806+08:00"
+    "at": "2026-12-22T14:51:39.682160+08:00"
   },
   "google/GNM": {
     "hash": "647fef25397aa7d938dabbfcdface85056cd6b75962b7d0bece0a56ad1ede62e",
@@ -9553,5 +9553,208 @@
     "category": "AI 与智能体",
     "model": "gemini-flash-latest",
     "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "openhackai/OpenHack": {
+    "hash": "e218756dcec56d932005fc65f1948238b54601a6d7680fd39ecdfffda2dc34a9",
+    "summary": "开源渗透测试自动化测试框架，帮助安全人员规范化执行安全测试。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "debpalash/VoiceStudio": {
+    "hash": "f5cb1ec90245f9d7d088726c0d4ffb162bb496f01e9736324d21fe83f8ab779b",
+    "summary": "完全本地运行的开源语音工作站，支持 646 种语言的声音克隆、设计、听写转录与视频配音。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "NVIDIA/garak": {
+    "hash": "f58863557c235e21b091edd2f5bd1de8f344548f80a111c9dcdb1ee6f427fd85",
+    "summary": "NVIDIA 开源的 LLM 漏洞扫描器，用于检测大语言模型的各类安全隐患与缺陷。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "scenario-labs/skills": {
+    "hash": "ed46bb5b2fdbfd3c748ca0c80dc8d47ac195290f9c716bf0223de2d8be4d3bb7",
+    "summary": "为 AI 智能体提供多模态生产技能的 MCP 工具集，支持图像、音视频及 3D 内容协同生成。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "HuskerMinion/techo5": {
+    "hash": "d281087bbd8c89f03cca49ac4760af2994e5c5caea392442d94bf2e59f7f5243",
+    "summary": "适用于 Echo Show 5 的开源固件，基于 Alpine Linux 将其改造为支持触控和唤醒词的 Home Assistant 语音卫星设备。",
+    "category": "智能家居与硬件",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "anomalyco/rune": {
+    "hash": "4812797e8453e89bc393ab27ea85141398b82e17b68f377f1ed99b9a7a8fc2da",
+    "summary": "基于 Rust 开发的原生跨平台用户界面框架，用于构建轻量高效的客户端应用。",
+    "category": "前端与界面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "hash": "ba9a3d35f4c1e6015fd0ea5af72d8aa0e843a58b40816346c81e7aa184f816d9",
+    "summary": "能将任意网站逆向工程为带类型标注的 API 客户端工具，适配 Claude Code、Cursor 等编程智能体。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "DayuanJiang/PecoFence": {
+    "hash": "0417345a1b1e414a7888f7998b8f2f9318deeb06cd3bd9c371583705d97c3d63",
+    "summary": "基于 Rust 编写的 Windows 桌面整理工具，提供毛玻璃分区、动态文件夹与标签页功能，内存占用极低。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "wilsonfreitas/awesome-quant": {
+    "hash": "ddd6818dc11a4c1c152d40a2971f00db879030ba353f6330aff8d23e22bce65e",
+    "summary": "精选的量化金融资源列表，汇集了面向量化投资与金融分析的优秀库、软件包和工具资料。",
+    "category": "理财与金融",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "ESPARGOS/esp-sdr": {
+    "hash": "b91c7b00b7cabb3a36c7cfcb89c8e41ac4aa9c468d07f87c6ead1b1a1fafdc69",
+    "summary": "利用 ESP32 系列芯片未公开的原始 I/Q 捕获功能，将其改造成低占空比软件无线电（SDR）的工具。",
+    "category": "智能家居与硬件",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "lcy362/agnes-video-generator": {
+    "hash": "51020079c581e8683ea8292e298548561f922e58449c24de700baa79e2b8e59a",
+    "summary": "开源自托管的 AI 视频生成器，支持文本或图像生成带配音与字幕的短视频与多镜头故事，无需本地 GPU。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "google-gemini/gemini-api-cli": {
+    "hash": "a00a53e46bbe520ed8405b8a5dca6fb3613f0c710f8c5549d55af066c202e204",
+    "summary": "Google 官方推出的实验性命令行工具，用于在终端中直接调用和测试 Gemini API。",
+    "category": "命令行与系统",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "MHSanaei/3x-ui": {
+    "hash": "af2695d46e8d7bcde77204526afcbd9afdce92235a90bce38f044f25b227c9f6",
+    "summary": "支持多协议与多用户的网络代理面板，兼容 VLESS、VMess、Trojan 等多种流行协议。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "cristipufu/strata-files": {
+    "hash": "aa9f03ae6efe47aeaf851afcf9f6846aeac8d0066bf57c2072965c3c85df7dcf",
+    "summary": "专为 macOS 设计的原生键盘优先文件管理器，提供双窗格、即时搜索与磁盘使用图等 Finder 替代体验。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "SillyTavern/SillyTavern": {
+    "hash": "5afdb4d63dc5c8cb9701534633f2174c0d76bb379e26d2ce96959a6ebe5db67b",
+    "summary": "面向高级用户的高自由度大语言模型前端界面，支持丰富的角色扮演、自定义提示词与多 API 接入。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "mnfst/awesome-free-llm-apis": {
+    "hash": "94250d79b3c7ac1ac20ab4fef403dd21c2127969982866dede8fc1194733255f",
+    "summary": "精选永久免费大语言模型 API 与 API Key 资源的整理合集，方便快速调用与体验 LLM 服务。",
+    "category": "教程与资源",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "opendataloader-project/opendataloader-pdf": {
+    "hash": "0692d6455f5d16b8a4dc39117288fbc954407a979a31a259f5e6380b4bd580a2",
+    "summary": "专为 AI 数据准备设计的开源 PDF 解析器，可将 PDF 高效转换为适合模型训练与微调的结构化数据。",
+    "category": "开发工具",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "omlahore/RemoveMacAI": {
+    "hash": "d00667453b137105aa149bf044bba222e99ff98fcbbe9173320e1c06030a5fc0",
+    "summary": "用于在 Mac 上关闭 Apple Intelligence 并删除其本地模型文件的工具，提供原生界面和 CLI，所有更改均可撤销。",
+    "category": "命令行与系统",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "meshery/meshery": {
+    "hash": "fd9db2e56a9dc40dcd4c03615d11d08b74915d346bc59a88369c647cc387a65c",
+    "summary": "云原生管理器，用于设计、协作、测试以及管理 Kubernetes 集群和服务网格基础设施。",
+    "category": "数据与基础设施",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "yuliskov/SmartTube": {
+    "hash": "c6bd6f5ee8ff95bfd9a8c27e984beb9f9d7483b35f2e60d0fdce11cf552d83a9",
+    "summary": "专为 Android TV 打造的媒体浏览客户端，让你能按自定义规则观看流媒体内容。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "builtbybel/Bloatynosy": {
+    "hash": "3521c531470fc551cb9d8aab79722e566dc6ef70dfa4d99f4a94741dc2a75d2d",
+    "summary": "一款 Windows 系统精简与优化工具，用于清理预装应用和冗余组件。",
+    "category": "命令行与系统",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "onomondo/onomondo-uicc": {
+    "hash": "af84bdb565a4a55edada951767d9a5422e2991d5a2ac12f2ee8b0818f069c1be",
+    "summary": "SIM/UICC/USIM 协议的纯软件实现，用于相关通信与嵌入式系统开发。",
+    "category": "智能家居与硬件",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "yashoncode/meetube": {
+    "hash": "3b5bfc00143fdb1bf7d51e55f5ddc7e5644b177fb2600335b3975fda5f65d081",
+    "summary": "集成了 YouTube 与 YouTube Music 的现代客户端，支持无广告、后台播放与 4K 下载等特性。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "tesseract-ocr/tesseract": {
+    "hash": "162c15955e40d9cc2a04a458578b92f82936880bd9bbc22a5cc0da8ca534eeee",
+    "summary": "知名开源 OCR 光学字符识别引擎，能够从图像中精确识别多种语言文本。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "tokio-rs/tokio": {
+    "hash": "eb0f3a83563e21249c7a82ea05a166bb28d3cb6ede8722d9c6ed98fbfce43af9",
+    "summary": "Rust 异步应用运行时，提供事件驱动的非阻塞 I/O、网络、任务调度与定时器支持。",
+    "category": "后端与 API",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "ClassicOldSong/Apollo": {
+    "hash": "4952b375caf6e1e2bc91cec1e007a7710b3b60e96d188c2f1c87dc1fbff5363c",
+    "summary": "基于 Sunshine 的串流服务端分支，方便以客户端设备的自适应原生分辨率进行低延迟串流。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "simbasjungles/free-my-tv": {
+    "hash": "da2953b68084eef8a95a9fdc361d32dc3470b8790ff399c78c513311a0d5b92e",
+    "summary": "适用于 Google TV、LG webOS 和三星 Tizen 的快速且无广告的电视主屏幕启动器。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "apache/maka": {
+    "hash": "8e0d7e512ccd1e44fdf135d7d464e13b7943dd2a090973c345e69d771c0fe24d",
+    "summary": "Apache 旗下的高性能智能体工作区，能够完整记录智能体执行过程中的所有操作轨迹。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "Sonarr/Sonarr": {
+    "hash": "e46a149dbb7a0fc51d8d297fb2fb8e5b8d8a4b765a9770f05aeff4d51bf4c093",
+    "summary": "面向 Usenet 和 BitTorrent 用户的智能电视剧集 PVR 管理与自动化下载工具。",
+    "category": "自托管",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-22T14:51:39.682160+08:00"
   }
 }

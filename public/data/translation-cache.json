@@ -3710,9 +3710,9 @@
     "at": "2026-11-03T14:59:32.314123+08:00"
   },
   "heygen-com/hyperframes": {
-    "hash": "1a698a9f146cc71a1a18700eedcc469d0e9483290c0092ebb637090217e83e1d",
-    "summary": "开源 AI 视频编辑器：编辑您自己的视频片段，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。",
-    "at": "2026-11-23T15:53:36.482679+08:00"
+    "hash": "bcc8a8fc0c2f70d696eabaa3c717254c1a5c384380aed4e5dd3b8aab5b83f24f",
+    "summary": "开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用编辑你的素材，创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
   },
   "Graphify-Labs/graphify": {
     "hash": "c7ccf748895b558bba7d60192f39d5c96461fcdfb6674e3709eabe3264d47d40",
@@ -8355,9 +8355,9 @@
     "at": "2026-11-26T16:37:36.525215+08:00"
   },
   "RMvdesi/obsidian-prism": {
-    "hash": "9fd4f3c4c67641358e1075f74e5fd667ead84ec9f9f39ebf7a50cd4237844c6a",
-    "summary": "光学用户界面、阻尼弹簧编排、512K 浅水小瓶、像素吉祥物和双模式思维套件，适用于 Antigravity（GPL-3.0）",
-    "at": "2026-11-26T16:37:36.525215+08:00"
+    "hash": "13c640680f6a2e091d1c6919e07a8214b1536cd4889d290b66356462f6ffeb0f",
+    "summary": "模块化光学用户界面、Borealis 主题 DLC 图库、30 个点播频道、11 个区域设置、512K 小瓶和 Codex 工作流套件，适用于 Antigravity（GPL-3.0）",
+    "at": "2026-12-22T14:51:39.682160+08:00"
   },
   "avatarmanz/VIctory-7900XTX": {
     "hash": "4ec9144472f92fdc1a3ce71ede5324e3e42ac56fdc279e0e3f6ce0d418e6f52d",
@@ -8590,9 +8590,9 @@
     "at": "2026-11-30T16:44:06.342624+08:00"
   },
   "garvitsurana271/stambha": {
-    "hash": "f1d1933551923b52e81a9977694bc845e434963210c1900c771e41a9eb054c7f",
-    "summary": "在你的 PC 上运行 Apple 芯片版 macOS：台式机和笔记本电脑。NVIDIA 显卡，AMD 和英特尔实验性支持，通过以太网或 Wi-Fi 安装。Stambha 0.6.2 已发布：一次下载，适用于所有 GPU。",
-    "at": "2026-12-04T09:14:17.683387+08:00"
+    "hash": "a885eadcd886b3fd4e2d5f46ac4a993dd4ebe627d628745a01c48eefdf298270",
+    "summary": "在你的 PC 上运行 Apple 芯片版 macOS：台式机和笔记本电脑。NVIDIA 和 AMD Radeon 显卡、英特尔内置显卡（实验性）、macOS 自带的 Wi-Fi 菜单、蓝牙和声音。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
   },
   "ktorio/ktor": {
     "hash": "85064b863331f50d753757108d1354a21a61cb5aea8801b1109973248259ed36",
@@ -8935,9 +8935,9 @@
     "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "mxhm11cr/WSM": {
-    "hash": "30f03c1d1c9aeee69c9047861db8b53eb53988d3fd5c465d1eb312c6884ff2e6",
-    "summary": "在 Windows 上以独立窗口运行 Mac 应用，并支持 Xcode、iOS 模拟器和桌面集成。对 macOS 27 的支持尚处于试验阶段。仅从官方代码仓库下载：https://github.com/mxhm11cr/WSM/releases",
-    "at": "2026-12-16T03:40:06.334423+08:00"
+    "hash": "7be6ae257cd20e9be806ed14b85ff6c9555e58c45bc0b9f080112b6ba2b9557d",
+    "summary": "在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于试验阶段。仅从官方代码仓库下载：https://github.com/mxhm11cr/WSM/releases",
+    "at": "2026-12-22T14:51:39.682160+08:00"
   },
   "google/anneal": {
     "hash": "3529f8edd9a807c077336acca278c3426d4df4d6ec99a4667f1cdce59cf31079",
@@ -9075,9 +9075,9 @@
     "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "LewisOrton/tailremote": {
-    "hash": "470970248bb70d97e0af1296c6426540d73038de2395ca5a9f5c1a1c29898843",
-    "summary": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Omarchy），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。",
-    "at": "2026-12-16T03:40:06.334423+08:00"
+    "hash": "51a117f71f4fcab73fa5ebf73259efbe59c393bd42bdfefea6279e7ef7281abd",
+    "summary": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Linux），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
   },
   "walidboulanouar/freefall": {
     "hash": "0970d2af95190d59881521df959967d28d5c1d9f400813ca621125fe93d3ab62",
@@ -9425,9 +9425,9 @@
     "at": "2026-12-17T14:09:12.192527+08:00"
   },
   "yungSNAT/reformed-agent": {
-    "hash": "f1a28a374c2a329010857700e95509af7adbc8c60497bc73c75f8570dc73432a",
-    "summary": "Hermes Agent 的最佳 Rust 移植版本，无需 Python 或 Node.js 即可运行。零遥测。",
-    "at": "2026-12-17T14:09:12.192527+08:00"
+    "hash": "54ad5fe8ee6372aa735789ba02e1fdedfba4d26ecdd308511275f63690221aa4",
+    "summary": "Reformed Agent：Hermes Agent 的 Rust 移植版，无需 Python 或 Node.js 即可运行。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
   },
   "redditapis/reddit-rss": {
     "hash": "81c18f7494ed9a845c6e80ee2bbed80405ca1f1d8410a2fcaad4ebccce0d7070",
@@ -9543,5 +9543,200 @@
     "hash": "f7104ba675a6156d6c6b9a3582821f34ed0fce1cb8c66d92bfe680322316a7dd",
     "summary": "Topaz Video Enhance Ai 4；适用于 Windows 桌面的 AI 视频升频和修复；源感知型 4K 和 8K 尺寸调整、去隔行、降噪和锐化处理。后期制作和档案修复团队。",
     "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "xororz/local-dream": {
+    "hash": "e4a2c41cb7b312e400566d318f8bbb5c03cc95e7140b8fbd89d57edf139d91a6",
+    "summary": "在搭载骁龙 NPU 加速的安卓设备上运行 Stable Diffusion。还支持 CPU/GPU 推理。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "hash": "f8708b27a0769488f0106c4f6a7febe62a5f365e76ec3b4aa0cd402a4bdb53fa",
+    "summary": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）上的原生 macOS 27.3，具有 iPadOS 级别的触摸用户体验、启动图像和双系统启动指南",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "Bndrwe/bob": {
+    "hash": "5a5707e38669ea81b5de1e7d80b5210a627ee3bef279223e61750096f825cd44",
+    "summary": "面向 AI 智能体的 3D 建模、光照和路径追踪。在 31 个基准部件上，平均速度比 Blender 快 194 倍。一个 1.11 MB 的文件，无依赖项。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "stencil-hq/tern": {
+    "hash": "b00caab1744576f5a2aa605edc963b400d9aa367a1dc50e29ec5ca339e31aea5",
+    "summary": "⌥ 已连接工作区的终端。由 Stencil Labs 构建。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+    "hash": "54e9862338b0e6742d290b6d6cb0c075e2608bf7b004e64ff5cc094a1845ec67",
+    "summary": "动漫 AI 图片和视频生成器：创建动漫角色，与他们聊天，并在浏览器中直接获得动漫风格的图片。这不是流媒体网站。18+。快来试试：https://dchai.in/g/github.com/ss",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "Rover1218/PixelPerch": {
+    "hash": "da43a4d52d2c966fa57fd8bcd2ee471ab7723361d29f68210bf74fb42c08f0d0",
+    "summary": "适用于 Windows 11 和 Windows 10（x64 和 ARM64）的动态岛和玻璃坞（任务栏替代品）：音乐、日历、文件架、剪贴板等。一个用 Rust 编写的小文件。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "kesnsandi/Uncensored-AI-Image-Video-Generator": {
+    "hash": "8e82764b3fd3fa7c7a440948c0ce1d16ab7b35af28f7180cfb01cdfb1cac9c81",
+    "summary": "面向成年人（18 岁以上）的无审查 AI 图像和视频生成器。设计一个写实或动漫角色，然后在聊天中直接获取他们的照片和短视频。无需 GPU，无需设置。免费开始：https://dchai.in/g/github.com/sn",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
+    "hash": "1692c6be184a56a0605c208576fb38a87046504b17e45360db76e244accbeb73",
+    "summary": "AI 女友照片和视频生成器：打造你专属的 AI 女友或男友，与他们聊天，并索取定制照片和短视频。写实或动漫风格，无审查，仅限 18 岁以上人士。免费开始：https://dchai.in/g/github.com/sn",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "Sudhendra/pretrain-index": {
+    "hash": "2449bfe0f56bb9043b3e689d6cf1481a8b9d54be58ae426683e6d25611c908af",
+    "summary": "Markdown-first 预训练知识库和精简图：354 个规范、1,450 条边、24 个前沿实验室集群、1,104 个实时验证来源、REST/Scalar API 和 MCP",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "chen9965/shift": {
+    "hash": "882188819142bbfd1b54a17b4860a366b150c37bb8031d70e8243291bfc426a7",
+    "summary": "开源编程智能体工具。并行运行相互竞争的补丁，独立设计测试，并在 Git 工作区中比较差异。CLI、MCP 服务器、网页和桌面。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "erlansandi76/AI-Futa-Manhwa-Generator": {
+    "hash": "2fa3dfb2dd6d9d33e23103d2d8841fb53f5b299ee92e0f41113201351e93f356",
+    "summary": "无审查 AI 双性与漫画角色生成器：以动漫或网络漫画风格呈现的跨性别和双性成人角色，提供聊天、图片和短视频。仅限 18 岁以上。快来试试：https://dchai.in/g/github.com/tn",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "arkanapatrick/AI-Waifu-Generator": {
+    "hash": "33d95004a3933ed83a228e400c48ea3ee9e706c33aa71b089ddeae7a535ded86",
+    "summary": "AI 老婆生成器：创造一个会聊天、记得你并发送图片的动漫女友（或老公）。这不是流媒体网站或 API，无需编写代码。18+。免费开始：https://dchai.in/g/github.com/ss",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "RitOnchain/opentick": {
+    "hash": "49f9398afc54216325a755b35b05ce12fe43c882e3a427682a9139f587a531a2",
+    "summary": "开源的 TradingView 替代品，采用单个原生二进制文件，使用 Anthropic 的 Rattle 编写。130 KB UI，约 8 MB RAM，0 个依赖项。无需注册，无需 API 密钥。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "mirabase/mirabase": {
+    "hash": "b4ab699a739b3db2446b3e488815fe7868abb09cc269db9719e65c86d811c24c",
+    "summary": "面向 AI 智能体和团队的开源上下文系统。具备记忆等功能的 Agentic Dropbox：人员和智能体共享版本化文件和知识，每个智能体都能获得与其任务相关的引用上下文。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "LEXUGE/robotic": {
+    "hash": "de6cdf9f8cf497c8e4ded692e32dc237ebb09db248cd64c46e6875990c294eb5",
+    "summary": "拦截已知的 Anthropic 来源网络",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "aisite209-dev/ai-model": {
+    "hash": "2dabcfe86ed9d2821e3496b5c0443f4d6a9edf2b63d7dca5314b9074d5f8699b",
+    "summary": "最佳免费 AI 图像和逼真视频生成。https://huggingface.co/adult-ai-generators。https://undressher.ai/",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "mannietech15/system-design-mastery": {
+    "hash": "36f55e8d14d3c9269d664a451b8086585cc4f31fc58ecf6afaa1addf4501d4b0",
+    "summary": "通过运行系统而不是死记硬背图表，在系统设计面试中脱颖而出。35 个概念（从限流器到 Raft 再到容量估算），每个概念约 150 行经过测试的、零依赖的 Python 代码，外加 5 个端到端设计、11 次模拟面试、一个 4 周的学习计划和 280 张 Anki 闪卡。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "bharinosha/stock-research": {
+    "hash": "e2b1540774138cc1590eb65abae948cb007591371a330d7932540ebbe1b43288",
+    "summary": "股票研究——用于股票分析、期权研究和金融研究的开源 AI 智能体技能。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "Wijaya-stanislav/tunecore-desktop": {
+    "hash": "78572aae688c25892e5c8190e9e19b6a64a606eb5b65ced987d17cbe9322c540",
+    "summary": "Tunecore Desktop 是一款音乐分发客户端，用于通过 Windows 将曲目发布到流媒体商店。支持作品发布、商店交付安排以及版税和销售报告。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "binkljinokef/rea": {
+    "hash": "1aa00a9d070e2e1267f770954936abaefff4af7484369dcfa3ed97cd63efcc4a",
+    "summary": "rea：反向工程任何内容——从应用行为到原生二进制文件，支持 claude-code/dsh/mcp/cli 集成、Android/Linux/Windows/macOS，并提供一键式反向报告。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "bharinosha/t3code": {
+    "hash": "55cda4b3c71162a436286a7bbd64f2ca7925194a0a828973a77f89a1e9b0a051",
+    "summary": "t3code：通过手机或任何电脑控制 Claude Code/Codex——云终端 + 扫描配对，30 秒内接管正在运行的会话。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "khang99kl/orca": {
+    "hash": "30860e051d856e2bd1832ed96ca49cf2b1ad9a768ed335f2bd1840549f7bfb59",
+    "summary": "orca：使用你自己的订阅运行一组机器人——Claude Code、Codex、Grok 和 Agy；Agent-IDE 并行会话和终端，移动端机器人组视图。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "Teresav74/lumberyard": {
+    "hash": "2170cc2f25a59093b45a09d37b1a6ced9b6f71a4c5d402554b7b103ba65e3c9c",
+    "summary": "对于开发 3D 游戏的开发者来说，Lumberyard 是一个 Windows 引擎，提供用于世界构建、脚本编写和资源管线的全套工具。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "alexistb2904/DashHub": {
+    "hash": "94c95fa7b8b1facb4717caa5092dbc1ef776f4184aadf3eabb9c76be88fd5fca",
+    "summary": "将旧的安卓或 iOS 手机、平板电脑、Nest Hub 或 Chromecast 电视变成免费的 Stream Deck 替代品和电脑触摸式仪表板。Home Assistant、Spotify、Discord、Twitch 和 YouTube，以及一键批准 Claude Code、Codex 和 Copilot。投屏、使用安卓应用或任何浏览器，使用 Docker 自托管。开源，无需账号。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "nekt0/free-trading-apis": {
+    "hash": "9ec6d415f8b91c102e5e99756e9ad9201bd7079bd65403190320b6006aa6712e",
+    "summary": "OpenTape——来自 12 家提供商的 42 个免费交易 API 端点。跟踪 20 个加密货币市场的预测，对六种现货策略进行回测（风险可调），并使用 MCP 导出机器人提示。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "k7airos/PastePlus": {
+    "hash": "5d6d066725e8f2c1b57c4d9e2d7a9a329e6c05ad0a776e26619589e0a700b52c",
+    "summary": "适用于 macOS (Swift 6) 和 Windows (C# / WinUI 3 AOT) 的原生剪贴板历史记录、屏幕截图和滚动截屏、自动缩放屏幕录制、屏幕置顶、拼贴和本地待办事项 / 二维码工作台",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "GreyBuildStone693/kile": {
+    "hash": "da710562c096d75674b3578b7f452eda2e151ddc01fc5d275943728c8ea33ae9",
+    "summary": "Kile 是一款适用于 Windows 上 KDE 的 LaTeX 编辑器。包括语法高亮、集成式 PDF 预览和项目管理。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "maravillalabs/mazat": {
+    "hash": "01b33fe51057b845833402d2e4931401ed27d30a232de190dbee4b5adb69ec41",
+    "summary": "用于游戏的动漫风格 3D 角色编辑器。在浏览器、桌面端或使用 AI 智能体编辑 VRM 1.0 头像。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "noclipepe/poseidons-kiss": {
+    "hash": "1c8c5b90bad3cd92ad9294374432b359062575ec9bf04828ae6c8e29d843b00b",
+    "summary": "一项关于马桶飞溅的数值研究。54 个马桶，40 种卫生纸布局，2568 次模拟落水，一个茄子。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "nikazaridze2015-commits/Streprogen": {
+    "hash": "34d5ed3c33d5fe5c3706766a856d02177fbec47bdef64b8f24fd4efbbfba83c2",
+    "summary": "Python 力量训练计划生成器",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "CherryHQ/cherry-studio": {
+    "hash": "4144c87fdfa959dc684b30c5551552adb913c0f77b1a49e597f335bc379eed38",
+    "summary": "你的 AI 工作空间，用于模型、智能体和提高工作效率。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "0xShug0/audio.cpp": {
+    "hash": "fda2d1ec2b34fc09d45a4e565470161a09e803f930b5ee448f86cd8e650ace91",
+    "summary": "一款由 ggml 提供支持的一体化纯 C++ 音频模型推理引擎。支持 TTS、STT、VAD、语音转换、音乐生成等功能，性能高度优化。无需 Python 依赖项。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "comet-ml/opik": {
+    "hash": "cbcaa652518a9722e16e3ae2a626b63209097548a7b4a90361da2c51bd0e818c",
+    "summary": "通过全面的跟踪、自动化评估和生产就绪型仪表板，调试、评估和监控你的 LLM 应用、RAG 系统和智能体工作流。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "Beingpax/VoiceInk": {
+    "hash": "6a4077acf918a664874e6696ba56e3aa5c12a70114b125071813365d0c6671a8",
+    "summary": "Superwhisper 和 Wispr Flow 的最佳开源替代品。适用于 macOS 的语音转文本应用，无需订阅",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "doorlessai/explainer-video": {
+    "hash": "fbe21b75e33180b2011be98a2582e4945093ffdace6a68826d502d2880ca059c",
+    "summary": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）——AI 视频成本为 $0。适用于 Claude Code、Codex、Antigravity 和 Cursor 的技能。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "komako-workshop/stringers": {
+    "hash": "5f0a8ee8b17fa74aa5cb14bf28423313e6db3b826fe733acfd191df066920cfd",
+    "summary": "面向 AI 智能体的开源独立移动应用栈：300 多种 iOS UI 样式、100 种 60fps SwiftUI/Expo 动画、160 个付费墙、1,000 个 ASO 应用商店页面、814 个视频广告、预检 CLI 和 52 万个应用的 MCP。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "Gentleman-Programming/gentle-shell-gpui": {
+    "hash": "d5a867e4fadc7048cac4f4550ce8a5eb27d9ca7e2b2bdafc6bb48b7ebe94339c",
+    "summary": "Gentle Shell 桌面应用：一个面向 AI 编程智能体的原生 Rust + GPUI 工作空间，具备平铺窗格、终端、Git、生成式 UI 和应用内浏览器。支持 macOS、Windows 和 Linux。由 Gentle AI 和有机驱动开发（ODD）提供支持。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "tensorpass/aiconnect": {
+    "hash": "a77bf9e340a35be48da94b9423cae2801367b6caa48c9eb35c9ac5dafcfa1e76",
+    "summary": "AI Connect 是 TensorPass 的开源 SDK，可运行网站的 AI 聊天功能、提供答案的搜索栏，或在每位访客自己的 ChatGPT、Claude、Gemini 或 OpenRouter 账户上运行 AI 模式。访客通过 AI Wallet 扩展程序或适用于 iOS 和 Android 的 TensorPass 应用进行连接。它可与 React、Web Components、MCP 以及 OpenAI、Anthropic 和 Vercel AI SDK 配合使用。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "qq1060656096/drugox": {
+    "hash": "fb2311016210cc3833b31e026def768eb17b9938a7a868a0991a39b8e20466e9",
+    "summary": "用于模块化 Go 后端服务的框架和脚手架工具：在生成项目时选择数据库、缓存、队列和多租户数据库。",
+    "at": "2026-12-22T14:51:39.682160+08:00"
   }
 }
