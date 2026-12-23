@@ -9738,5 +9738,35 @@
     "hash": "fb2311016210cc3833b31e026def768eb17b9938a7a868a0991a39b8e20466e9",
     "summary": "用于模块化 Go 后端服务的框架和脚手架工具：在生成项目时选择数据库、缓存、队列和多租户数据库。",
     "at": "2026-12-22T14:51:39.682160+08:00"
+  },
+  "AOMediaCodec/SVT-AV2": {
+    "hash": "df56e4c3aa627ed43ea5abffce52c1923e06f4f544871ca7883c8ad9409cab6b",
+    "summary": "SVT-AV2 是一款开源软件编码器，用于开放媒体联盟 (AOMedia) 的视频编码格式 AV2。它由编码器库和命令行应用组成，两者均名为 svtav2。",
+    "at": "2026-12-23T14:17:19.991470+08:00"
+  },
+  "NVIDIA/cutlass": {
+    "hash": "68826f65e98e7cbb16d7d43b1a3af0c3b141585c673d58e7c59c170238fd8197",
+    "summary": "用于高性能线性代数的 CUDA 模板和 Python DSL",
+    "at": "2026-12-23T14:17:19.991470+08:00"
+  },
+  "winsw/winsw": {
+    "hash": "b2b34cc4fd7d83893e800c296ad0ecf66b110afdf9481559b343d34109c6addf",
+    "summary": "一款包装器可执行文件，可将任何可执行文件作为 Windows 服务运行，采用宽松许可。",
+    "at": "2026-12-23T14:17:19.991470+08:00"
+  },
+  "guardianproject/orbot-android": {
+    "hash": "e0b3f031e816ce075348b4cf608d140b9f8d12b01325bae355327dd15f3c99f4",
+    "summary": "Orbot：Android 版 Tor 的 Github 主页（Gitlab 上也有！）",
+    "at": "2026-12-23T14:17:19.991470+08:00"
+  },
+  "nissl-lab/npoi": {
+    "hash": "c6a2b1ebec26a67565a5abacc9abe6f36fef781f4c16bbb97f47a598ec7047ee",
+    "summary": "一个无需安装 Microsoft Office 即可读取 / 写入 Office 格式的 .NET 库。无需 COM+，无需互操作。",
+    "at": "2026-12-23T14:17:19.991470+08:00"
+  },
+  "twigphp/Twig": {
+    "hash": "5a62d33bd4048b6cb2b5340a5c4418cbe251de2354916440cb1148b3e4604ad3",
+    "summary": "Twig，适用于 PHP 的灵活、快速且安全的模板语言",
+    "at": "2026-12-23T14:17:19.991470+08:00"
   }
 }
