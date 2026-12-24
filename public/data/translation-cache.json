@@ -9620,9 +9620,9 @@
     "at": "2026-12-22T14:51:39.682160+08:00"
   },
   "aisite209-dev/ai-model": {
-    "hash": "2dabcfe86ed9d2821e3496b5c0443f4d6a9edf2b63d7dca5314b9074d5f8699b",
-    "summary": "最佳免费 AI 图像和逼真视频生成。https://huggingface.co/adult-ai-generators。https://undressher.ai/",
-    "at": "2026-12-22T14:51:39.682160+08:00"
+    "hash": "e16077c0966bafe7026216013aa6101c729e25777ba891066e2b055a523bb84a",
+    "summary": "最佳免费 AI 图像和逼真视频生成工具。https://mongoengine.org/ai-porn-generator/。https://undressher.ai/",
+    "at": "2026-12-24T14:24:55.777351+08:00"
   },
   "mannietech15/system-design-mastery": {
     "hash": "36f55e8d14d3c9269d664a451b8086585cc4f31fc58ecf6afaa1addf4501d4b0",
@@ -9768,5 +9768,15 @@
     "hash": "5a62d33bd4048b6cb2b5340a5c4418cbe251de2354916440cb1148b3e4604ad3",
     "summary": "Twig，适用于 PHP 的灵活、快速且安全的模板语言",
     "at": "2026-12-23T14:17:19.991470+08:00"
+  },
+  "PycKamil/skyfall": {
+    "hash": "7372e1f3fd345b6212b128925770e58e174717b2d604c51c8d27978d5100fb87",
+    "summary": "一款由 Gemma 和 Apple Core AI 提供支持的本地优先 macOS 电脑使用智能体。它能够理解你的屏幕内容，并提出操作建议，而无需将数据发送到云端。",
+    "at": "2026-12-24T14:24:55.777351+08:00"
+  },
+  "Taichu-AI/ZDTaichu5.1-4B": {
+    "hash": "979e61ae0065774d2204284bef2f8dd6db290b6d240e9b0d91708afb83793eb2",
+    "summary": "ZDTaichu5.1-4B：一种用于理解物理世界和长期具身行动的多模态基础模型",
+    "at": "2026-12-24T14:24:55.777351+08:00"
   }
 }
