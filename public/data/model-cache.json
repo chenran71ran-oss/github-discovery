@@ -10673,5 +10673,75 @@
     "category": "自托管",
     "model": "gemini-flash-lite-latest",
     "at": "2026-12-24T14:24:55.777351+08:00"
+  },
+  "2dust/v2rayNG": {
+    "hash": "dd137cf7300c0799292e4ccdef549259ef742ee4b6c5ee9964a197d063d06bd2",
+    "summary": "适用于 Android 的 V2Ray 客户端，支持 Xray 核心和 v2fly 核心网络代理。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "opengeos/RustGIS": {
+    "hash": "caaa4e33fdabf289b3eb570d2bb4ba23895977107e7197d8b64190a63e652b24",
+    "summary": "纯 Rust 编写的快速、开源且免费的地理信息系统（GIS）工具。",
+    "category": "科研与论文",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "onlook-dev/onlook": {
+    "hash": "5bdc6f269d4f7a5b508879e1342c518c8c0664ed172917f3d5cbc972675d794d",
+    "summary": "面向设计师和开发者的开源 AI 设计工具，可直接可视化构建、调整样式并用 AI 编辑真实代码。",
+    "category": "前端与界面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "utmapp/UTM": {
+    "hash": "30418ba934d3f7fdcf0a26be6c7e36986a1099723a2ddfead2bf85a5f700a5e8",
+    "summary": "运行在 iOS 和 macOS 平台上的开源虚拟机软件，支持运行多种操作系统。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "prototux/AARE": {
+    "hash": "418bc5033a3e144c6962c929bdb9427407596d458737ce7dbb013ac35eae9db9",
+    "summary": "Android Auto 手机端协议的开源重新实现项目。",
+    "category": "出行与生活",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "LawnchairLauncher/lawnchair": {
+    "hash": "cc29d1eef3a803ed2a219bcde7590b892adac8bbc94aed76adae3d5875241673",
+    "summary": "一款高度可定制、追求原生 Pixel 桌面体验的 Android 开源启动器。",
+    "category": "移动与桌面",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "strelov1/freehire": {
+    "hash": "8936418fbf04bfcff72f202bc6fa160797a319f717dd8c19cceb6abfd41e4e47",
+    "summary": "聚合公司招聘官网的开源技术求职搜索引擎，包含爬虫、API、MCP 服务和浏览器插件。",
+    "category": "效率与办公",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "34736384/genshin-fps-unlock": {
+    "hash": "9003eab682f3f3e37d8905811b2fb19939ec1a6ebc0b42887b690788e598c2c6",
+    "summary": "用于解除《原神》PC 版 60 FPS 帧率上限的轻量工具。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "wanshuiyin/Auto-claude-code-research-in-sleep": {
+    "hash": "43c95abc8f1b21456babdab631f01e2c7e6be9ec9c8ae39c572c577f0405fc73",
+    "summary": "轻量级纯 Markdown 自动化机器学习科研框架，支持跨模型审查、创意发掘和实验自动化。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "sgl-project/sglang-omni": {
+    "hash": "ee0d50920d528f181501e0568ea2984a5a8d79595022ae4e7df36cc3086975fb",
+    "summary": "面向交互式超级智能系统的高性能全模态推理服务运行时。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-latest",
+    "at": "2026-12-25T14:29:48.601459+08:00"
   }
 }
