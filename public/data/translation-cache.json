@@ -1935,9 +1935,9 @@
     "at": "2026-11-01T14:25:35.010873+08:00"
   },
   "0x0funky/agent-sprite-forge": {
-    "hash": "6cbb37f1bbb5322a389a706a6b623ff1aa2d1c26ea855dfd0b2457e6cf3e76a5",
-    "summary": "用于从提示生成2D精灵表和地图、透明PNG帧和动画GIF的代理技能。",
-    "at": "2026-11-01T14:25:35.010873+08:00"
+    "hash": "84f7476c5e56ef3ace5eeaa8471612d52718b8062fd9ec136487768aacdc958f",
+    "summary": "将请求转化为 2D 游戏美术的 Agent 技能：角色、动作、地图，现在还有你可以在浏览器中游玩的完整游戏。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
   },
   "microsoft/BitNet": {
     "hash": "4acc41713d152c06028512e25d721a3f22c3e6c641bc352ae79e1cdc8fac2231",
@@ -2550,9 +2550,9 @@
     "at": "2026-11-02T15:58:39.387747+08:00"
   },
   "l0ng-ai/openidea": {
-    "hash": "e8079041058eec4ff21063ec16e1e77705fa330ed6b493555d6611b0821f13ae",
-    "summary": "您知道的IDE是在Rust中重建的。IntelliJ IDEA风格的键盘映射、工具窗口和搜索-在快速本机应用程序中的任何地方： 60多种语言的编辑器、代码洞察、调试器、Git、终端、数据库和HTTP客户端。",
-    "at": "2026-11-02T15:58:39.387747+08:00"
+    "hash": "f8016a0f15a9095584e104f28773f3a3f2309a6be218187540d544cf9c15adaf",
+    "summary": "开源 IDE，带有用于并行运行编程智能体的工作区。适用于 60 多种语言的代码智能、调试器、Git、数据库和 HTTP 客户端。使用 Rust 构建，适用于 macOS、Windows 和 Linux。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
   },
   "Leonxlnx/earshot": {
     "hash": "7f26a316a8b8433551d2644b93cf385d8592269b3817f011a65963b18b7693ac",
@@ -2715,9 +2715,9 @@
     "at": "2026-11-02T15:58:39.387747+08:00"
   },
   "Yigder/Prism": {
-    "hash": "2ca77856c7cdf2af64408f4766f6f7e8ac5949c6457aeb6649c7a7b3fa662b8a",
-    "summary": "适用于Android的免费开源YouTube音乐客户端：逐字歌词、设备上混音、卡拉OK、DJ模式、Replay和Android Auto。无广告，无追踪。",
-    "at": "2026-11-02T15:58:39.387747+08:00"
+    "hash": "82b3dde635c2b0c62c100d223307df791f1ea2e371a661d248ba8621a1e598b0",
+    "summary": "Prism Music 是一款面向 Android 的免费开源 YouTube Music 客户端：逐字歌词、设备内混音、卡拉 OK、DJ 模式、Replay 和 Android Auto。无广告，无跟踪。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
   },
   "iamumeransari/claude-show-your-work": {
     "hash": "6a86e0ba34c2535f414c10572442a5d0c1483a23c28d8b650b7c3e740e2f2946",
@@ -3005,9 +3005,9 @@
     "at": "2026-11-02T15:58:39.387747+08:00"
   },
   "kajisho5/ffmpeg-skill": {
-    "hash": "3ce765b8b5e8c543a41eac0b4dcad3234cfd522f4ba1cca19ac4bfface72386e",
-    "summary": "编码代理的本地视频编辑器： 42个FFmpeg工具，具有机器可读的合同和MCP服务器，适用于Claude Code、Cursor和Codex。剪切、字幕、重构、响度、平台导出。无云，无API密钥。",
-    "at": "2026-11-02T15:58:39.387747+08:00"
+    "hash": "9a0d0d93e7741e0fe7527a7c53b38cdc4947c37e83086d2ae2de9497e21c1f04",
+    "summary": "面向 AI 智能体的视频编辑：说出需要更改的内容，一次调用即可在你的计算机上使用 FFmpeg 完成操作并检查文件。字幕、竖屏、去除停顿、音量。适用于 Claude Code、Cursor 和 Codex。无需云，无需 API 密钥。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
   },
   "feitangyuan/onetake": {
     "hash": "1fd91cf1e1c0c500cd6c27e2b579c8fb3a250020866595460c66a35c397595ff",
@@ -4290,9 +4290,9 @@
     "at": "2026-11-06T15:00:22.164862+08:00"
   },
   "Anil-matcha/Open-Generative-AI": {
-    "hash": "595c2ab45950543f1c99531808e14846a8cf83b2837ea4d0e189e747443315ac",
-    "summary": "无审查 AI 图片和视频生成器 — 免费的 AI 图片和视频生成工作室，提供 800 多个模型（Flux、Midjourney、Kling、Sora、Veo）。无内容过滤器。自托管，采用 MIT 许可证。",
-    "at": "2026-11-24T18:06:32.564036+08:00"
+    "hash": "ed6ef210a6c0c55e08cf04b6e6735c591b3a686a9f663c6b2daa1c569910678d",
+    "summary": "Uncensored AI Image & Video Generator——免费的 AI 图像和视频生成工作室，提供 1000 多种模型（Flux、Midjourney、Kling、Sora、Veo）。无内容过滤器。自托管，采用 MIT 许可证。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
   },
   "CarterPerez-dev/Cybersecurity-Projects": {
     "hash": "940fbfdb1ee4f1d66caf6844e6fe57c5277df61e6381b9448927503066b9f162",
@@ -9978,5 +9978,60 @@
     "hash": "050c35651bf5d560bd81909789376efe9559243cb1f9100370448d51f227e394",
     "summary": "使用知名书籍中的方法解决业务、设计和代码问题。67 项智能体技能，其中 14 项为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 和其他 AI 智能体。",
     "at": "2026-12-25T14:29:48.601459+08:00"
+  },
+  "google/or-tools": {
+    "hash": "79d626c1b2c0d9f02ed2064e7024fe89e80a418498a421367ec3b50c0fc4c2cd",
+    "summary": "Google 的运筹学工具：",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "sergebulaev/linkedin-skills": {
+    "hash": "3f91201faa49fe21b109589feb87fee0531c62884666a3c4a42fe1e17aeeaccf",
+    "summary": "适用于 LinkedIn 的 Claude 技能。12 项 Claude Code 和 Codex 技能，可撰写像人写的 LinkedIn 文章、撰写引人注目的评论、分析你的动态，并制定发布节奏，所有这些都可以在你的终端上完成。内容工程由 Creative Content Crafts 提供。麻省理工学院。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "opendatalab/MinerU": {
+    "hash": "f4a55246a17d64a6c75c58c0cf5df0df15bb3db0fee7d6f4ced1cf66433f5d72",
+    "summary": "将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，供你的 Agentic 工作流使用。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "agegr/pi-web": {
+    "hash": "84b590cbbd4f30bfbd881b2a8b0830a45cee055b8651694c44adc67270ec3ff2",
+    "summary": "Pi 编程智能体的 Web UI",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "microsoft/graphrag": {
+    "hash": "59cbc263a6089cf8a2db4fa3a89b3915971daa92016be873f3e0936612d69ef1",
+    "summary": "基于图的模块化检索增强生成（RAG）系统",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "alphaXiv/OpenResearch": {
+    "hash": "7bf7d2f778ee214d4afc730a5f89d0511349101a67dfb2e8531e29fd96a6f254",
+    "summary": "将你的编程智能体转变为研究智能体",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "mzzvxm/LARecomp": {
+    "hash": "4320014bc5c753fc6fe3777dd60b94f5fa16519db92a5e4ac321fa227f06733a",
+    "summary": "基于 ReXGlue SDK 的 Windows、MacOS 和 Linux (x86-64) 静态重编译项目。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "MyLuxy/overdrive": {
+    "hash": "e5e03b8ac43dce2f7a977202eb19747db042083930b48894f09cb2fafcb593fd",
+    "summary": "Overdrive，一家拥有 3000 多款游戏的 PS5 自制游戏商店。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "mib2h/mib2h-cluster-map": {
+    "hash": "b8ec0e666426fbe59493d5d83a1e6565ff4a88c6779c010b848304c72fcaecc1",
+    "summary": "你的手机地图显示在配备哈曼 MIB2/MIB2.5 的大众集团汽车的数字仪表盘上：免费！Android Auto 和 Car Play（测试版）地图，或转弯箭头、SD 卡安装程序。我们尽可能多地借鉴其他项目的改进和想法，以建立对最广泛车型范围的支持。鸣谢名单如下。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "thetahealth/Health-Agent-Environment": {
+    "hash": "5b1f4d3c19ecb04ee3f34f1ba415cec1c00e91003723f5d3cf77272026a43581",
+    "summary": "真实病情已知的合成患者、面向卫生保健人员的 300 个问题，以及一个包含每条陈述来源的开放式临床图谱",
+    "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "MiladJoodi/Endpoints.ir": {
+    "hash": "bc1dcc83f4203383cec99c777f0209a8242a9d4f59fcd960e40041e1f9e8ec58",
+    "summary": "Endpoints，一款本地优先的 HTTP API 客户端。构建请求、组织集合、运行测试和生成代码。你的数据将保留在浏览器中。",
+    "at": "2026-12-27T14:02:51.035699+08:00"
   }
 }
