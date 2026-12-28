@@ -10033,5 +10033,70 @@
     "hash": "bc1dcc83f4203383cec99c777f0209a8242a9d4f59fcd960e40041e1f9e8ec58",
     "summary": "Endpoints，一款本地优先的 HTTP API 客户端。构建请求、组织集合、运行测试和生成代码。你的数据将保留在浏览器中。",
     "at": "2026-12-27T14:02:51.035699+08:00"
+  },
+  "yushui2022/Moltskin-Browser": {
+    "hash": "1382a597a22c75ce58cccdd8e4ed5ad8f0fdf2308a3d90b679802fcfc3e8cdee",
+    "summary": "基于已修补的 Chromium 构建的开源反检测指纹浏览器——为 AI 代理（Claude、GPT/Codex、Antigravity 和 MCP）提供隔离的配置文件、代理和本地运行时。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "lusor-ai/lusor": {
+    "hash": "98b1b71ec14bad3887a3eba75ad6d1a76bbd487e26187566ef8ea95fe4cc7393",
+    "summary": "让客服代表使用移动设备。在云端大规模部署真实的 iPhone 和安卓设备。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "NVIDIA/warp": {
+    "hash": "58fc54ca23a7d4f2780b55ed7d55d9eee6bccdbd5b30cc07219eb86591e5a63b",
+    "summary": "一个用于 GPU 加速模拟、机器人技术和机器学习的 Python 框架。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "cheaper-inference/OmniRoute": {
+    "hash": "d2712bb5a25b5444747601eefd782159ee517fe55078832cf679b2b8637f4469",
+    "summary": "每月约 118 亿个免费代币。541 家提供商，其中 78 家提供免费访问。311 个免费模型。一个与 OpenAI 兼容的端点。智能路由、配额感知备用方案、缓存、令牌压缩、加密密钥。免费且开源（MIT）。可与 Claude Code、Codex、Cursor、Cline 和 Copilot 配合使用。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "huggingface/funes": {
+    "hash": "da8a494feef5449b6b5f5821f8f879a51a3c49a9e5b6bbf6edabf9e10fdb917d",
+    "summary": "对你过去的客服代表会话进行持久、可搜索的记录。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "armanlife/arman-vpn-client": {
+    "hash": "8e83ac4525335574e159b4c20d4fa6bccc60ce8c496aece4503d380b60f9a13e",
+    "summary": "适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与你的 Mozilla 账户配合使用。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "yuan278501381/Tools3000": {
+    "hash": "92776ad0d9880ae520054a63cfeb1e04a7a0d0584d462fcdd20a4de04de554d8",
+    "summary": "纯原生 C++20/Rust 一体化 Windows 套件（GPUI/Slint，0 Electron/WebView2）：即时 NTFS 和全文搜索（+ MCP）、剪贴板、50 种语言的离线 OCR 和翻译、截图 / 置顶 /Studio、QuickLook、待办事项、工作流 /Lua、SnapZones 和 <2 MB 的查看器。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "microsoft/agent-lightning": {
+    "hash": "8e7981eeaaa52d2d4fe0abd69a7d0496043f6b864080c4bd8d76a90c9f705642",
+    "summary": "点亮 AI 智能体的终极训练师。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "DerpcatMusic/KONTRA": {
+    "hash": "e29ed1ad1d0b5a150360a87130699bf3d7e3fa0f773fef90934f69d5c0e4bd7a",
+    "summary": "免费的开源采样器，可播放 Kontakt 和 UVI/Falcon 音色库。适用于 Windows、macOS 和 Linux 的 CLAP、VST3、AU 和独立版本。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "jaisurya-dev-art/rigby2d": {
+    "hash": "525717821f88a87b1aa82d32b717a20673ef6718e8284586328a6d44386cfa40",
+    "summary": "适用于游戏和电影的开源 2D 骨骼动画编辑器。AutoRig 分层 PSD，使用网格、IK 和物理引擎制作动画，根据音频进行唇形同步，渲染视频，导出 JSON/.skel。JavaScript、Rust、Godot、Unity 等运行时。内置用于 AI 助手的 MCP 服务器。文档：rigby2d.com/docs",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "junegunn/fzf": {
+    "hash": "a03e8a2918de09747584e4aac64990f693eed1f7422002102a3a63547875f892",
+    "summary": "🌸 命令行模糊查找工具",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "PatchSenator/capri-ai-desktop": {
+    "hash": "4a6d0bbe3c6096f6eed4d831a525be24e25a205518564e9f86164d0c3765629b",
+    "summary": "Capri Capri Capri！Capri——适用于 Windows 的免费开源 AI 桌面宠物、游戏叠加层和语音伴侣。Claude Code、Ollama、DeepSeek 和 MCP 的可视化图形用户界面。加入 Discord 通话、启动 Steam 游戏、对游戏玩法发表评论，以及在离线状态下自动执行屏幕任务。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "reyzai/ramen": {
+    "hash": "f75fe85a4e5bc6ecdf63d23184f14cfc3bd31ce8dd4847445fed8781bf1083be",
+    "summary": "一款快速、原生、键盘驱动的数据库客户端，适用于 macOS、Windows 和 Linux。20 个数据库，一个显示其工作原理的 AI 助手，免费且开源。",
+    "at": "2026-12-28T14:58:53.327352+08:00"
   }
 }
