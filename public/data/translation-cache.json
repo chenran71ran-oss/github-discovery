@@ -10098,5 +10098,10 @@
     "hash": "f75fe85a4e5bc6ecdf63d23184f14cfc3bd31ce8dd4847445fed8781bf1083be",
     "summary": "一款快速、原生、键盘驱动的数据库客户端，适用于 macOS、Windows 和 Linux。20 个数据库，一个显示其工作原理的 AI 助手，免费且开源。",
     "at": "2026-12-28T14:58:53.327352+08:00"
+  },
+  "ProjectClash/Clash-Client": {
+    "hash": "01cd990f0fb30335909cabd37a023cb1047656acf3ccad176df23493465abbb1",
+    "summary": "适用于 iOS、iPadOS、macOS 和 tvOS 的原生 Clash 客户端。相同的配置文件。相同的规则。Clash，你记忆中的样子。",
+    "at": "2026-12-29T15:25:46.254438+08:00"
   }
 }
