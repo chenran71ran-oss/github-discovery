@@ -2435,9 +2435,9 @@
     "at": "2026-11-02T14:27:04.418172+08:00"
   },
   "physicsdolphin/nv-uefi-unlocker": {
-    "hash": "ff2f7d7811251e5f2cd34a29d02f04ff12872b2ef319a8c7de16fbf565363452",
-    "summary": "适用于Windows Linux Hackintosh和所有EFI可引导系统（ Rust ）的UEFI预驱动程序NVIDIA GPU解锁器： SEC2 scrubber - > FWSEC/WPR2 - > signed Booter - > V67四写有效负载，已回读验证。已在大多数腾讯通20 30 40系列上验证。",
-    "at": "2026-11-02T14:27:04.418172+08:00"
+    "hash": "0588b0d2cb4b4d2af157126d38c67daaad003e8d7a94bc266529f9bd2b27fea6",
+    "summary": "适用于 Windows、Linux、Hackintosh 和所有可 EFI 引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 载荷。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
   },
   "elvarofficial/teardown": {
     "hash": "d8558189e922f8eb4038a72d5aae238074ecd1c7f1a7484361cef3d992da566f",
@@ -4445,9 +4445,9 @@
     "at": "2026-11-06T15:00:22.164862+08:00"
   },
   "shinyobjectz/raea": {
-    "hash": "fc8a3135f3d380596846b69865c61e6d3d682adea284c5ff95a374bd7b136e13",
-    "summary": "渲染任何引擎：告诉您的人工智能制作什么。视频、动态图形、3D和游戏作为React和TypeScript ，在您自己的GPU上渲染。Rust + Bevy、macOS、Linux和Windows。",
-    "at": "2026-11-06T15:00:22.164862+08:00"
+    "hash": "0736625fb5781cb9c2e37836874a2da1fe73e332935042ab0be50229f5c307a2",
+    "summary": "Render Anything Engine：告诉你的 AI 要做什么。使用 TypeScript、Solid 和 Three.js 创建视频、动态图形、3D 和游戏，并在你自己的 GPU 上进行渲染。支持 macOS、Linux 和 Windows。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
   },
   "TagPhaseArcade/tiktok-uploader": {
     "hash": "0591b2a877881681df282810e4581e36b68b4d1fdf72c951cd4a94b54a800be7",
@@ -8685,9 +8685,9 @@
     "at": "2026-12-08T19:01:56.827269+08:00"
   },
   "AbrahamPaulJ/nightmare-mobile": {
-    "hash": "b5e2e6278593c2d933917fdd2310d7b7c0f06fe236552a8a15b2987014d285ef",
-    "summary": "在 Android 设备上运行的 ComfyUI 风格节点图，用于图像 / 视频扩散。在 Qualcomm Hexagon NPU 上运行 MiniMax H3 和 WAN 2.2 14B。SD1.5、SDXL、Flux、Z-Image、Anima、Qwen Image 2.1、Krea 2 和 MOSS Image。内补、外补、ControlNet、LoRA、IP-Adapter 和 LivePortrait。完全离线，无需服务器，无需账号。",
-    "at": "2026-12-08T19:01:56.827269+08:00"
+    "hash": "30638e560538622b45eb9497079e66815fe660736aa4b4ef7b2abd5756997214",
+    "summary": "适用于 Android 的本地 AI 图像生成应用：在 Snapdragon NPU 上在设备上和离线运行 Stable Diffusion、SDXL、FLUX.2、Krea 2、MOSS Image、Anima、Z-image 和 Qwen Image。文生图、图像编辑、图像修复、LoRA、ControlNet、ComfyUI 风格节点，以及 Wan 2.2 和 MiniMax H3 视频和 AI 音乐。免费，无需账号。开源。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
   },
   "hashicorp/vault": {
     "hash": "3e43c421b5c74aa770accf4e8423dc9e283720a05485fa286809f6717220ec95",
@@ -9865,9 +9865,9 @@
     "at": "2026-12-25T14:29:48.601459+08:00"
   },
   "thom-heinrich/piratecontextprotocol": {
-    "hash": "8bc7c5bf4ea4cdc52b6a1beeb6e7f839914afa6daf4c8ce3f6d8d58b72df75fe",
-    "summary": "你只需一个链接，即可将你的 LLM 连接到你控制的任何内容。这就是 PCP（海盗上下文协议）背后的前提。无需插件、SDK 或供应商批准。PCP 覆盖 GET（我们知道这很糟糕），因为打开链接是几乎所有 AI 智能体都能做的一件事。由 Thom Heinrich 创建。",
-    "at": "2026-12-25T14:29:48.601459+08:00"
+    "hash": "42c36a34ead47bd710b58dce1bef679baf693dadcbfaedee5410be1da1655f2c",
+    "summary": "New Release：Freebotter - 为你的免费聊天机器人提供其他付费功能：终端、屏幕共享、无限 上传、记忆等众多功能。基于 PCP：只需一个链接，即可将你的 LLM 连接到你控制的任何内容。这就是 PCP（海盗上下文协议）背后的前提。由 Thom Heinrich 创建。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
   },
   "erfanzar/inferrax": {
     "hash": "2c8f71890077ca2eaee0c34a40566ed4c01b670765643bf52ff83cd872b0983b",
@@ -10103,5 +10103,100 @@
     "hash": "01cd990f0fb30335909cabd37a023cb1047656acf3ccad176df23493465abbb1",
     "summary": "适用于 iOS、iPadOS、macOS 和 tvOS 的原生 Clash 客户端。相同的配置文件。相同的规则。Clash，你记忆中的样子。",
     "at": "2026-12-29T15:25:46.254438+08:00"
+  },
+  "bytedance/deer-flow": {
+    "hash": "d1a2e47554939ab182bcd85ab27b779fa5cf79bb8ecddeb68fb4bedd347d39bf",
+    "summary": "一款开源的远景 SuperAgent 框架，可用于研究、编码和创作。在沙盒、记忆、工具、技能、子代理和消息网关的帮助下，它可以处理不同级别的任务，这些任务可能需要几分钟到几个小时的时间。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "google/langextract": {
+    "hash": "674a514de7bd87afba612d4cdb3bbbbf195da630753a0b30452edd5ab5aadd33",
+    "summary": "一个 Python 库，用于使用 LLM 从非结构化文本中提取结构化信息，并提供精确的来源依据和交互式可视化功能。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "zalify/offdesk": {
+    "hash": "d003fa120e1ccb23b05e038c2c731d94dcb73a18d558725fd4b1a773f17b5ed9",
+    "summary": "在你自己的计算机上运行一个由 AI 智能体组成的团队。自托管，配备 Claude Code、Codex 和 Antigravity。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "BlueHeisenberg/SCSKiller": {
+    "hash": "748ca4f6df6e2acf4528b9fb345b9bd49909ab9a3836e4ab0400dd600a02515a",
+    "summary": "在游戏开始前消除着色器编译卡顿。提前将游戏的着色器编译到 GPU 驱动程序的缓存中。Windows、NVIDIA 和 AMD。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "FPNDev/wpods": {
+    "hash": "d63adce25d6c6358933f6dbf9cd60d5049d4f742164e8de57bc4e420d502c35b",
+    "summary": "一款免费的开源应用，将 AirPods 的功能带到 Windows 10 和 11 上。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "TencentCloud/CubeSandbox": {
+    "hash": "0b098988b4dbc6a7a2c3a05d5ef6d89255556febeca315cf3998053dbfa83f5f",
+    "summary": "适用于 AI 智能体的即时、并发、安全且轻量级的沙盒。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "MatsuriDayo/NekoBoxForAndroid": {
+    "hash": "19f3a6cdf9b2e3ffcee4062140d236dddfb31aed4df2e56a78292c8eb900b4af",
+    "summary": "适用于 Android 的 NekoBox/sing-box/ 适用于 Android 的通用代理工具链",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "checkstyle/checkstyle": {
+    "hash": "d177fcc304eb393cb9a4e7bff084f4235465f4ac1c15208335fe26c4c81b498d",
+    "summary": "Checkstyle 是一种开发工具，旨在帮助程序员编写符合编码标准的 Java 代码。默认情况下，它支持 Google Java 风格指南和 Sun 代码规范，但具有高度可配置性。它可以通过 ANT 任务和命令行程序调用。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "DIGI-UW/OpenELIS-Global-2": {
+    "hash": "57435ca71dc735ff8d7cadea430ee824848b4836acb1828b1691d02d3af9b9e9",
+    "summary": "OpenELIS Global——面向 25 个以上国家 / 地区的临床和公共卫生实验室的开源实验室信息系统 (LIS/LIMS)。Java/Spring + React (Carbon)、FHIR R4 原生、Docker。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "flarum/framework": {
+    "hash": "b7eeab58043feed11723b3eeec4eb010b67b687cfffebc899c22d203aeae369f",
+    "summary": "用于打造优秀社区的简单论坛软件。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "predis/predis": {
+    "hash": "ab09bbe55d832b25dfc96a86765762f09e9aa97d0d573b8519ae7e7fc761fa84",
+    "summary": "一款灵活且功能齐全的 PHP 版 Redis/Valkey 客户端。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "andrew-babo/gflow4ai": {
+    "hash": "da956befe2ca9d4ab497c65528c38663f55efdba7be58a6d6b4f0ab16e5ea183",
+    "summary": "GFlow for AI Agents——一款免费的开源 Windows 工作室，让 Claude、ChatGPT、Cursor 或任何 MCP/REST 智能体使用你自己的 Google Flow 账户创建图像和视频。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "superdesk-one/superdesk": {
+    "hash": "d953eddbc87f00a486d35f64565e8db8a9518c9b6f1a396646c6103e40c5f319",
+    "summary": "代币化股票与真实股价并列显示，以及 22 个用于加密货币和股票的市场雷达。在浏览器中运行，配备用于 AI 智能体的 MCP 服务器。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "NarYuki/Droidmony": {
+    "hash": "b248edadb6755db337fe50832e7093222db5379e378224081f702e416f37a1e9",
+    "summary": "HarmonyOS 作为一款普通应用在 arm64 Android 手机上运行：无需虚拟机，无需 Root",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "FogTsuchikage/Lossless-Scaling-Desktop": {
+    "hash": "db5f12f8ce1fdedc120ddd19b338f3926cebdf96ef039d3ced58562e9a0c10cc",
+    "summary": "Lossless Scaling 是一款多功能应用，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "AliSharjeell/BUADive": {
+    "hash": "a236a0eb12c97370d54d74c48aac4a62e4252e14acfa33e1316971ccf27a7947",
+    "summary": "使用 Rust 构建的超快计算机使用智能体。在它工作时说话。在任务进行中改变主意",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "EddizEge/nobody": {
+    "hash": "b952377639d0f9ab17c76c1ce1910b707c10eeacee3726f23a9745477d2b8523",
+    "summary": "一个不存在的人，在你的浏览器中实时绘制。捏他的脸颊，泼他一身水，让他下雪，或者把他从 8 岁拖到 90 岁。TypeScript、WebGPU 和 Web Audio：无图像文件，无 3D 扫描。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "cloudspannerecosystem/spannercg": {
+    "hash": "c69baa4076624f9bfc232cd03e7c0be1036499c5f4d4b9e02aaf3f8a6cec8431",
+    "summary": "Spanner Code Graph 为编程智能体提供企业代码库的上下文。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "hash": "5b455295ed1f9ebd1d6c113f40ad2cb5759f92f3442da359a214eb1176ffde59",
+    "summary": "超过 4,039 项可重复使用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自有选择和计划预览功能。CLI、MCP 和插件。",
+    "at": "2026-12-30T14:51:52.888027+08:00"
   }
 }

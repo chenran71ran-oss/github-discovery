@@ -1652,11 +1652,11 @@
     "at": "2026-11-29T15:42:59.617297+08:00"
   },
   "ardia-browser/ardia": {
-    "hash": "2f5e29fbfcda9d69bc26d1c7802d8557e8effc1fa6bfceeadf960b1a15dc3e77",
-    "summary": "一个免费、开源的 Chromium 浏览器，融合了侧边栏、精细打磨、内置 uBlock Origin 以及面向智能体的命令行界面。",
+    "hash": "5e3dd010f172443fba0b0f0348e6633636825e4b2a7d6fc0e79ecc2aca43518e",
+    "summary": "跨平台的开源 Chromium 浏览器，内置垂直侧边栏、uBlock Origin 以及用于智能体的 CLI。",
     "category": "浏览器与插件",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-12-02T00:17:13.141772+08:00"
+    "at": "2026-12-30T14:51:52.888027+08:00"
   },
   "hieunc229/mailflare": {
     "hash": "cb91332cd838fe719d358f39d3d540230c42239dd63651201375b5be37b602e2",
@@ -3570,11 +3570,11 @@
     "at": "2026-12-02T00:17:13.141772+08:00"
   },
   "muellerberndt/cadence": {
-    "hash": "5a8a09d62077e47481b120c7fa26375fa8047ae1b850baf531f91810c84c418e",
-    "summary": "受生物学启发的深度实时稳定神经网络框架，采用局部学习与记忆巩固机制，无需反向传播。",
-    "category": "科研与论文",
-    "model": "gemini-flash-latest",
-    "at": "2026-12-13T21:37:33.721947+08:00"
+    "hash": "b6214ee1762d2608f888e53bd01b2a647bd5c632f78c79c842821ac12a2159c7",
+    "summary": "受到生物学启发的深度实时稳定神经网络，旨在实现具备持续学习能力的类脑 AGI。",
+    "category": "AI 与智能体",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
   },
   "galleonlabs/hypergrok-trading-desk": {
     "hash": "6f9be77b3821e319bfe4660728c6ec076096134baca01ae82873846ee422b84f",
@@ -7042,11 +7042,11 @@
     "at": "2026-12-11T23:25:15.982341+08:00"
   },
   "horizon-rust/horizon": {
-    "hash": "397076d827ebfd3835c9d52567ac1da5dd91b0a517e156e5a6a54f848cf17a01",
-    "summary": "使用 Rust 语言完全重写的 Minecraft 26.4 游戏引擎。",
+    "hash": "3ed7bed03af499fb4bff4ca0f1281d0d8e0c6d5425fec32ccb39864e3af92d3c",
+    "summary": "使用 Rust 完全重写的 Minecraft 游戏，带来更出色的性能体验。",
     "category": "游戏与图形",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-12-24T14:24:55.777351+08:00"
+    "at": "2026-12-30T14:51:52.888027+08:00"
   },
   "alpcanaydin/tusk": {
     "hash": "6d3f4b894ff65964ed6cb7e3b50fc0472308d588accdd0c7244d42d5e0a2b834",
@@ -8694,11 +8694,11 @@
     "at": "2026-12-18T13:38:30.245507+08:00"
   },
   "hxreborn/morphe-patches": {
-    "hash": "6be320b6bf510016f4956198f01531f7bd60183e2eff7bf076e97faa555c1836",
-    "summary": "为 Viber、Proton Mail 和 TeraBox 等 200 多款 Android 应用提供去广告、AMOLED 主题和高级功能解锁等补丁。",
+    "hash": "959b5b3b764522df79ff7fb261484f6026d81103114cd94c61d0ed9333e364e9",
+    "summary": "为 Android 应用提供去广告、AMOLED 主题和高级功能解锁的补丁工具。",
     "category": "移动与桌面",
     "model": "gemini-flash-lite-latest",
-    "at": "2026-12-18T13:38:30.245507+08:00"
+    "at": "2026-12-30T14:51:52.888027+08:00"
   },
   "simular-ai/Agent-S": {
     "hash": "9b71d975184c83cc7f17f7d984dcdf9b1120de327059b7796a1b34b6c1f5df1e",
@@ -11968,5 +11968,208 @@
     "category": "开发工具",
     "model": "gemini-flash-lite-latest",
     "at": "2026-12-29T15:25:46.254438+08:00"
+  },
+  "Ping-2o/lara-f2": {
+    "hash": "89da430274f5c2cedc42eda27eab2faaf0be99e840e0a1c5ff8a5b3921e12cee",
+    "summary": "这是一个移植到 ANE kernel R/W 漏洞的 lara 自定义工具箱，方便你进行相关定制操作。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "Het-Bhavsar/loop0": {
+    "hash": "d4daa9059752aae9a682631100b7ce896f47e422aa00c768d2b027378a090293",
+    "summary": "这是一个开源的无屏幕腕带设备，提供脉搏光、心电图、运动和皮肤温度等原始数据，包含电路板、外壳、固件和 SDK。",
+    "category": "智能家居与硬件",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "Lakebirdwest8184/redgiant-vfx-spot-clone-tracker": {
+    "hash": "f62909bbb83ac8846a29a2ab880fb7904076e916cca9d8d37ef475e963880517",
+    "summary": "这是一个适用于 Windows 的 VFX 艺术家清理工具，通过带追踪功能的克隆笔触逐帧移除画面中的斑点和瑕疵。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "QingBhatia/redgiant-knoll-light-factory": {
+    "hash": "ab58a1b979fbe269586afbe08eb202a764b9c4502a6d6f23cd8bb451f9af5aab",
+    "summary": "这是一个适用于 Windows 合成环境的镜头光晕插件，提供预设光晕库、可编辑光元素和多层辉光，适合动效与 VFX 艺术家使用。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "Seadev6725/redgiant-magic-bullet-looks-5": {
+    "hash": "50e7ed2f9eb69a1b1200ccc8bfce94e50c572ed0cafad6aecf2501a105c96f0c",
+    "summary": "这是一个适用于 Windows 的调色插件，提供胶片模拟、镜头与扩散效果以及预设外观浏览器，适合视频剪辑师和调色师使用。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "ikennamitchell1709/lightwright": {
+    "hash": "2a9625ebd557e375df14406a3a279c4c06b078bac2cf2484034fde742533bd2f",
+    "summary": "这是一个适用于 Windows 的娱乐灯光文档工具，支持灯具排期、纸质文档和数据交换，适合灯光设计师和舞台工作组使用。",
+    "category": "效率与办公",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "firehillsnow/strongdm": {
+    "hash": "aede8cbd217a07b00f06266d07b110149a84819a0d394e8ad4c6af5dc7092198",
+    "summary": "这是一个访问管理平台，让团队能够通过中央代理连接数据库和服务器，而无需共享凭据。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "cliweb84/bakoma-tex": {
+    "hash": "04510865a57740cf037340f5fd7034a703f31533cb2788acb0a92ac616a09ec7",
+    "summary": "这是一个适用于 Windows 的 LaTeX 和 TeX 文档编辑器，支持语法高亮、拼写检查、PDF 导出和项目管理，适合学术与技术写作人员。",
+    "category": "效率与办公",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "chli04/capstone": {
+    "hash": "8facbca6bc232651d2ce17ebf1dfffaf6911e1875d3bb6a68fa7c439c0929513",
+    "summary": "这是一个适用于 Windows 的工具，让你能够通过单个配置文件构建和执行多步骤自动化工作流。",
+    "category": "自动化与爬虫",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "dedimendoza/nsa-ghidra": {
+    "hash": "8dec07726aed87a90f49f9d77b3b0757d04e320ff586b986b6955851f1b2eb36",
+    "summary": "这是一个由美国国家安全局开发的 Windows 逆向工程套件，用于反汇编二进制文件和反编译机器码，并带有协作项目服务器和版本追踪功能。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "Meenic/firing-order": {
+    "hash": "075b6e524ac83738df480dc510c6e6790a03f3c4e9c1d7b32a11a24e0b698fdd",
+    "summary": "这是一个能在终端中驾驶并模拟引擎的项目，所有声音均通过 C++ 进行实时模拟。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "lata-hub-43/eventide-h9-max-plugin-bundle": {
+    "hash": "f78da66577e356c2debf2536ad06c22f6c8a25ad6b5707514d26469d4d45f535",
+    "summary": "这是一个音频效果器插件包，可在 Windows 和 macOS 的 VST、AU 及 AAX 宿主中运行 H9 算法集合。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "Andrea-ellis1991/llamaindex": {
+    "hash": "debe8c57cb84587eecae607d9b16a6861fafc7125cf733231210f3e5a399e81f",
+    "summary": "这是一个用于 LLM 应用的数据框架，提供文档索引、检索流水线、查询引擎和智能体工作流，适合构建 RAG 系统。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "raquelnet/eventide-spring": {
+    "hash": "ac21c5742c7e24886b12f8f2b95caf6ff3de918c691bde6276db2c68e0af95f0",
+    "summary": "这是一个混响插件，模拟复古吉他音箱中的物理弹簧混响舱，为各种 DAW 中的音轨增添空间氛围。",
+    "category": "音视频与图像",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "Swordpdf/PS5SX3": {
+    "hash": "57eb2d7f4550b64760879e48d0f4f9909ad32d2aecf88780e1edce8b17cabbb9",
+    "summary": "这是将 RPCS3 PS3 模拟器非官方移植到越狱 PS5 上的开发中项目。",
+    "category": "游戏与图形",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "RitOnchain/awesome-gpt-6.3-astra-trading": {
+    "hash": "0ed6d7de81f58708df614dcb417f407b1b8e35a024463d6b01dcbd4491bb97d0",
+    "summary": "这是一个精选的 AI 交易资源列表，提供技能、一键提示词、MCP 服务器和免费工具来辅助智能交易。",
+    "category": "理财与金融",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "Leafplus/mysql-workbench-se-9": {
+    "hash": "c4d72c9d0c1b6965618961a3c032e695ad9768189716e11f08c0fe328c17f9df",
+    "summary": "这是一个面向 Windows 的数据库设计与 SQL 开发工具，提供可视化的架构建模、SQL 查询编辑器和服务器管理功能。",
+    "category": "数据与基础设施",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "yupipi93/open-exercises-3d": {
+    "hash": "3633ef403a428d7bdf955df5551ad2dfa762c2b4303a8febc5a365cf318e9a22",
+    "summary": "这是一个包含 522 种健身动作的 3D 人体数据集，提供图片、动画、肌肉群和步骤说明，适用于健身应用开发。",
+    "category": "健康与运动",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "boracomet/goatbase": {
+    "hash": "4051418675b1d090fe52b270d3978a7567d67110ababa5bbe4baf0705e1dcce9",
+    "summary": "这是一个用 Go 语言编写的高性能 Supabase 克隆版，采用单一程序并支持 PostgreSQL 与 SQLite。",
+    "category": "自托管",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "muxuuu/paper-idea-arena": {
+    "hash": "2ae93d90434e5c7b7734aa2d26be79727cc7237a35defededebef6288127e80e",
+    "summary": "这是一个多智能体盲测排名智能体技能，用于将研究构想与已发表的同类论文进行评估对比。",
+    "category": "科研与论文",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "luizrianelli/smart-wallet": {
+    "hash": "8a8c6ff3d44c4d230abbb1c433d41d64eca57fbc80cbfd684575ce4fa30b1344",
+    "summary": "这是一个基于 Java 17 和 Spring Boot 开发的个人财务管理应用，集成了 Gemini AI，支持管理收支、设定目标、账单日历、多货币以及 Telegram 机器人。",
+    "category": "理财与金融",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "sergebulaev/linkedin-skills": {
+    "hash": "3f91201faa49fe21b109589feb87fee0531c62884666a3c4a42fe1e17aeeaccf",
+    "summary": "这是一个为 Claude Code 和 Codex 设计的 LinkedIn 技能集合，让你能在终端中生成拟人化的 LinkedIn 动态、撰写评论、分析动态并规划发布节奏。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "google-gemini/demolab": {
+    "hash": "b33f1dc9a7a84f7b115ba158b264f3ef6d42f26fbdfb682629935079d0b8c95c",
+    "summary": "这是一个收集了用于构建和复现 Gemini 模型演示所需的技能、提示词和脚本的项目。",
+    "category": "教程与资源",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "armanlife/arman-vpn-client": {
+    "hash": "8e83ac4525335574e159b4c20d4fa6bccc60ce8c496aece4503d380b60f9a13e",
+    "summary": "这是一个非官方的 Mozilla 账号 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux 平台。",
+    "category": "安全与隐私",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "nautechsystems/nautilus_trader": {
+    "hash": "b62e362a9236c80a3afc3cd79b1ae13fbed9e16eacde46df76645319173d8691",
+    "summary": "这是一个采用 Rust 开发、具备确定性事件驱动架构的生产级交易引擎。",
+    "category": "理财与金融",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "wagtail/wagtail": {
+    "hash": "415f9f85a84244d6945a6521ed0fb1d34da0404bed942cbd31845f3ff5e195c2",
+    "summary": "这是一个基于 Django 构建的内容管理系统，专注于灵活性和出色的用户体验。",
+    "category": "开发工具",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "FHD81/media-enhancement": {
+    "hash": "08fd27c6b0d1028995d035161651e4b14943addd93d6b6735e331c3960a6b44d",
+    "summary": "这是一个在 Windows 上结合 MPC-HC 与 NVIDIA RTX 进行视频增强的项目，支持超分辨率、降噪、锐化和补帧，并附带浏览器扩展。",
+    "category": "影音娱乐",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "honojs/hono": {
+    "hash": "e3d79127bdd2d5e7f2296bfc949efb0e0a126cf9c86a84ae9f17866385ddc3bb",
+    "summary": "基于 Web 标准构建的高性能 Web 框架，适用于多种 JavaScript 运行时。",
+    "category": "后端与 API",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "HuhDept/WinRust": {
+    "hash": "626743231cade0462f284a4865c2e69bcc180404e9e5ddad4b43d795ebd5c82c",
+    "summary": "使用 Rust 编写的 Windows 外壳替代工具，集成任务栏、文件管理器和系统清理等功能。",
+    "category": "命令行与系统",
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-30T14:51:52.888027+08:00"
   }
 }
