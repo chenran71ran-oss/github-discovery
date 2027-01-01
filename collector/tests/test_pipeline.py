@@ -8,7 +8,7 @@ from pathlib import Path
 from collector.app import cli, config
 from collector.core import settings
 from collector.core.settings import PERIODS, TZ
-from collector.core.taxonomy import chinese, load
+from collector.core.taxonomy import load
 from collector.lab import pipeline
 
 FIXTURE = json.loads((settings.DATA / 'latest.json').read_text())
@@ -102,30 +102,51 @@ class RunTests(unittest.TestCase):
                 self.assertTrue(r['classification']['reasons'])
 
     def test_machine_translation_is_cached_labelled_and_never_overrides_real_chinese(self):
-        english = next(r for rows in FIXTURE['periods'].values() for r in rows if r['summarySource'] in ('pending', 'machine') and r['description'] != '无描述' and not chinese(r['description']))
-        fixture = json.loads(json.dumps(FIXTURE))
-        for rows in fixture['periods'].values():  # start without any machine translation
-            for r in rows:
-                if r['summarySource'] == 'machine': r.update(summary=None, summarySource='pending', summaryAt=None)
+        stamp = '2026-01-01T12:00:00+08:00'
+        english = {
+            **row('fixture/pending', 2), 'rank': 1,
+            'description': 'A tool for parsing text', 'summary': None, 'summarySource': 'pending',
+        }
+        editorial = {
+            **row('fixture/editorial', 1), 'rank': 2,
+            'description': 'A tool for comparing files', 'summary': '用于比较文件的工具', 'summarySource': 'editorial',
+        }
+        fixture = json.dumps({
+            'date': stamp[:10],
+            'generatedAt': stamp,
+            'periods': {p: [english, editorial] for p in PERIODS},
+            'status': {p: {'ok': True, 'capturedAt': stamp} for p in PERIODS},
+        })
+        translation = '用于解析文本的工具'
         calls = []
+
         def fake_translate(text, session, email=''):
-            calls.append(text); return '机器翻译：' + text[:10]
+            calls.append(text)
+            return translation
+
+        def assert_summaries(result):
+            for period in PERIODS:
+                with self.subTest(period=period):
+                    rows = {r['fullName']: r for r in result['periods'][period]}
+                    pending = rows[english['fullName']]
+                    protected = rows[editorial['fullName']]
+                    self.assertEqual((pending['summary'], pending['summarySource']), (translation, 'machine'))
+                    self.assertEqual(
+                        (protected['summary'], protected['summarySource']),
+                        (editorial['summary'], 'editorial'),
+                    )
+
         with tempfile.TemporaryDirectory() as folder:
-            (Path(folder) / 'latest.json').write_text(json.dumps(fixture))
+            latest = Path(folder) / 'latest.json'
+            latest.write_text(fixture, encoding='utf-8')
             c = replace(cfg(folder), translation=True)
-            cli.run(c, offline(translate=fake_translate))
-            first = len(calls)
-            result = cli.run(c, offline(translate=fake_translate))
-        self.assertGreater(first, 0)
-        self.assertEqual(len(calls), len(set(calls)))  # nothing is translated twice: the cache serves it
-        rows = [r for rows in result['periods'].values() for r in rows]
-        got = next(r for r in rows if r['fullName'] == english['fullName'])
-        self.assertEqual(got['summarySource'], 'machine')
-        before = {r['fullName']: r for rows in fixture['periods'].values() for r in rows}
-        for r in rows:
-            if r['summarySource'] == 'machine': self.assertFalse(chinese(r['description']))
-            if before[r['fullName']]['summarySource'] in ('upstream', 'editorial', 'ai-readme'):
-                self.assertNotEqual(r['summarySource'], 'machine')
+            assert_summaries(cli.run(c, offline(translate=fake_translate)))
+            self.assertEqual(calls, [english['description']])
+
+            # Keep the cache, but remove the previous run's summaries from the input.
+            latest.write_text(fixture, encoding='utf-8')
+            assert_summaries(cli.run(c, offline(translate=fake_translate)))
+            self.assertEqual(calls, [english['description']])
 
 
 class FeatureCacheTests(unittest.TestCase):
