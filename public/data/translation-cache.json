@@ -2435,9 +2435,9 @@
     "at": "2026-11-02T14:27:04.418172+08:00"
   },
   "physicsdolphin/nv-uefi-unlocker": {
-    "hash": "0588b0d2cb4b4d2af157126d38c67daaad003e8d7a94bc266529f9bd2b27fea6",
-    "summary": "适用于 Windows、Linux、Hackintosh 和所有可 EFI 引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 载荷。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
-    "at": "2026-12-30T14:51:52.888027+08:00"
+    "hash": "b32606ab735ca465b2a3911b7d332403e2524957b8f4bc0865176613bd63f763",
+    "summary": "适用于 Windows、Linux、Hackintosh 和所有可 EFI 引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -> FWSEC/WPR2 -> 签名引导器 -> 通用任意 PLM 攻击 falcgen 载荷。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
+    "at": "2027-01-01T15:17:01.277078+08:00"
   },
   "elvarofficial/teardown": {
     "hash": "d8558189e922f8eb4038a72d5aae238074ecd1c7f1a7484361cef3d992da566f",
@@ -5855,9 +5855,9 @@
     "at": "2026-11-12T15:25:57.068836+08:00"
   },
   "soxoj/maigret": {
-    "hash": "9afaf9fe375e4ed603487f57e270e18614c0038bd836a78e31b8ab0813e065af",
-    "summary": "🕵️‍♂️ 从 6000 个网站上按用户名收集某人的档案",
-    "at": "2026-11-12T15:25:57.068836+08:00"
+    "hash": "0277ff910320ffc341f2362f969ddfbb2ed5e3e9087d76da88a2ed995a3eb75c",
+    "summary": "🕵️‍♂️ 从 3 万个网站上按用户名收集某人的档案",
+    "at": "2027-01-01T15:17:01.277078+08:00"
   },
   "browser-use/browser-use": {
     "hash": "4a236b710ba47d824909388b0b77366b6e630b65c7f2fa048f0b15eb39bbd9c4",
@@ -8080,9 +8080,9 @@
     "at": "2026-11-23T15:53:36.482679+08:00"
   },
   "thtbee/nectarlink": {
-    "hash": "4cf366ae87942f7c637ce5ec6621846d60430f9f11cc755504919b62e89648fb",
-    "summary": "您的 Android 手机和您的电脑，协同工作。Windows 和 Linux。本地优先，端到端加密，无需账号。",
-    "at": "2026-11-23T15:53:36.482679+08:00"
+    "hash": "0fbb7ec1289985c734225e268cd544e269e66fd3ec165a77538bceaa3befdd1f",
+    "summary": "你的安卓手机和电脑协同工作。Windows、Mac 和 Linux。本地优先，端到端加密，无需账号。",
+    "at": "2027-01-01T15:17:01.277078+08:00"
   },
   "igor-alexandrov/tabletist": {
     "hash": "753206d07f28f8f718962b55cf8b78e88620fd473f5a39426b7dfb60318dc9cf",
@@ -10198,5 +10198,20 @@
     "hash": "5b455295ed1f9ebd1d6c113f40ad2cb5759f92f3442da359a214eb1176ffde59",
     "summary": "超过 4,039 项可重复使用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自有选择和计划预览功能。CLI、MCP 和插件。",
     "at": "2026-12-30T14:51:52.888027+08:00"
+  },
+  "hatchet-dev/hatchet": {
+    "hash": "5c215bdc969dd780a09ecb5010c5c76dc055cd2d1973ff595ee727d6dac4df68",
+    "summary": "🪓 用于后台任务、AI 智能体和持久工作流的编排引擎",
+    "at": "2027-01-01T15:17:01.277078+08:00"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "hash": "361acd3953ce2d978903339a941a7694f31fa4810cd47d7b88a26ca0a86aaf33",
+    "summary": "在思考和行动的同时，看、听和说。",
+    "at": "2027-01-01T15:17:01.277078+08:00"
+  },
+  "huggingface/speech-to-speech": {
+    "hash": "860c678a52c4124a5e926035c6405a644c533e5d9bef7f625820a6e997288bd0",
+    "summary": "使用开源模型构建语音智能体",
+    "at": "2027-01-01T15:17:01.277078+08:00"
   }
 }
