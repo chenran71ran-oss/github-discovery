@@ -2605,9 +2605,9 @@
     "at": "2026-11-12T15:25:57.068836+08:00"
   },
   "FortoGraphy/prism-download-manager": {
-    "hash": "4eaf99ac705825f7f3d43d58a39ee285808153bc2deda830e985be1094317b1e",
-    "summary": "适用于 Windows、macOS 和 Linux 的免费开源 IDM 替代品：最多 32 个连接、浏览器集成、视频和 MP3 下载、种子文件、防崩溃断点续传。",
-    "at": "2026-11-24T18:06:32.564036+08:00"
+    "hash": "c2ccf7778095826df40c3fc7ee7f44fcea0b6ddf76e41a736e6c332baf6d64a6",
+    "summary": "适用于 Windows、macOS 和 Linux 的免费开源 IDM 替代品，现也适用于 Android 和 iPhone（测试版）——最多 32 个连接、浏览器集成、视频和 MP3 下载、种子文件、防崩溃断点续传。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
   },
   "jryang1997/MenuBarMijia": {
     "hash": "53d25504d139bb19ca37a82da7f2a8ae88a5affdad9391c999bee7f69cd0740e",
@@ -4095,9 +4095,9 @@
     "at": "2026-11-05T15:00:42.098507+08:00"
   },
   "superplanehq/superplane": {
-    "hash": "42356b9d1059bd8913927671fa0141dec437dac63bdee25ddb0a13342b501ba2",
-    "summary": "一次性工程的开源工厂",
-    "at": "2026-11-05T15:00:42.098507+08:00"
+    "hash": "19197f3e8b06cc2f3979134dd36a245ccc8e17a69c9ef0934e77c5e21302d0be",
+    "summary": "用于构建软件工厂的开源工作流引擎。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
   },
   "pocket-id/pocket-id": {
     "hash": "d1c2a00075f208d6eb7410b7eeef611611ce66b5f713454fca56bdc8d29077da",
@@ -4415,9 +4415,9 @@
     "at": "2026-11-06T15:00:22.164862+08:00"
   },
   "s1dashu/quiet-md": {
-    "hash": "7560fcb9589438c5319aa76979bca8af47ef05e9121a0f59cd52092f4c17cd4c",
-    "summary": "适用于macOS和Windows的超快速原生笔记应用。Rust + GPUI ，本地优先，兼容Feishu/Lark DocxXML。",
-    "at": "2026-11-06T15:00:22.164862+08:00"
+    "hash": "094bd9f0be72b260e0abf80f6c32973c112df04db3366e466df7b77957e39cec",
+    "summary": "Quiet——美观、轻量级、高性能的本地笔记，使用 Rust 构建。专为人和智能体协同工作而打造。适用于 macOS、Windows 和 Linux 的原生 Rust + GPUI；你的笔记是你拥有的纯文本文件，并提供可选的自托管同步功能。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
   },
   "UncensoredLabs/uncensored-ai-api": {
     "hash": "4bcd05af4b5ea0f38d31481eebeb7f60882c8ea0c13b19a5e5efde37f55c541d",
@@ -5070,9 +5070,9 @@
     "at": "2026-11-08T14:19:36.523794+08:00"
   },
   "ZingerLittleBee/Heeler": {
-    "hash": "d999cecc8e0f2804db7975e51bf2ffd0e43e17b108adc42e10c0c40bb08c71f3",
-    "summary": "Herdr的原生iPhone和iPad控制台：通过SSH、Herdr TUI或Herdr桌面应用程序（ herdr-core ）在您的机器上观看和驱动编码代理，具有真正的libghostty终端、原生聊天、QR配对和推送通知（当代理需要您时）",
-    "at": "2026-11-08T14:19:36.523794+08:00"
+    "hash": "6609ea3d374120e77ef628f8f80c06853a4a8a99fc9e9e68b9875d4cf7072a4c",
+    "summary": "适用于 Claude Code、Codex 和其他编程智能体的 iPhone 和 iPad 智能体控制台，可在你自己的机器上通过 SSH 使用。可与 Herdr TUI、Herdr 桌面（Herdr Core）、Tmux 和 Rex 配合使用。免费且开源。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
   },
   "google-gemini/gemini-api-cli": {
     "hash": "a00a53e46bbe520ed8405b8a5dca6fb3613f0c710f8c5549d55af066c202e204",
@@ -10213,5 +10213,60 @@
     "hash": "860c678a52c4124a5e926035c6405a644c533e5d9bef7f625820a6e997288bd0",
     "summary": "使用开源模型构建语音智能体",
     "at": "2027-01-01T15:17:01.277078+08:00"
+  },
+  "google/osv-scanner": {
+    "hash": "0dc6c5fd662f95dec471210ef0a1bc387f2e6392d0eb04901395e9655fd555b9",
+    "summary": "用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "DavidHDev/react-bits": {
+    "hash": "bc5263803ade7c1050961144c5cb99c582ab8aecddf5d8e212cfe6b96cf76d43",
+    "summary": "这是规模最大的开源库，其中包含动画、交互式和可定制的 React 和 Next.js 组件，用于构建出色的 Web 产品和体验。专为人类和 AI 智能体打造。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "pmndrs/postprocessing": {
+    "hash": "e4d65c38c54b5c6632ab00772dbb2c58c891007a514dcab48f3340406fc8ccd1",
+    "summary": "一个用于 three.js 的后期处理库。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "clockworklabs/BitCraftPublic": {
+    "hash": "ef8447d5ff72af04ae1155265395c75fe9ba67f97dbc9bf123a390487fed762f",
+    "summary": "BitCraft MMORPG 的开源服务器代码",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "Part-DB/Part-DB-server": {
+    "hash": "2851dd0bf0d2fe9ba27f6faf6ee8fa3d7ffa216ff171188c7c0f3729b2758bad",
+    "summary": "Part-DB 是一款开源库存管理系统，用于管理你的电子元器件",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "PHP-CS-Fixer/PHP-CS-Fixer": {
+    "hash": "a10fe287bc02f5bb3a5c516f7f6e9fd05c480bcdd33c1c6cf818a9d777daec8e",
+    "summary": "用于自动修复 PHP 编码标准问题的工具",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "home-assistant/iOS": {
+    "hash": "1cee8a12d232597205a59876fff66757adbac998ea3a729f24247d2698bf63dc",
+    "summary": "📱适用于 Apple 平台的 Home Assistant",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "yasirnoori/unslop-dashboard": {
+    "hash": "22fb7f90c1215d7f1cda548a5ad151575a719b292d811434792d3851c6a02fbc",
+    "summary": "一种 Claude 技能，可将使用 Vibecode 的仪表板转变为看起来经过精心设计的仪表板。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "iagoesteevezz/toysRust": {
+    "hash": "5e4b2fad94771d283a057c83f8f7a4075124358f25273551b9c1d55228087bec",
+    "summary": "一款轻量级的 Microsoft PowerToys 替代品，用 Rust 编写：42 款 Windows 实用工具集于一个小型进程中。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "Accio-org/SkyCUA": {
+    "hash": "73d99b2eff14f8a5b90c7192f32be6f3af45bcf789b41659e135c44dde378997",
+    "summary": "⚡ SkyCUA | 实时计算机使用——行动迅速，需要时再思考。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
+  },
+  "Dafenxz0/blooddesk": {
+    "hash": "49cf36cad51803d636cac356761648acfd22ffd47789cfca619b514b21daf467",
+    "summary": "超快、内存安全的 AnyDesk/RustDesk 在 Blood 中焕然一新：1.2 MB 的单个二进制文件、5.4 MiB 的 RAM、64x64 脏块编码解码器、统一的 hbbs+hbbr 服务器、正式的 pkg/ 验证证明以及零安装的 60 FPS 浏览器查看器。",
+    "at": "2027-01-02T14:48:41.605950+08:00"
   }
 }
